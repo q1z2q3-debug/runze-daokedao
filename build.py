@@ -233,7 +233,7 @@ EXTRA_BOOKS = [
     dict(key="shijing", no="17", group="经部", title="润泽说 道可道之诗经",
          sub="国风 160、小雅 74、大雅 31、周颂 31、鲁颂 4、商颂 5，三百五篇全；一篇一页，十一节同构，一篇二图一段朗读",
          chars="305 / 305 篇", struct="305 篇 + 610 图 + 305 段朗读",
-         ver="v0.3.172 · 全书终校",
+         ver="v0.3.173 · 全书终校与离线包",
          site="https://q1z2q3-debug.github.io/daokedao-shijing/",
          repo="https://github.com/q1z2q3-debug/daokedao-shijing",
          note="底本《毛诗正义》经文，参校朱熹《诗集传》、王先谦《诗三家义集疏》。每篇十一节：解题、经文、韵读、字义与名物、今译、章旨、诗教、分寸与边界、存疑、跨典、双卡与图；图一写名物，图二写义理，手写 SVG 760×540。三百五篇全（305/305），610 图，305 段朗读，朗读只读经文原文、不加章次、附底乐；起于「关雎」之乐，收于「殷武」之安；全书完收尾页与二维码见 site 根目录 wan.html。"),
@@ -296,7 +296,7 @@ APK_BOOKS = [
     dict(key="jingang", title="金刚经", ver="1.0.2", size="2.7 MB", file="jingang-1.0.2.apk"),
     dict(key="tanjing", title="坛经", ver="1.2.1", size="2.4 MB", file="tanjing-1.2.1.apk"),
     dict(key="sanzijing", title="三字经", ver="3.3", size="22.8 MB", file="sanzijing-3.3.apk"),
-    dict(key="shangshu", title="尚书", ver="0.3.8", size="2.2 MB", file="shangshu-0.3.8.apk"),
+    dict(key="shangshu", title="尚书", ver="0.3.9", size="0.5 MB", file="shangshu-0.3.9.apk"),
     dict(key="mengzi", title="孟子", ver="0.37.0", size="3.9 MB", file="mengzi-0.37.0.apk"),
     dict(key="xiaojing", title="孝经", ver="0.1.5", size="1.1 MB", file="xiaojing-0.1.5.apk"),
     dict(key="lunyu", title="论语", ver="0.16.44", size="19.3 MB", file="lunyu-0.16.44.apk"),
@@ -304,7 +304,7 @@ APK_BOOKS = [
     dict(key="jiaguwen", title="甲骨文", ver="0.80.0", size="8.5 MB", file="jiaguwen-0.80.0.apk"),
     dict(key="daxue", title="大学", ver="1.0.1", size="16.6 MB", file="daxue-1.0.1.apk"),
     dict(key="zhongyong", title="中庸", ver="1.0.1", size="7.6 MB", file="zhongyong-1.0.1.apk"),
-    dict(key="shijing", title="诗经", ver="0.3.171", size="39.7 MB", file="daokedao-shijing-0.3.171.apk"),
+    dict(key="shijing", title="诗经", ver="0.3.173", size="37.5 MB", file="daokedao-shijing-0.3.173.apk"),
 ]
 
 APK_MAP = {b["key"]: b for b in APK_BOOKS}
@@ -519,7 +519,7 @@ def build_index():
     extra_rows_meng = "".join(extra_row(b) for b in EXTRA_BOOKS if b["group"] == "蒙学")
     extra_rows_zhuan = "".join(extra_row(b) for b in EXTRA_BOOKS if b["group"] == "专题")
     apk_cards = "".join(f"""<a class="apk-card" href="{SITE}/apk/{b['file']}">
-<div class="apk-qr"><img src="assets/apk-qr/{b['key']}.svg" alt="{H.escape(b['title'])} APK 下载二维码" loading="lazy" width="132" height="132"></div>
+<div class="apk-qr"><img src="assets/apk-qr/{b['key']}.png" alt="{H.escape(b['title'])} APK 下载二维码" loading="lazy" width="132" height="132"></div>
 <div class="apk-name">{b['title']}</div>
 <div class="apk-ver">APK {b['ver']} · {b['size']}</div>
 <span class="apk-dl">下载 APK ↓</span>
