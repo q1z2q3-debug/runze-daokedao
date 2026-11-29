@@ -233,7 +233,7 @@ EXTRA_BOOKS = [
     dict(key="shijing", no="17", group="经部", title="润泽说 道可道之诗经",
          sub="国风 160、小雅 74、大雅 31、周颂 31、鲁颂 4、商颂 5，三百五篇全；一篇一页，十一节同构，一篇二图一段朗读",
          chars="305 / 305 篇", struct="305 篇 + 610 图 + 305 段朗读",
-         ver="v0.3.173 · 全书终校与离线包",
+         ver="v0.3.174 · 全书终校与离线包",
          site="https://q1z2q3-debug.github.io/daokedao-shijing/",
          repo="https://github.com/q1z2q3-debug/daokedao-shijing",
          note="底本《毛诗正义》经文，参校朱熹《诗集传》、王先谦《诗三家义集疏》。每篇十一节：解题、经文、韵读、字义与名物、今译、章旨、诗教、分寸与边界、存疑、跨典、双卡与图；图一写名物，图二写义理，手写 SVG 760×540。三百五篇全（305/305），610 图，305 段朗读，朗读只读经文原文、不加章次、附底乐；起于「关雎」之乐，收于「殷武」之安；全书完收尾页与二维码见 site 根目录 wan.html。"),
@@ -304,7 +304,7 @@ APK_BOOKS = [
     dict(key="jiaguwen", title="甲骨文", ver="0.80.0", size="8.5 MB", file="jiaguwen-0.80.0.apk"),
     dict(key="daxue", title="大学", ver="1.0.1", size="16.6 MB", file="daxue-1.0.1.apk"),
     dict(key="zhongyong", title="中庸", ver="1.0.1", size="7.6 MB", file="zhongyong-1.0.1.apk"),
-    dict(key="shijing", title="诗经", ver="0.3.173", size="37.5 MB", file="daokedao-shijing-0.3.173.apk"),
+    dict(key="shijing", title="诗经", ver="0.3.174", size="37.5 MB", file="daokedao-shijing-0.3.174.apk"),
 ]
 
 APK_MAP = {b["key"]: b for b in APK_BOOKS}
