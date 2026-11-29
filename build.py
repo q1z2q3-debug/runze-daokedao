@@ -304,6 +304,7 @@ APK_BOOKS = [
     dict(key="jiaguwen", title="甲骨文", ver="0.80.0", size="8.5 MB", file="jiaguwen-0.80.0.apk"),
     dict(key="daxue", title="大学", ver="1.0.1", size="16.6 MB", file="daxue-1.0.1.apk"),
     dict(key="zhongyong", title="中庸", ver="1.0.1", size="7.6 MB", file="zhongyong-1.0.1.apk"),
+    dict(key="shijing", title="诗经", ver="0.3.171", size="39.7 MB", file="daokedao-shijing-0.3.171.apk"),
 ]
 
 APK_MAP = {b["key"]: b for b in APK_BOOKS}
@@ -584,9 +585,9 @@ def build_index():
 <div class="list">{extra_rows_zhuan}</div>
 
 <h2 id="apk">安卓离线包</h2>
-<p class="small">十五部已备安卓阅读器（经典九部＋四书续编《大学》《中庸》＋字学《甲骨文》＋蒙学《千字文》《三字经》）：扫码直接进入下载，或点二维码下方的卡片链接。均为零权限、断网可读、字体内置；安装时 Android 若提示「未知来源」，属侧载常规提示。</p>
+<p class="small">十六部已备安卓阅读器（经典九部＋四书续编《大学》《中庸》＋字学《甲骨文》＋蒙学《千字文》《三字经》）：扫码直接进入下载，或点二维码下方的卡片链接。均为零权限、断网可读、字体内置；安装时 Android 若提示「未知来源」，属侧载常规提示。</p>
 <div class="apk-grid">{apk_cards}</div>
-<p class="small" style="margin-top:10px;">历代安装包按「只增不删」存于各书仓库的 <code>apk/versions/</code>（含 MANIFEST 与校验值），当前版另附于各仓 Release（<code>releases/tag/apk-v&lt;版本&gt;</code>），总站只挂当前版。十五部书皆有安卓安装包，也可直接进入网页阅读版；《道德经》书页、安装包与 DOI 均取仓内 VERSION（v2.9.155）。安装包校验值：<a href="{SITE}/apk/SHA256SUMS.txt">SHA256SUMS.txt</a>。</p>
+<p class="small" style="margin-top:10px;">历代安装包按「只增不删」存于各书仓库的 <code>apk/versions/</code>（含 MANIFEST 与校验值），当前版另附于各仓 Release（<code>releases/tag/apk-v&lt;版本&gt;</code>），总站只挂当前版。十六部书皆有安卓安装包，也可直接进入网页阅读版；《道德经》书页、安装包与 DOI 均取仓内 VERSION（v2.9.155）。安装包校验值：<a href="{SITE}/apk/SHA256SUMS.txt">SHA256SUMS.txt</a>。</p>
 
 <h2>共用的一副标尺</h2>
 <p>九部书体例不同，底层是同一句话的三层：<b>佛说A</b>（安立，承认缘起作用）→ <b>即非A</b>（破执，不承许固定自性）→ <b>是名A</b>（假名中道，用而不著）。</p>
