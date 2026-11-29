@@ -231,7 +231,7 @@ BOOKS = [
 
 EXTRA_BOOKS = [
     dict(key="shijing", no="17", group="经部", title="润泽说 道可道之诗经",
-         sub="国风 160 篇、小雅 74 篇、大雅 10 篇，全书 305 篇；一篇一页，十一节同构，一篇二图一段朗读",
+         sub="国风 160 篇、小雅 74 篇、大雅 20 篇，全书 305 篇；一篇一页，十一节同构，一篇二图一段朗读",
          chars="254 / 305 篇", struct="254 篇 + 508 图 + 254 段朗读",
          ver="v0.3.121",
          site="https://q1z2q3-debug.github.io/daokedao-shijing/",
