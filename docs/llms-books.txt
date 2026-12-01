@@ -22,7 +22,7 @@
 | 尚书 | [daokedao-shangshu](https://github.com/q1z2q3-debug/daokedao-shangshu) | [阅读站](https://q1z2q3-debug.github.io/daokedao-shangshu/) · [校勘台](https://q1z2q3-debug.github.io/daokedao-shangshu/jiaokan.html) | 0.3.9 |
 | 孟子 | [daokedao-mengzi](https://github.com/q1z2q3-debug/daokedao-mengzi) | [阅读站](https://q1z2q3-debug.github.io/daokedao-mengzi/) · [全本离线版](https://q1z2q3-debug.github.io/daokedao-mengzi/dl/mengzi-v0.37.0-全本离线.html) · [体检报告](https://github.com/q1z2q3-debug/daokedao-mengzi/blob/main/AUDIT-v0.37.0.md) | 0.37.0 |
 | 论语 | [daokedao-lunyu](https://github.com/q1z2q3-debug/daokedao-lunyu) | [阅读站](https://q1z2q3-debug.github.io/daokedao-lunyu/) · [卷首](https://q1z2q3-debug.github.io/daokedao-lunyu/book.html) | 0.16.42 |
-| 楞严经通释 | [daokedao-lengyan](https://github.com/q1z2q3-debug/daokedao-lengyan) | [阅读站](https://q1z2q3-debug.github.io/daokedao-lengyan/) · [阅读版](https://q1z2q3-debug.github.io/daokedao-lengyan/book.html) | 1.1.3 |
+| 楞严经通释 | [daokedao-lengyan](https://github.com/q1z2q3-debug/daokedao-lengyan) | [阅读站](https://q1z2q3-debug.github.io/daokedao-lengyan/) · [阅读版](https://q1z2q3-debug.github.io/daokedao-lengyan/book.html) | 1.1.2 |
 
 ### 道可道 · 四书续编
 
