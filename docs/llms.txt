@@ -45,7 +45,7 @@
 - [润泽说 道可道之六祖坛经 · 自性五句与风幡公案](https://q1z2q3-debug.github.io/daokedao-liuzu/)：一万二千字，说明 · 正文五节 · 并读 · 附记，v0.3.0
 
 ## 安卓离线包
-- 道德经 APK 2.13.2（30.3 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/daodejing-2.13.2.apk
+- 道德经 APK 2.14.0（28.9 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/daodejing-2.14.0.apk
 - 易传 APK 1.50.0（5.3 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/yijing-1.50.0.apk
 - 心经通释 APK 1.1.0（4.0 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/xinjing-1.1.0.apk
 - 庄子 APK 1.33.0（1.7 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/zhuangzi-1.33.0.apk
