@@ -3,6 +3,7 @@
 SVG 版描边细、扫码器不稳，统一改 PNG。用法: python3 scripts/make_apk_qr.py [key...]"""
 import re, sys
 import qrcode
+import qrcode.image.svg as qsvg
 
 SITE = "https://q1z2q3-debug.github.io/runze-daokedao"
 src = open('build.py', encoding='utf-8').read()
@@ -15,4 +16,5 @@ for key, f in items:
     url = f"{SITE}/apk/{f}"
     img = qrcode.make(url, box_size=10, border=4)
     img.save(f"docs/assets/apk-qr/{key}.png")
+    qrcode.make(url, image_factory=qsvg.SvgPathImage, border=4).save(f"docs/assets/apk-qr/{key}.svg")
     print(key, url)
