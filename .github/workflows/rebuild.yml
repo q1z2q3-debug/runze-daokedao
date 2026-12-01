@@ -1,0 +1,30 @@
+name: rebuild-site
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Build
+        run: python3 build.py
+      - name: Commit if changed
+        run: |
+          git config user.name "runze-bot"
+          git config user.email "bot@daokedao"
+          if [ -n "$(git status --porcelain docs)" ]; then
+            git add docs
+            git commit -m "chore: 自动重建产物（llms.txt 等）"
+            git push
+          else
+            echo "no change"
+          fi
