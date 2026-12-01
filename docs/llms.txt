@@ -63,6 +63,7 @@
 - 中庸 APK 1.0.1（7.6 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/zhongyong-1.0.1.apk
 - 诗经 APK 0.3.174（37.5 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/daokedao-shijing-0.3.174.apk
 - 楞严经 APK 1.1.2（1.5 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/lengyan-1.1.2.apk
+- 春秋 APK 0.9.1（7.8 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/daokedao-chunqiu-v0.9.1.apk
 - 下载总入口：https://q1z2q3-debug.github.io/runze-daokedao/#apk（十五部已备 APK：经典九部＋四书续编《大学》《中庸》＋字学《甲骨文》＋蒙学《千字文》《三字经》）
 
 ## 页面

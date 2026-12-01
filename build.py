@@ -336,6 +336,7 @@ APK_BOOKS = [
     dict(key="zhongyong", title="中庸", ver="1.0.1", size="7.6 MB", file="zhongyong-1.0.1.apk"),
     dict(key="shijing", title="诗经", ver="0.3.174", size="37.5 MB", file="daokedao-shijing-0.3.174.apk"),
     dict(key="lengyan", title="楞严经", ver="1.1.2", size="1.5 MB", file="lengyan-1.1.2.apk"),
+    dict(key="chunqiu", title="春秋", ver="0.9.1", size="7.8 MB", file="daokedao-chunqiu-v0.9.1.apk"),
 ]
 
 APK_MAP = {b["key"]: b for b in APK_BOOKS}
