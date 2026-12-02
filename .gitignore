@@ -10,3 +10,4 @@ packages/**/*.apk
 dl/*.apk
 *.tar
 backups/
+docs/apk/versions/*.apk
