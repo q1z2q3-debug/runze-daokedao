@@ -2,3 +2,11 @@ docs/**/_shots/
 
 __pycache__/
 SEO/_shots/
+apk/versions/*.apk
+docs/dl/*.apk
+docs/apk/*.apk
+docs/downloads/*.apk
+packages/**/*.apk
+dl/*.apk
+*.tar
+backups/
