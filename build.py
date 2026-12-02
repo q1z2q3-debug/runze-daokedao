@@ -250,7 +250,7 @@ BOOKS = [
         title="润泽说 道可道之楞伽经",
         en="The Laṅkāvatāra Sūtra: Four Rolls, Twelve Sections, Section by Section",
         sub="四卷十二节，一节六段，十二幅义理图，另立历代诸说小栏",
-        chars="约 1.5 万字（14,979 字，初稿）", struct="12 节 + 12 图；四卷",
+        chars="约 1.5 万字（15,205 字，初稿）", struct="12 节 + 12 图；四卷",
         ver="v0.7.3",
         site="https://q1z2q3-debug.github.io/daokedao-lengqie/",
         repo="https://github.com/q1z2q3-debug/daokedao-lengqie",
