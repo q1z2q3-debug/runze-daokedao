@@ -2,12 +2,20 @@ docs/**/_shots/
 
 __pycache__/
 SEO/_shots/
-apk/versions/*.apk
+
+# APK / 归档二进制一律不入库（冷存至 coldstore）
+*.apk
+*.tar
+*.zip
+apk/**/*.apk
+docs/apk/**
+docs/apk/versions/**
 docs/dl/*.apk
-docs/apk/*.apk
-docs/downloads/*.apk
+docs/downloads/**
 packages/**/*.apk
 dl/*.apk
-*.tar
+
+# 索引与校验元数据保留入库
+!docs/apk/SHA256SUMS.txt
+
 backups/
-docs/apk/versions/*.apk
