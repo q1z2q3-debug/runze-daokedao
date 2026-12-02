@@ -251,7 +251,7 @@ BOOKS = [
         en="The Laṅkāvatāra Sūtra: Four Rolls, Twelve Sections, Section by Section",
         sub="四卷十二节，一节六段，十二幅义理图，另立历代诸说小栏",
         chars="约 2.0 万字（20,177 字，深解成稿）", struct="12 节 + 12 图；四卷",
-        ver="v0.8.2",
+        ver="v0.8.3",
         site="https://q1z2q3-debug.github.io/daokedao-lengqie/",
         repo="https://github.com/q1z2q3-debug/daokedao-lengqie",
         doi="",
@@ -355,7 +355,7 @@ APK_BOOKS = [
     dict(key="shijing", title="诗经", ver="0.3.174", size="37.5 MB", file="daokedao-shijing-0.3.174.apk"),
     dict(key="lengyan", title="楞严经", ver="1.1.2", size="1.5 MB", file="lengyan-1.1.2.apk"),
     dict(key="chunqiu", title="春秋", ver="0.9.2", size="7.8 MB", file="daokedao-chunqiu-v0.9.2.apk"),
-    dict(key="lengqie", title="楞伽经", ver="0.8.2", size="0.7 MB", file="lengqie-0.8.2.apk"),
+    dict(key="lengqie", title="楞伽经", ver="0.8.3", size="0.7 MB", file="lengqie-0.8.3.apk"),
 ]
 
 APK_MAP = {b["key"]: b for b in APK_BOOKS}
