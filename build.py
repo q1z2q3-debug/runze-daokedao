@@ -337,7 +337,7 @@ EXTRA_BOOKS = [
 ]
 
 APK_BOOKS = [
-    dict(key="daodejing", title="道德经", ver="2.14.2", size="30.5 MB", file="daodejing-2.14.2.apk"),
+    dict(key="daodejing", title="道德经", ver="2.14.3", size="30.6 MB", file="daodejing-2.14.3.apk"),
     dict(key="yijing", title="易传", ver="1.50.0", size="5.3 MB", file="yijing-1.50.0.apk"),
     dict(key="xinjing", title="心经通释", ver="1.1.0", size="4.0 MB", file="xinjing-1.1.0.apk"),
     dict(key="zhuangzi", title="庄子", ver="1.33.0", size="1.7 MB", file="zhuangzi-1.33.0.apk"),
