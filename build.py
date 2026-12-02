@@ -213,8 +213,8 @@ BOOKS = [
         title="润泽说 道可道之春秋",
         en="The Spring and Autumn Annals with the Zuo Tradition, Year by Year",
         sub="经传并列，一年一篇，共二百五十五篇；图一故事图 HTML、图二义理图 SVG",
-        chars="待计", struct="255 篇（十二公）；襄公卷已毕（三十一年），昭公卷已毕（三十二年），定公卷已毕（十五年），哀公卷已毕（二十七年），全书 255 篇已毕，v0.9.1 全书校对版，已刊 CJ001–CJ255（全）",
-        ver="v0.9.1",
+        chars="待计", struct="255 篇（十二公）；襄公卷已毕（三十一年），昭公卷已毕（三十二年），定公卷已毕（十五年），哀公卷已毕（二十七年），全书 255 篇已毕，v0.9.2 全书校对＋机器入口修订版，已刊 CJ001–CJ255（全）",
+        ver="v0.9.2",
         site="https://q1z2q3-debug.github.io/daokedao-chunqiu/",
         repo="https://github.com/q1z2q3-debug/daokedao-chunqiu",
         doi="",
@@ -354,7 +354,7 @@ APK_BOOKS = [
     dict(key="zhongyong", title="中庸", ver="1.0.1", size="7.6 MB", file="zhongyong-1.0.1.apk"),
     dict(key="shijing", title="诗经", ver="0.3.174", size="37.5 MB", file="daokedao-shijing-0.3.174.apk"),
     dict(key="lengyan", title="楞严经", ver="1.1.2", size="1.5 MB", file="lengyan-1.1.2.apk"),
-    dict(key="chunqiu", title="春秋", ver="0.9.1", size="7.8 MB", file="daokedao-chunqiu-v0.9.1.apk"),
+    dict(key="chunqiu", title="春秋", ver="0.9.2", size="7.8 MB", file="daokedao-chunqiu-v0.9.2.apk"),
     dict(key="lengqie", title="楞伽经", ver="0.7.3", size="0.7 MB", file="lengqie-0.7.3.apk"),
 ]
 
