@@ -249,16 +249,16 @@ BOOKS = [
         key="lengqie", no="13", short="楞伽经",
         title="润泽说 道可道之楞伽经",
         en="The Laṅkāvatāra Sūtra: Four Rolls, Twelve Sections, Section by Section",
-        sub="四卷十二节，一节六段，十二幅义理图，另立历代诸说小栏",
-        chars="约 2.1 万字（20,537 字，深解成稿）", struct="12 节 + 12 图；四卷",
-        ver="v0.8.4",
+        sub="四卷十二节，一节七段，十二幅义理图，另立历代诸说小栏",
+        chars="约 2.3 万字（23,249 字，深解成稿）", struct="12 节 + 12 图；四卷",
+        ver="v0.8.5",
         site="https://q1z2q3-debug.github.io/daokedao-lengqie/",
         repo="https://github.com/q1z2q3-debug/daokedao-lengqie",
         doi="",
         extra=[("阅读版（单文件 HTML）", "https://q1z2q3-debug.github.io/daokedao-lengqie/book.html")],
         claim="全书只做一件事：在唯识虚妄分别之外，辨清藏识与真心不一不异——如来藏藏识不是外道常住实我，转识成智终归自觉圣智、归无所得。",
         body=[
-            "体例：四卷十二节，一节六段——原文底本、节题释义、字源与名相、逐段深解、俗见勘破、跨典互参；每节末另挂「历代诸说」小栏，注家、要点、出处并陈，分歧两存，不替古人下断语。",
+            "体例：四卷十二节，一节七段——原文底本、节题释义、字源与名相、白话讲读、逐段深解、俗见勘破、跨典互参；每节末另挂「历代诸说」小栏，注家、要点、出处并陈，分歧两存，不替古人下断语。",
             "主线：由法会请起、百八问百八句入，辨识藏转识与七种性自性，简如来藏不同外道我，破人法二无我、离一异四句，明宗通说通、自觉圣智、意生身，归涅槃不生不灭、破常无常计，结以慈戒付嘱流通。",
             "口径：底本 CBETA T16n0670 刘宋求那跋陀罗译四卷本，魏译 T16n0671 存照、唐译 T16n0672 顺畅处旁注，明员珂《楞伽会译》X01n0008 参证；判教分虚妄唯识、真常唯心双线，佛典对读先《楞严》次《起信论》后《坛经》。十二幅义理图手写生成，阅读版单文件自包含、断网可读。",
         ],
@@ -355,7 +355,7 @@ APK_BOOKS = [
     dict(key="shijing", title="诗经", ver="0.3.174", size="37.5 MB", file="daokedao-shijing-0.3.174.apk"),
     dict(key="lengyan", title="楞严经", ver="1.1.2", size="1.5 MB", file="lengyan-1.1.2.apk"),
     dict(key="chunqiu", title="春秋", ver="0.9.2", size="7.8 MB", file="daokedao-chunqiu-v0.9.2.apk"),
-    dict(key="lengqie", title="楞伽经", ver="0.8.4", size="0.7 MB", file="lengqie-0.8.4.apk"),
+    dict(key="lengqie", title="楞伽经", ver="0.8.5", size="0.7 MB", file="lengqie-0.8.5.apk"),
 ]
 
 APK_MAP = {b["key"]: b for b in APK_BOOKS}
