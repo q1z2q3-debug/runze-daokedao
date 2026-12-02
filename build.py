@@ -336,26 +336,48 @@ EXTRA_BOOKS = [
          note="原拟作金刚经读本附录六，经作者判定不成立后移存本库并重写；附《金刚经》第十分、第十八分并读页。"),
 ]
 
+# dl: 下载落点。direct = 该仓 Release 附件直链（API 已核实 name+size，curl 复核 200）；
+#     page  = 该仓公开存在但暂无对应 Release 附件，指向 Releases 列表页；
+#     none  = 公开仓也查不到，卡片保留、按钮改「该版本暂未开放下载」、不留死链。
 APK_BOOKS = [
-    dict(key="daodejing", title="道德经", ver="2.14.3", size="30.6 MB", file="daodejing-2.14.3.apk"),
-    dict(key="yijing", title="易传", ver="1.50.0", size="5.3 MB", file="yijing-1.50.0.apk"),
-    dict(key="xinjing", title="心经通释", ver="1.1.0", size="4.0 MB", file="xinjing-1.1.0.apk"),
-    dict(key="zhuangzi", title="庄子", ver="1.33.0", size="1.7 MB", file="zhuangzi-1.33.0.apk"),
-    dict(key="jingang", title="金刚经", ver="1.0.2", size="2.7 MB", file="jingang-1.0.2.apk"),
-    dict(key="tanjing", title="坛经", ver="1.2.1", size="2.4 MB", file="tanjing-1.2.1.apk"),
-    dict(key="sanzijing", title="三字经", ver="3.3", size="22.8 MB", file="sanzijing-3.3.apk"),
-    dict(key="shangshu", title="尚书", ver="0.3.9", size="0.5 MB", file="shangshu-0.3.9.apk"),
-    dict(key="mengzi", title="孟子", ver="0.37.0", size="3.9 MB", file="mengzi-0.37.0.apk"),
-    dict(key="xiaojing", title="孝经", ver="0.1.5", size="1.1 MB", file="xiaojing-0.1.5.apk"),
-    dict(key="lunyu", title="论语", ver="0.16.44", size="19.3 MB", file="lunyu-0.16.44.apk"),
-    dict(key="qianziwen", title="千字文", ver="0.5.4", size="7.9 MB", file="qianziwen-0.5.4.apk"),
-    dict(key="jiaguwen", title="甲骨文", ver="0.80.0", size="8.5 MB", file="jiaguwen-0.80.0.apk"),
-    dict(key="daxue", title="大学", ver="1.0.1", size="16.6 MB", file="daxue-1.0.1.apk"),
-    dict(key="zhongyong", title="中庸", ver="1.0.1", size="7.6 MB", file="zhongyong-1.0.1.apk"),
-    dict(key="shijing", title="诗经", ver="0.3.174", size="37.5 MB", file="daokedao-shijing-0.3.174.apk"),
-    dict(key="lengyan", title="楞严经", ver="1.1.2", size="1.5 MB", file="lengyan-1.1.2.apk"),
-    dict(key="chunqiu", title="春秋", ver="0.9.2", size="7.8 MB", file="daokedao-chunqiu-v0.9.2.apk"),
-    dict(key="lengqie", title="楞伽经", ver="0.8.5", size="0.7 MB", file="lengqie-0.8.5.apk"),
+    dict(key="daodejing", title="道德经", ver="2.14.3", size="30.6 MB", file="daodejing-2.14.3.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/runze-daodejing/releases/download/apk-v2.14.3/daokedao-daodejing-v2.14.3.apk"),
+    dict(key="yijing", title="易传", ver="1.50.0", size="5.3 MB", file="yijing-1.50.0.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-yijing/releases/download/apk-v1.50.0/yijing-1.50.0.apk"),
+    dict(key="xinjing", title="心经通释", ver="1.1.0", size="4.0 MB", file="xinjing-1.1.0.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-xinjing/releases/download/apk-v1.1.0/xinjing-1.1.0.apk"),
+    dict(key="zhuangzi", title="庄子", ver="1.33.0", size="1.7 MB", file="zhuangzi-1.33.0.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-zhuangzi/releases/download/apk-v1.33.0/zhuangzi-1.33.0.apk"),
+    dict(key="jingang", title="金刚经", ver="1.0.2", size="2.7 MB", file="jingang-1.0.2.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-jingang/releases/download/apk-v1.0.2/jingang-1.0.2.apk"),
+    dict(key="tanjing", title="坛经", ver="1.2.1", size="2.4 MB", file="tanjing-1.2.1.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-tanjing/releases/download/apk-v1.2.1/tanjing-1.2.1.apk"),
+    dict(key="sanzijing", title="三字经", ver="3.3", size="22.8 MB", file="sanzijing-3.3.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-sanzijing/releases/download/apk-v3.3/sanzijing-3.3.apk"),
+    dict(key="shangshu", title="尚书", ver="0.3.9", size="0.5 MB", file="shangshu-0.3.9.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-shangshu/releases/download/apk-v0.3.9/daokedao-shangshu-v0.3.9.apk"),
+    dict(key="mengzi", title="孟子", ver="0.37.0", size="3.9 MB", file="mengzi-0.37.0.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-mengzi/releases/download/apk-v0.37.0/mengzi-0.37.0.apk"),
+    dict(key="xiaojing", title="孝经", ver="0.1.5", size="1.1 MB", file="xiaojing-0.1.5.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-xiaojing/releases/download/apk-v0.1.5/xiaojing-0.1.5.apk"),
+    dict(key="lunyu", title="论语", ver="0.16.44", size="19.3 MB", file="lunyu-0.16.44.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-lunyu/releases/download/apk-v0.16.44/lunyu-0.16.44.apk"),
+    dict(key="qianziwen", title="千字文", ver="0.5.4", size="7.9 MB", file="qianziwen-0.5.4.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-qianziwen/releases/download/apk-v0.5.4/qianziwen-0.5.4.apk"),
+    dict(key="jiaguwen", title="甲骨文", ver="0.80.0", size="8.5 MB", file="jiaguwen-0.80.0.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-jiaguwen/releases/download/apk-v0.80.0/jiaguwen-0.80.0.apk"),
+    dict(key="daxue", title="大学", ver="1.0.1", size="16.6 MB", file="daxue-1.0.1.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-daxue/releases/download/apk-v1.0.1/daxue-1.0.1.apk"),
+    dict(key="zhongyong", title="中庸", ver="1.0.1", size="7.6 MB", file="zhongyong-1.0.1.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-zhongyong/releases/download/apk-v1.0.1/zhongyong-1.0.1.apk"),
+    dict(key="shijing", title="诗经", ver="0.3.174", size="37.5 MB", file="daokedao-shijing-0.3.174.apk", mode="page",
+         dl="https://github.com/q1z2q3-debug/daokedao-shijing/releases"),
+    dict(key="lengyan", title="楞严经", ver="1.1.2", size="1.5 MB", file="lengyan-1.1.2.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-lengyan/releases/download/apk-v1.1.2/lengyan-1.1.2.apk"),
+    dict(key="chunqiu", title="春秋", ver="0.9.2", size="7.8 MB", file="daokedao-chunqiu-v0.9.2.apk", mode="page",
+         dl="https://github.com/q1z2q3-debug/daokedao-chunqiu/releases"),
+    dict(key="lengqie", title="楞伽经", ver="0.8.5", size="0.7 MB", file="lengqie-0.8.5.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-lengqie/releases/download/apk-v0.8.5/daokedao-lengqie-v0.8.5.apk"),
 ]
 
 APK_MAP = {b["key"]: b for b in APK_BOOKS}
@@ -550,7 +572,12 @@ def series_ld():
 def build_index():
     def apk_link(key):
         a = APK_MAP.get(key)
-        return f'<br><a href="{SITE}/apk/{a["file"]}" style="font-size:13px;">APK {a["ver"]} · {a["size"]}</a>' if a else ""
+        if not a:
+            return ""
+        if a["mode"] == "none":
+            return '<br><span style="font-size:13px;color:var(--muted);">该版本暂未开放下载</span>'
+        label = f'APK {a["ver"]} · {a["size"]}' if a["mode"] == "direct" else "查看 Release 列表"
+        return f'<br><a href="{a["dl"]}" style="font-size:13px;">{label}</a>'
     rows = "".join(f"""<div class="row">
 <div class="no">{b['no']}</div>
 <div><h3><a href="{SITE}/books/{b['key']}.html">{b['title']}</a></h3>
@@ -570,12 +597,14 @@ def build_index():
     extra_rows_zi = "".join(extra_row(b) for b in EXTRA_BOOKS if b["group"] == "字学")
     extra_rows_meng = "".join(extra_row(b) for b in EXTRA_BOOKS if b["group"] == "蒙学")
     extra_rows_zhuan = "".join(extra_row(b) for b in EXTRA_BOOKS if b["group"] == "专题")
-    apk_cards = "".join(f"""<a class="apk-card" href="{SITE}/apk/{b['file']}">
-<div class="apk-qr"><img src="assets/apk-qr/{b['key']}.png" alt="{H.escape(b['title'])} APK 下载二维码" loading="lazy" width="132" height="132"></div>
-<div class="apk-name">{b['title']}</div>
-<div class="apk-ver">APK {b['ver']} · {b['size']}</div>
-<span class="apk-dl">下载 APK ↓</span>
-</a>""" for b in APK_BOOKS)
+    def apk_card(b):
+        qr = f'<div class="apk-qr"><img src="assets/apk-qr/{b["key"]}.png" alt="{H.escape(b["title"])} APK 下载二维码" loading="lazy" width="132" height="132"></div>'
+        head = f'<div class="apk-name">{b["title"]}</div><div class="apk-ver">APK {b["ver"]} · {b["size"]}</div>'
+        if b["mode"] == "none":
+            return f'<div class="apk-card">{qr}{head}<span class="apk-dl">该版本暂未开放下载</span></div>'
+        btn = "下载 APK ↓" if b["mode"] == "direct" else "查看 Release 列表"
+        return f'<a class="apk-card" href="{b["dl"]}">{qr}{head}<span class="apk-dl">{btn}</span></a>'
+    apk_cards = "".join(apk_card(b) for b in APK_BOOKS)
 
     faq = "".join(f"""<details style="border-bottom:1px solid var(--line);padding:14px 0;">
 <summary style="cursor:pointer;font-weight:600;">{H.escape(q)}</summary>
@@ -1247,7 +1276,7 @@ def build_devto():
 def build_machine():
     books_txt = "\n".join(f"- [{b['short']}]({b['site']})：{b['title']}，{b['chars']}，{b['struct']}，{b['ver']}" + (f"，DOI https://doi.org/{b['doi']}" if b["doi"] else "，未送 DOI 存档") for b in BOOKS)
     extra_txt = "\n".join(f"- [{b['title']}]({b['site']})：{b['chars']}，{b['struct']}，{b['ver']}" for b in EXTRA_BOOKS)
-    apk_txt = "\n".join(f"- {b['title']} APK {b['ver']}（{b['size']}）：{SITE}/apk/{b['file']}" for b in APK_BOOKS)
+    apk_txt = "\n".join(f"- {b['title']} APK {b['ver']}（{b['size']}）：{b['dl']}" for b in APK_BOOKS)
     llms = f"""# {SERIES}
 
 > 润泽（润泽博士）以「佛说A，即非A，是名A」为标尺，重解《道德经》《易传》《心经》《庄子》《金刚经》《坛经》《尚书》《孟子》《论语》的九部读本系列，合计约 416 万字；另列字学《甲骨文》与蒙学《千字文》《三字经》。底本先行、字源优先、不作吉凶断语、留痕可核。

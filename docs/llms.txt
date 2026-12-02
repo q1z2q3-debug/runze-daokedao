@@ -47,25 +47,25 @@
 - [润泽说 道可道之六祖坛经 · 自性五句与风幡公案](https://q1z2q3-debug.github.io/daokedao-liuzu/)：一万二千字，说明 · 正文五节 · 并读 · 附记，v0.3.0
 
 ## 安卓离线包
-- 道德经 APK 2.14.3（30.6 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/daodejing-2.14.3.apk
-- 易传 APK 1.50.0（5.3 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/yijing-1.50.0.apk
-- 心经通释 APK 1.1.0（4.0 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/xinjing-1.1.0.apk
-- 庄子 APK 1.33.0（1.7 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/zhuangzi-1.33.0.apk
-- 金刚经 APK 1.0.2（2.7 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/jingang-1.0.2.apk
-- 坛经 APK 1.2.1（2.4 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/tanjing-1.2.1.apk
-- 三字经 APK 3.3（22.8 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/sanzijing-3.3.apk
-- 尚书 APK 0.3.9（0.5 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/shangshu-0.3.9.apk
-- 孟子 APK 0.37.0（3.9 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/mengzi-0.37.0.apk
-- 孝经 APK 0.1.5（1.1 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/xiaojing-0.1.5.apk
-- 论语 APK 0.16.44（19.3 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/lunyu-0.16.44.apk
-- 千字文 APK 0.5.4（7.9 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/qianziwen-0.5.4.apk
-- 甲骨文 APK 0.80.0（8.5 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/jiaguwen-0.80.0.apk
-- 大学 APK 1.0.1（16.6 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/daxue-1.0.1.apk
-- 中庸 APK 1.0.1（7.6 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/zhongyong-1.0.1.apk
-- 诗经 APK 0.3.174（37.5 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/daokedao-shijing-0.3.174.apk
-- 楞严经 APK 1.1.2（1.5 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/lengyan-1.1.2.apk
-- 春秋 APK 0.9.2（7.8 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/daokedao-chunqiu-v0.9.2.apk
-- 楞伽经 APK 0.8.5（0.7 MB）：https://q1z2q3-debug.github.io/runze-daokedao/apk/lengqie-0.8.5.apk
+- 道德经 APK 2.14.3（30.6 MB）：https://github.com/q1z2q3-debug/runze-daodejing/releases/download/apk-v2.14.3/daokedao-daodejing-v2.14.3.apk
+- 易传 APK 1.50.0（5.3 MB）：https://github.com/q1z2q3-debug/daokedao-yijing/releases/download/apk-v1.50.0/yijing-1.50.0.apk
+- 心经通释 APK 1.1.0（4.0 MB）：https://github.com/q1z2q3-debug/daokedao-xinjing/releases/download/apk-v1.1.0/xinjing-1.1.0.apk
+- 庄子 APK 1.33.0（1.7 MB）：https://github.com/q1z2q3-debug/daokedao-zhuangzi/releases/download/apk-v1.33.0/zhuangzi-1.33.0.apk
+- 金刚经 APK 1.0.2（2.7 MB）：https://github.com/q1z2q3-debug/daokedao-jingang/releases/download/apk-v1.0.2/jingang-1.0.2.apk
+- 坛经 APK 1.2.1（2.4 MB）：https://github.com/q1z2q3-debug/daokedao-tanjing/releases/download/apk-v1.2.1/tanjing-1.2.1.apk
+- 三字经 APK 3.3（22.8 MB）：https://github.com/q1z2q3-debug/daokedao-sanzijing/releases/download/apk-v3.3/sanzijing-3.3.apk
+- 尚书 APK 0.3.9（0.5 MB）：https://github.com/q1z2q3-debug/daokedao-shangshu/releases/download/apk-v0.3.9/daokedao-shangshu-v0.3.9.apk
+- 孟子 APK 0.37.0（3.9 MB）：https://github.com/q1z2q3-debug/daokedao-mengzi/releases/download/apk-v0.37.0/mengzi-0.37.0.apk
+- 孝经 APK 0.1.5（1.1 MB）：https://github.com/q1z2q3-debug/daokedao-xiaojing/releases/download/apk-v0.1.5/xiaojing-0.1.5.apk
+- 论语 APK 0.16.44（19.3 MB）：https://github.com/q1z2q3-debug/daokedao-lunyu/releases/download/apk-v0.16.44/lunyu-0.16.44.apk
+- 千字文 APK 0.5.4（7.9 MB）：https://github.com/q1z2q3-debug/daokedao-qianziwen/releases/download/apk-v0.5.4/qianziwen-0.5.4.apk
+- 甲骨文 APK 0.80.0（8.5 MB）：https://github.com/q1z2q3-debug/daokedao-jiaguwen/releases/download/apk-v0.80.0/jiaguwen-0.80.0.apk
+- 大学 APK 1.0.1（16.6 MB）：https://github.com/q1z2q3-debug/daokedao-daxue/releases/download/apk-v1.0.1/daxue-1.0.1.apk
+- 中庸 APK 1.0.1（7.6 MB）：https://github.com/q1z2q3-debug/daokedao-zhongyong/releases/download/apk-v1.0.1/zhongyong-1.0.1.apk
+- 诗经 APK 0.3.174（37.5 MB）：https://github.com/q1z2q3-debug/daokedao-shijing/releases
+- 楞严经 APK 1.1.2（1.5 MB）：https://github.com/q1z2q3-debug/daokedao-lengyan/releases/download/apk-v1.1.2/lengyan-1.1.2.apk
+- 春秋 APK 0.9.2（7.8 MB）：https://github.com/q1z2q3-debug/daokedao-chunqiu/releases
+- 楞伽经 APK 0.8.5（0.7 MB）：https://github.com/q1z2q3-debug/daokedao-lengqie/releases/download/apk-v0.8.5/daokedao-lengqie-v0.8.5.apk
 - 下载总入口：https://q1z2q3-debug.github.io/runze-daokedao/#apk（十五部已备 APK：经典九部＋四书续编《大学》《中庸》＋字学《甲骨文》＋蒙学《千字文》《三字经》）
 
 ## 页面
