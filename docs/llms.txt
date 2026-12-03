@@ -32,7 +32,7 @@
 - [论语](https://q1z2q3-debug.github.io/daokedao-lunyu/)：润泽说 道可道之论语，145.0 万字，511 课（512 页）+ 专题八篇 + 论文三篇，v0.16.44，未送 DOI 存档
 - [春秋](https://q1z2q3-debug.github.io/daokedao-chunqiu/)：润泽说 道可道之春秋，待计，255 篇（十二公）；襄公卷已毕（三十一年），昭公卷已毕（三十二年），定公卷已毕（十五年），哀公卷已毕（二十七年），全书 255 篇已毕，v0.9.2 全书校对＋机器入口修订版，已刊 CJ001–CJ255（全），v0.9.2，未送 DOI 存档
 - [孙子兵法](https://q1z2q3-debug.github.io/daokedao-sunzi/)：润泽说 道可道之孙子兵法，13.0 万字，13 篇 64 章；全书完卷（SZ064 用间·殷之兴也），v0.1.63，未送 DOI 存档
-- [左传](https://q1z2q3-debug.github.io/daokedao-zuozhuan/)：润泽说 道可道之左传，2.8 万字（隐公卷 11 格），12 公 255 格；隐公卷已成（ZZ001–ZZ011），v0.1.11，未送 DOI 存档
+- [左传](https://q1z2q3-debug.github.io/daokedao-zuozhuan/)：润泽说 道可道之左传，4.2 万字（隐公卷 11 格 + 桓公卷 7 格），12 公 255 格；隐公卷 11 格、桓公卷 1–7 年已成（ZZ001–ZZ018），v0.1.18，未送 DOI 存档
 - [楞严经](https://q1z2q3-debug.github.io/daokedao-lengyan/)：润泽说 道可道之楞严经，约 10.5 万字（105,218 字），56 节 + 59 图 + 考辨附录；十卷，v1.1.2，未送 DOI 存档
 - [楞伽经](https://q1z2q3-debug.github.io/daokedao-lengqie/)：润泽说 道可道之楞伽经，约 2.4 万字（23,818 字，深解成稿），12 节 + 13 图；四卷，v0.8.6，未送 DOI 存档
 
