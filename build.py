@@ -232,8 +232,8 @@ BOOKS = [
         title="润泽说 道可道之左传",
         en="Zuo Zhuan: Twelve Dukes, Two Hundred Fifty-Five Years",
         sub="十二公为卷、一年为格，共二百五十五格；每格十四节，故事图 HTML、义理图 SVG",
-        chars="10.2 万字（隐公 11 格 + 桓公 18 格 + 庄公 1–3 年，附卷末小结）", struct="12 公 255 格；隐公卷毕、桓公卷毕（ZZ001–ZZ029），庄公卷已成元年至三年（ZZ030–ZZ032）",
-        ver="v0.1.32",
+        chars="10.5 万字（隐公 11 格 + 桓公 18 格 + 庄公 1–4 年，附卷末小结）", struct="12 公 255 格；隐公卷毕、桓公卷毕（ZZ001–ZZ029），庄公卷已成元年至四年（ZZ030–ZZ033）",
+        ver="v0.1.33",
         site="https://q1z2q3-debug.github.io/daokedao-zuozhuan/",
         repo="https://github.com/q1z2q3-debug/daokedao-zuozhuan",
         doi="",
@@ -290,8 +290,8 @@ BOOKS = [
         title="润泽说 道可道之起信论",
         en="The Awakening of Faith: One Roll, Seven Sections, Section by Section",
         sub="一卷七节，一节七段，杯管模型贯穿，八幅义理图，雄东融西旁参，另立历代诸说小栏",
-        chars="约 4.1 万字（41,413 汉字，母本成型）", struct="7 节 + 8 图；一卷",
-        ver="v0.6.2",
+        chars="约 3.6 万字（35,852 汉字，母本成型）", struct="7 节 + 8 图；一卷",
+        ver="v0.4.1",
         site="https://q1z2q3-debug.github.io/daokedao-qixinlun/",
         repo="https://github.com/q1z2q3-debug/daokedao-qixinlun",
         doi="",
@@ -618,34 +618,6 @@ def build_index():
             return '<br><span style="font-size:13px;color:var(--muted);">该版本暂未开放下载</span>'
         label = f'APK {a["ver"]} · {a["size"]}' if a["mode"] == "direct" else "查看 Release 列表"
         return f'<br><a href="{a["dl"]}" style="font-size:13px;">{label}</a>'
-    # ---- 系列经典总览：佛教经典 / 其他经典 ----
-    ALL_BOOK = {b["key"]: b for b in BOOKS + EXTRA_BOOKS}
-    BUDDHIST_KEYS = ["xinjing", "jingang", "tanjing", "lengyan", "lengqie", "qixinlun", "liuzu"]
-    OTHER_GROUPS = [
-        ("道 · 易 · 诸子", ["daodejing", "yijing", "zhuangzi", "yinfujing"]),
-        ("经 部", ["shangshu", "shijing", "liji", "xiaojing", "chunqiu", "zuozhuan"]),
-        ("四 书", ["mengzi", "lunyu", "daxue", "zhongyong"]),
-        ("史 部", ["shiji"]),
-        ("字学 · 蒙学", ["jiaguwen", "qianziwen", "sanzijing"]),
-    ]
-    SHORT_FALLBACK = {"shijing": "诗经", "liji": "礼记", "shiji": "史记",
-        "jiaguwen": "甲骨文", "qianziwen": "千字文", "sanzijing": "三字经",
-        "daxue": "大学", "zhongyong": "中庸", "yinfujing": "阴符经", "liuzu": "六祖坛经"}
-    def _label(k):
-        b = ALL_BOOK.get(k, {})
-        return b.get("short") or SHORT_FALLBACK.get(k) or b.get("title", k)
-    def _site(k):
-        b = ALL_BOOK.get(k, {})
-        return b.get("site") or SITE + f"/books/{k}.html"
-    def _ov_tag(k):
-        return f'<a class="ov-tag" href="{_site(k)}">{H.escape(_label(k))}</a>'
-    ov_buddhist = '<div class="ov-grid">' + "".join(_ov_tag(k) for k in BUDDHIST_KEYS) + "</div>"
-    ov_other = "".join(
-        f'<div class="ov-group"><span class="ov-gname">{g}</span><div class="ov-grid">'
-        + "".join(_ov_tag(k) for k in ks) + "</div></div>"
-        for g, ks in OTHER_GROUPS)
-    ov_other_count = len(ALL_BOOK) - len(BUDDHIST_KEYS)
-
     rows = "".join(f"""<div class="row">
 <div class="no">{b['no']}</div>
 <div><h3><a href="{SITE}/books/{b['key']}.html">{b['title']}</a></h3>
@@ -689,11 +661,6 @@ def build_index():
     ]}
 
     body = f"""<style>
-.ov-grid{{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px;}}
-.ov-tag{{display:inline-block;padding:6px 13px;background:var(--paper2);border:1px solid var(--line);border-radius:4px;color:var(--ink);font-size:14px;}}
-.ov-tag:hover{{border-color:var(--accent);color:var(--accent);}}
-.ov-group{{margin:12px 0 4px;}}
-.ov-gname{{display:inline-block;font-size:12px;letter-spacing:.18em;color:var(--muted);margin:0 10px 6px 0;}}
 .apk-grid{{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:18px 0 10px;}}
 .apk-card{{display:block;background:var(--paper2);border:1px solid var(--line);padding:14px 12px 12px;text-align:center;color:var(--ink);}}
 .apk-card:hover{{border-color:var(--accent);}}
@@ -715,13 +682,6 @@ def build_index():
 <p class="lede">《道德经》《易传》《心经》，两千年来注家各说各话。这套读本只做一件事：把每个关键字放回它造出来的那一刻，再看它怎么长成一句话、一部经。字学《甲骨文》与蒙学《千字文》《三字经》另列于后，同归「道可道」名下。</p>
 
 <div class="def"><b>一句话定义：</b>「润泽说 道可道」是作者润泽（润泽博士）以同一套解释标尺——「佛说A，即非A，是名A」——重解《道德经》《易传》《心经》《庄子》《金刚经》《坛经》《尚书》《孟子》《论语》的九部读本系列，合计约 416 万字，六部有 DOI 存档，九部均有网页阅读版与断网可用的安卓包；另列字学《甲骨文》与蒙学《千字文》《三字经》，各自独立成库。</div>
-
-<h2>系列经典总览</h2>
-<p class="small">本系列已出经典分两类：<b>佛教经典</b>沿般若、心性、起信一线；<b>其他经典</b>含道易诸子、经部、四书、史部与字学蒙学，同归「道可道」名下。点击书名进入阅读版。</p>
-<h3>佛教经典（{len(BUDDHIST_KEYS)}）</h3>
-{ov_buddhist}
-<h3>其他经典（{ov_other_count}）</h3>
-{ov_other}
 
 <h2>经典读本</h2>
 <div class="list">{rows}</div>
