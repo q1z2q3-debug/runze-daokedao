@@ -232,8 +232,8 @@ BOOKS = [
         title="润泽说 道可道之左传",
         en="Zuo Zhuan: Twelve Dukes, Two Hundred Fifty-Five Years",
         sub="十二公为卷、一年为格，共二百五十五格；每格十四节，故事图 HTML、义理图 SVG",
-        chars="18.3 万字（隐公 11 格 + 桓公 18 格 + 庄公 1–26 年，附卷末小结）", struct="12 公 255 格；隐公卷毕、桓公卷毕（ZZ001–ZZ029），庄公卷已成元年至二十六年（ZZ030–ZZ055），含幽之同盟、曲沃受命、王子颓之乱、王城复辟、哀姜之入与晋杀群公子",
-        ver="v0.1.55",
+        chars="18.6 万字（隐公 11 格 + 桓公 18 格 + 庄公 1–27 年，附卷末小结）", struct="12 公 255 格；隐公卷毕、桓公卷毕（ZZ001–ZZ029），庄公卷已成元年至二十七年（ZZ030–ZZ056），含幽之同盟、曲沃受命、王子颓之乱、王城复辟、晋杀群公子与「战所畜」之论",
+        ver="v0.1.56",
         site="https://q1z2q3-debug.github.io/daokedao-zuozhuan/",
         repo="https://github.com/q1z2q3-debug/daokedao-zuozhuan",
         doi="",
@@ -253,7 +253,8 @@ BOOKS = [
                ("庄公卷 ZZ052 二十三年（君举必书·谮富子）", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz052.html"),
                ("庄公卷 ZZ053 二十四年（俭与侈·哀姜入）", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz053.html"),
                ("庄公卷 ZZ054 二十五年（有币无牲·晋杀群公子）", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz054.html"),
-               ("庄公卷 ZZ055 二十六年（术成则赏·士蒍为司空）", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz055.html")],
+               ("庄公卷 ZZ055 二十六年（术成则赏·士蒍为司空）", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz055.html"),
+               ("庄公卷 ZZ056 二十七年（战所畜也）", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz056.html")],
         claim="《左传》把《春秋》一行「某事某」的干字，还原成有人说话、有人犹豫、有人失手的过程。它是中国第一部把事讲完的史书，也是「礼」唯一可检验的现场。此本一公为卷、一年为格，二百五十五格，与已刊《春秋》同号对读：经看笔法，传看人事，三传异同另列一节。",
         body=[
             "每格十四节：章旨、经传、传文、校勘、字义与句读、今译、史要、三传异同、义理、时代之问、跨典、存疑、双卡、少年读。传文依《春秋左传正义》（杜预注、孔颖达疏），参校《国语》、清华简《系年》与今本《竹书纪年》；异文入校勘与存疑，不改传文。",
@@ -448,8 +449,6 @@ APK_BOOKS = [
          dl="https://github.com/q1z2q3-debug/daokedao-chunqiu/releases"),
     dict(key="lengqie", title="楞伽经", ver="0.8.6", size="0.8 MB", file="lengqie-0.8.6.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-lengqie/releases/download/apk-v0.8.6/daokedao-lengqie-v0.8.6.apk"),
-    dict(key="qixinlun", title="起信论", ver="0.6.3", size="0.9 MB", file="qixinlun-0.6.3.apk", mode="direct",
-         dl="https://github.com/q1z2q3-debug/daokedao-qixinlun/releases/download/apk-v0.6.3/daokedao-qixinlun-v0.6.3.apk"),
 ]
 
 APK_MAP = {b["key"]: b for b in APK_BOOKS}
