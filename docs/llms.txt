@@ -34,7 +34,7 @@
 - [左传](https://q1z2q3-debug.github.io/daokedao-zuozhuan/)：润泽说 道可道之左传，18.3 万字（隐公 11 格 + 桓公 18 格 + 庄公 1–26 年，附卷末小结），12 公 255 格；隐公卷毕、桓公卷毕（ZZ001–ZZ029），庄公卷已成元年至二十六年（ZZ030–ZZ055），含幽之同盟、曲沃受命、王子颓之乱、王城复辟、哀姜之入与晋杀群公子，v0.1.55，未送 DOI 存档
 - [楞严经](https://q1z2q3-debug.github.io/daokedao-lengyan/)：润泽说 道可道之楞严经，约 10.5 万字（105,218 字），56 节 + 59 图 + 考辨附录；十卷，v1.1.2，未送 DOI 存档
 - [楞伽经](https://q1z2q3-debug.github.io/daokedao-lengqie/)：润泽说 道可道之楞伽经，约 2.4 万字（23,818 字，深解成稿），12 节 + 13 图；四卷，v0.8.6，未送 DOI 存档
-- [起信论](https://q1z2q3-debug.github.io/daokedao-qixinlun/)：润泽说 道可道之起信论，约 3.6 万字（35,852 汉字，母本成型），7 节 + 8 图；一卷，v0.4.1，未送 DOI 存档
+- [起信论](https://q1z2q3-debug.github.io/daokedao-qixinlun/)：润泽说 道可道之起信论，约 4.2 万字（41,583 汉字，母本成型），7 节 + 8 图；一卷，v0.6.3，未送 DOI 存档
 - [圆觉经](https://q1z2q3-debug.github.io/daokedao-yuanjue/)：润泽说 道可道之圆觉经，v0.1.2 · 第一、二章七段样板成稿，余十章待回填，12 章；一卷，v0.1.2，未送 DOI 存档
 
 ## 字学与蒙学
