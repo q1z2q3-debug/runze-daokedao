@@ -318,8 +318,8 @@ BOOKS = [
         title="润泽说 道可道之圆觉经",
         en="The Complete Enlightenment Sutra: One Roll, Twelve Chapters",
         sub="一卷十二章，一章七段，杯管模型贯穿，十二菩萨请法，雄东融西旁参，另立历代诸说小栏",
-        chars="v0.1.2 · 第一、二章七段样板成稿，余十章待回填", struct="12 章；一卷",
-        ver="v0.1.2",
+        chars="v0.4.4 · 译年出处核清，义理断语自评复核；心经旁参入栏", struct="12 章；一卷",
+        ver="v0.4.4",
         site="https://q1z2q3-debug.github.io/daokedao-yuanjue/",
         repo="https://github.com/q1z2q3-debug/daokedao-yuanjue",
         doi="",
@@ -446,6 +446,8 @@ APK_BOOKS = [
          dl="https://github.com/q1z2q3-debug/daokedao-chunqiu/releases"),
     dict(key="lengqie", title="楞伽经", ver="0.8.6", size="0.8 MB", file="lengqie-0.8.6.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-lengqie/releases/download/apk-v0.8.6/daokedao-lengqie-v0.8.6.apk"),
+    dict(key="yuanjue", title="圆觉经", ver="0.4.4", size="0.8 MB", file="yuanjue-0.4.4.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-yuanjue/releases/download/apk-v0.4.4/daokedao-yuanjue-v0.4.4.apk"),
 ]
 
 APK_MAP = {b["key"]: b for b in APK_BOOKS}
