@@ -303,6 +303,24 @@ BOOKS = [
             "口径：梁·真谛译一卷 CBETA T1666、唐·实叉难陀译二卷 T1667，两译会勘并列、不立主从；真伪两存，传统传马鸣造、真谛译，近代疑伪之辨另置附录不入正文。判教归唯识—真常分系，佛典对读先《楞伽》藏识真心、次《楞严》常住真心、后《坛经》自性印心，起信论为一心二门枢纽。以五蕴杯管模型贯穿解读——杯为真如能容之体，管为生灭流转之流，熏习如风触杯管；八幅义理图手写生成，阅读版单文件自包含、断网可读。读法承系列「雄东融西」：东方心性智慧为体、西方现代学科为用，七节跨典互参各挂融西旁参（哲学／心理学／脑科学／系统科学／正念疗愈），类比标明不同层、不可等同、不以西学判教。",
         ],
     ),
+    dict(
+        key="yuanjue", no="20", short="圆觉经",
+        title="润泽说 道可道之圆觉经",
+        en="The Complete Enlightenment Sutra: One Roll, Twelve Chapters",
+        sub="一卷十二章，一章七段，杯管模型贯穿，十二菩萨请法，雄东融西旁参，另立历代诸说小栏",
+        chars="立项骨架 v0.1.0 · 通序与文殊章底本录入", struct="12 章；一卷",
+        ver="v0.1.0",
+        site="https://q1z2q3-debug.github.io/daokedao-yuanjue/",
+        repo="https://github.com/q1z2q3-debug/daokedao-yuanjue",
+        doi="",
+        extra=[("阅读版（单文件 HTML）", "https://q1z2q3-debug.github.io/daokedao-yuanjue/book.html")],
+        claim="全书只做一件事：以圆觉一心为纲，辨清净觉地本自圆满、何以有无明、如何由幻还觉、随顺圆修；十二菩萨次第请法，由因地、修证、辨妄断障到奉持流通。",
+        body=[
+            "体例：一卷十二章，一章七段——原文底本、章题释义、字源与名相、白话讲读、逐段深解、俗见勘破、跨典互参；每章末另挂「历代诸说」小栏，注家、要点、出处并陈，分歧两存，不替古人下断语。",
+            "主线：文殊问因地法行立圆觉一心之纲；普贤、普眼、清净慧、威德自在、圆觉明修行位次与方便观门；金刚藏、弥勒、辩音、净诸业障、普觉辨妄断障；贤善首结劝奉持流通。",
+            "口径：唐·佛陀多罗译一卷 CBETA T17n0842（大正藏第17册），单译孤本无别译对勘；真伪两存，近代吕澂、胡适及日本学界疑伪之辨另置附录不入正文。如来藏—真常唯心系圆顿一经，佛典对读《楞严》常住真心、《起信》一心二门、《坛经》自性印心，《楞伽》藏识为源头旁参。以五蕴杯管模型贯穿——杯为圆觉真心能容之体，管为迷悟流转之流；阅读版单文件自包含、断网可读。读法承系列「雄东融西」：东方心性智慧为体、西方现代学科为用，类比标明不同层、不可等同、不以西学判教。",
+        ],
+    ),
 ]
 
 EXTRA_BOOKS = [
@@ -618,6 +636,34 @@ def build_index():
             return '<br><span style="font-size:13px;color:var(--muted);">该版本暂未开放下载</span>'
         label = f'APK {a["ver"]} · {a["size"]}' if a["mode"] == "direct" else "查看 Release 列表"
         return f'<br><a href="{a["dl"]}" style="font-size:13px;">{label}</a>'
+    # ---- 系列经典总览：佛教经典 / 其他经典 ----
+    ALL_BOOK = {b["key"]: b for b in BOOKS + EXTRA_BOOKS}
+    BUDDHIST_KEYS = ["xinjing", "jingang", "tanjing", "lengyan", "lengqie", "qixinlun", "yuanjue", "liuzu"]
+    OTHER_GROUPS = [
+        ("道 · 易 · 诸子", ["daodejing", "yijing", "zhuangzi", "yinfujing"]),
+        ("经 部", ["shangshu", "shijing", "liji", "xiaojing", "chunqiu", "zuozhuan"]),
+        ("四 书", ["mengzi", "lunyu", "daxue", "zhongyong"]),
+        ("史 部", ["shiji"]),
+        ("字学 · 蒙学", ["jiaguwen", "qianziwen", "sanzijing"]),
+    ]
+    SHORT_FALLBACK = {"shijing": "诗经", "liji": "礼记", "shiji": "史记",
+        "jiaguwen": "甲骨文", "qianziwen": "千字文", "sanzijing": "三字经",
+        "daxue": "大学", "zhongyong": "中庸", "yinfujing": "阴符经", "liuzu": "六祖坛经"}
+    def _label(k):
+        b = ALL_BOOK.get(k, {})
+        return b.get("short") or SHORT_FALLBACK.get(k) or b.get("title", k)
+    def _site(k):
+        b = ALL_BOOK.get(k, {})
+        return b.get("site") or SITE + f"/books/{k}.html"
+    def _ov_tag(k):
+        return f'<a class="ov-tag" href="{_site(k)}">{H.escape(_label(k))}</a>'
+    ov_buddhist = '<div class="ov-grid">' + "".join(_ov_tag(k) for k in BUDDHIST_KEYS) + "</div>"
+    ov_other = "".join(
+        f'<div class="ov-group"><span class="ov-gname">{g}</span><div class="ov-grid">'
+        + "".join(_ov_tag(k) for k in ks) + "</div></div>"
+        for g, ks in OTHER_GROUPS)
+    ov_other_count = len(ALL_BOOK) - len(BUDDHIST_KEYS)
+
     rows = "".join(f"""<div class="row">
 <div class="no">{b['no']}</div>
 <div><h3><a href="{SITE}/books/{b['key']}.html">{b['title']}</a></h3>
