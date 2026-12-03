@@ -269,7 +269,7 @@ BOOKS = [
         en="The Surangama Sutra: Ten Rolls, Fifty-Six Sections, Section by Section",
         sub="十卷五十六节，一节六段，五十九幅义理图，另立历代诸说小栏",
         chars="约 10.5 万字（105,218 字）", struct="56 节 + 59 图 + 考辨附录；十卷",
-        ver="v1.1.2",
+        ver="v1.1.3",
         site="https://q1z2q3-debug.github.io/daokedao-lengyan/",
         repo="https://github.com/q1z2q3-debug/daokedao-lengyan",
         doi="",
@@ -406,6 +406,13 @@ EXTRA_BOOKS = [
          site="https://q1z2q3-debug.github.io/daokedao-liuzu/",
          repo="https://github.com/q1z2q3-debug/daokedao-liuzu",
          note="原拟作金刚经读本附录六，经作者判定不成立后移存本库并重写；附《金刚经》第十分、第十八分并读页。"),
+    dict(key="sunzi", no="21", group="专题", title="润泽说 道可道之孙子兵法",
+         sub="十三篇为卷、文意为章，六十四章，每章十四节",
+         chars="约 13.2 万字（131,695 字）", struct="64 章 + 896 节；故事图 HTML ＋义理图 SVG 各随章",
+         ver="v0.1.63",
+         site="https://q1z2q3-debug.github.io/daokedao-sunzi/",
+         repo="https://github.com/q1z2q3-debug/daokedao-sunzi",
+         note="底本宋本《十一家注孙子》（曹操注为主），参校《武经七书》本与银雀山汉墓竹简本，异文入校勘不改正文；诡道有界——只限战场对敌，不移植于同伴、契约与公共信息。"),
 ]
 
 # dl: 下载落点。direct = 该仓 Release 附件直链（API 已核实 name+size，curl 复核 200）；
@@ -444,8 +451,8 @@ APK_BOOKS = [
          dl="https://github.com/q1z2q3-debug/daokedao-zhongyong/releases/download/apk-v1.0.1/zhongyong-1.0.1.apk"),
     dict(key="shijing", title="诗经", ver="0.3.174", size="37.5 MB", file="daokedao-shijing-0.3.174.apk", mode="page",
          dl="https://github.com/q1z2q3-debug/daokedao-shijing/releases"),
-    dict(key="lengyan", title="楞严经", ver="1.1.2", size="1.5 MB", file="lengyan-1.1.2.apk", mode="direct",
-         dl="https://github.com/q1z2q3-debug/daokedao-lengyan/releases/download/apk-v1.1.2/lengyan-1.1.2.apk"),
+    dict(key="lengyan", title="楞严经", ver="1.1.3", size="2.6 MB", file="lengyan-1.1.3.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-lengyan/releases/download/apk-v1.1.3/lengyan-1.1.3.apk"),
     dict(key="chunqiu", title="春秋", ver="0.9.2", size="7.8 MB", file="daokedao-chunqiu-v0.9.2.apk", mode="page",
          dl="https://github.com/q1z2q3-debug/daokedao-chunqiu/releases"),
     dict(key="lengqie", title="楞伽经", ver="0.8.6", size="0.8 MB", file="lengqie-0.8.6.apk", mode="direct",
@@ -454,6 +461,8 @@ APK_BOOKS = [
          dl="https://github.com/q1z2q3-debug/daokedao-qixinlun/releases/download/apk-v0.6.3/daokedao-qixinlun-v0.6.3.apk"),
     dict(key="yuanjue", title="圆觉经", ver="0.4.4", size="0.8 MB", file="yuanjue-0.4.4.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-yuanjue/releases/download/apk-v0.4.4/daokedao-yuanjue-v0.4.4.apk"),
+    dict(key="sunzi", title="孙子兵法", ver="0.1.63", size="2.4 MB", file="sunzi-0.1.63.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-sunzi/releases/download/apk-v0.1.63/daokedao-sunzi-v0.1.63.apk"),
 ]
 
 APK_MAP = {b["key"]: b for b in APK_BOOKS}
@@ -658,7 +667,7 @@ def build_index():
     ALL_BOOK = {b["key"]: b for b in BOOKS + EXTRA_BOOKS}
     BUDDHIST_KEYS = ["xinjing", "jingang", "tanjing", "lengyan", "lengqie", "qixinlun", "yuanjue", "liuzu"]
     OTHER_GROUPS = [
-        ("道 · 易 · 诸子", ["daodejing", "yijing", "zhuangzi", "yinfujing"]),
+        ("道 · 易 · 诸子", ["daodejing", "yijing", "zhuangzi", "yinfujing", "sunzi"]),
         ("经 部", ["shangshu", "shijing", "liji", "xiaojing", "chunqiu", "zuozhuan"]),
         ("四 书", ["mengzi", "lunyu", "daxue", "zhongyong"]),
         ("史 部", ["shiji"]),
