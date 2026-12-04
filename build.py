@@ -232,8 +232,8 @@ BOOKS = [
         title="润泽说 道可道之左传",
         en="Zuo Zhuan: Twelve Dukes, Two Hundred Fifty-Five Years",
         sub="十二公为卷、一年为格，共二百五十五格；每格十四节，故事图 HTML、义理图 SVG",
-        chars="20.0 万字（隐 11 + 桓 18 + 庄 32 + 闵 2，附两卷末小结）", struct="12 公 255 格；隐公卷毕、桓公卷毕（ZZ001–ZZ029），庄公卷 32 格（ZZ030–ZZ061）全部成稿，终于「国将兴，听于民；将亡，听于神」与共仲贼子般；含幽之同盟、王子颓之乱、二五耦、毁家纾难、献捷三层、不夺其时诸义；庄公卷已附卷末小结",
-        ver="v0.1.64",
+        chars="20.0 万字（隐 11 + 桓 18 + 庄 32 + 闵 2，附三卷末小结）", struct="12 公 255 格；隐公卷毕、桓公卷毕（ZZ001–ZZ029），庄公卷 32 格（ZZ030–ZZ061）全部成稿，终于「国将兴，听于民；将亡，听于神」与共仲贼子般；含幽之同盟、王子颓之乱、二五耦、毁家纾难、献捷三层、不夺其时诸义；庄公卷已附卷末小结",
+        ver="v0.1.65",
         site="https://q1z2q3-debug.github.io/daokedao-zuozhuan/",
         repo="https://github.com/q1z2q3-debug/daokedao-zuozhuan",
         doi="",
@@ -458,10 +458,8 @@ APK_BOOKS = [
          dl="https://github.com/q1z2q3-debug/daokedao-lengqie/releases/download/apk-v0.8.6/daokedao-lengqie-v0.8.6.apk"),
     dict(key="qixinlun", title="起信论", ver="0.6.3", size="0.9 MB", file="qixinlun-0.6.3.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-qixinlun/releases/download/apk-v0.6.3/daokedao-qixinlun-v0.6.3.apk"),
-    dict(key="yuanjue", title="圆觉经", ver="0.4.9", size="0.8 MB", file="yuanjue-0.4.9.apk", mode="direct",
-         dl="https://github.com/q1z2q3-debug/daokedao-yuanjue/releases/download/apk-v0.4.9/daokedao-yuanjue-v0.4.9.apk"),
-    dict(key="sunzi", title="孙子兵法", ver="0.1.63", size="2.4 MB", file="sunzi-0.1.63.apk", mode="direct",
-         dl="https://github.com/q1z2q3-debug/daokedao-sunzi/releases/download/apk-v0.1.63/daokedao-sunzi-v0.1.63.apk"),
+    dict(key="yuanjue", title="圆觉经", ver="0.4.4", size="0.8 MB", file="yuanjue-0.4.4.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-yuanjue/releases/download/apk-v0.4.4/daokedao-yuanjue-v0.4.4.apk"),
 ]
 
 APK_MAP = {b["key"]: b for b in APK_BOOKS}
