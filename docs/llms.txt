@@ -70,7 +70,8 @@
 - 春秋 APK 0.9.2（7.8 MB）：https://github.com/q1z2q3-debug/daokedao-chunqiu/releases
 - 楞伽经 APK 0.8.6（0.8 MB）：https://github.com/q1z2q3-debug/daokedao-lengqie/releases/download/apk-v0.8.6/daokedao-lengqie-v0.8.6.apk
 - 起信论 APK 0.6.3（0.9 MB）：https://github.com/q1z2q3-debug/daokedao-qixinlun/releases/download/apk-v0.6.3/daokedao-qixinlun-v0.6.3.apk
-- 圆觉经 APK 0.4.4（0.8 MB）：https://github.com/q1z2q3-debug/daokedao-yuanjue/releases/download/apk-v0.4.4/daokedao-yuanjue-v0.4.4.apk
+- 圆觉经 APK 0.4.9（0.8 MB）：https://github.com/q1z2q3-debug/daokedao-yuanjue/releases/download/apk-v0.4.9/daokedao-yuanjue-v0.4.9.apk
+- 孙子兵法 APK 0.1.63（2.4 MB）：https://github.com/q1z2q3-debug/daokedao-sunzi/releases/download/apk-v0.1.63/daokedao-sunzi-v0.1.63.apk
 - 下载总入口：https://q1z2q3-debug.github.io/runze-daokedao/#apk（十五部已备 APK：经典九部＋四书续编《大学》《中庸》＋字学《甲骨文》＋蒙学《千字文》《三字经》）
 
 ## 页面
