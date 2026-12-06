@@ -12,7 +12,7 @@
 | 金刚经通释 | 1.0.2 | 《金刚经》三十二分逐分通释，少儿共读与成人研学两页对读 | [阅读站](https://q1z2q3-debug.github.io/daokedao-jingang/) | [apk-v1.0.2](https://github.com/q1z2q3-debug/daokedao-jingang/releases/tag/apk-v1.0.2) |
 | 六祖坛经 · 重校本 | 0.3.0 | 《六祖坛经》十品逐品通释，禅门宗旨白话导读，供亲子共读与成人研学 | [阅读站](https://q1z2q3-debug.github.io/daokedao-liuzu/) | — |
 | 论语通释 | 0.16.44 | 《论语》二十篇逐章通释，亲子共读与成人研学 | [阅读站](https://q1z2q3-debug.github.io/daokedao-lunyu/) | [apk-v0.16.44](https://github.com/q1z2q3-debug/daokedao-lunyu/releases/tag/apk-v0.16.44) |
-| 蒙学 · 唐诗 | 1.7.2 | 《唐诗》九十九首（全为唐作）逐课通释，儿童／家长两页对读，声调线谱＋田字格＋字源＋跟读 | [阅读站](https://q1z2q3-debug.github.io/daokedao-tangshi/) | — |
+| 蒙学 · 唐诗 | 1.7.2 | 《唐诗》九十九首（全为唐作）逐课通释，儿童／家长两页对读，声调线谱＋田字格＋字源＋跟读 | [阅读站](https://q1z2q3-debug.github.io/daokedao-tangshi/) | [apk-v1.7.2](https://github.com/q1z2q3-debug/daokedao-tangshi/releases/tag/apk-v1.7.2) |
 | 少儿启蒙国学读本 · 三字经 | 4.24 | 《三字经》二百零一课逐课通释，少儿共读与成人研学两页对读 | [阅读站](https://q1z2q3-debug.github.io/daokedao-sanzijing/) | [v4.24](https://github.com/q1z2q3-debug/daokedao-sanzijing/releases/tag/v4.24) |
 | 尚书通释 | 0.3.9 | 《尚书》今古文篇目通释、历代注疏存疑标注，供校读与研学参考 | [阅读站](https://q1z2q3-debug.github.io/daokedao-shangshu/) | [apk-v0.3.9](https://github.com/q1z2q3-debug/daokedao-shangshu/releases/tag/apk-v0.3.9) |
 | 易传通释 | 1.50.0 | 《周易》经传通释，卦爻象数与义理并陈，供少儿共读与成人研学 | [阅读站](https://q1z2q3-debug.github.io/daokedao-yijing/) | [apk-v1.50.0](https://github.com/q1z2q3-debug/daokedao-yijing/releases/tag/apk-v1.50.0) |
