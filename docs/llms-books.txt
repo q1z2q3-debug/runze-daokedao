@@ -43,6 +43,7 @@
 |---|---|---|---|
 | 千字文 | [daokedao-qianziwen](https://github.com/q1z2q3-debug/daokedao-qianziwen) | [阅读站](https://q1z2q3-debug.github.io/daokedao-qianziwen/) | 0.5.4 |
 | 三字经 | [daokedao-sanzijing](https://github.com/q1z2q3-debug/daokedao-sanzijing) | [阅读站](https://q1z2q3-debug.github.io/daokedao-sanzijing/) | v3.3 |
+| 唐诗 | [daokedao-tangshi](https://github.com/q1z2q3-debug/daokedao-tangshi) | [阅读站](https://q1z2q3-debug.github.io/daokedao-tangshi/) · [封面](https://q1z2q3-debug.github.io/daokedao-tangshi/fig/%E5%B0%81%E9%9D%A2-%E9%81%93%E5%8F%AF%E9%81%93%E4%B9%8B%E5%94%90%E8%AF%97.jpg) | v1.7.2 |
 
 ## 安卓离线包
 
