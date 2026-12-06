@@ -48,6 +48,7 @@
 - [润泽说 道可道之中庸](https://q1z2q3-debug.github.io/daokedao-zhongyong/)：33 章，三十三章；附图 33 页、附录 7 件，v1.0.1
 - [润泽说 道可道之黄帝阴符经](https://q1z2q3-debug.github.io/daokedao-yinfujing/)：三章，三章三十一句；逐句六段体例，v1.0.0
 - [润泽说 道可道之六祖坛经 · 自性五句与风幡公案](https://q1z2q3-debug.github.io/daokedao-liuzu/)：一万二千字，说明 · 正文五节 · 并读 · 附记，v0.3.0
+- [润泽说 道可道之心之力](https://q1z2q3-debug.github.io/daokedao-xinzhili/)：76 目　30.63 万字，七卷三十五章 + 附章乙 + 附录四种；84 图，v2.7.0
 
 ## 安卓离线包
 - 道德经 APK 2.14.3（30.6 MB）：https://github.com/q1z2q3-debug/runze-daodejing/releases/download/apk-v2.14.3/daokedao-daodejing-v2.14.3.apk
@@ -71,7 +72,8 @@
 - 楞伽经 APK 0.8.6（0.8 MB）：https://github.com/q1z2q3-debug/daokedao-lengqie/releases/download/apk-v0.8.6/daokedao-lengqie-v0.8.6.apk
 - 起信论 APK 0.6.3（0.9 MB）：https://github.com/q1z2q3-debug/daokedao-qixinlun/releases/download/apk-v0.6.3/daokedao-qixinlun-v0.6.3.apk
 - 圆觉经 APK 0.4.9（0.8 MB）：https://github.com/q1z2q3-debug/daokedao-yuanjue/releases/download/apk-v0.4.9/daokedao-yuanjue-v0.4.9.apk
-- 下载总入口：https://q1z2q3-debug.github.io/runze-daokedao/#apk（十五部已备 APK：经典九部＋四书续编《大学》《中庸》＋字学《甲骨文》＋蒙学《千字文》《三字经》）
+- 心之力 APK 2.7.0（2.7 MB）：https://github.com/q1z2q3-debug/daokedao-xinzhili/releases/download/apk-v2.7.0/daokedao-xinzhili-v2.7.0.apk
+- 下载总入口：https://q1z2q3-debug.github.io/runze-daokedao/#apk（二十二部已备 APK：经典九部＋佛典续编《楞严》《楞伽》《起信》《圆觉》＋《诗经》《礼记》《史记》《左传》《春秋》＋四书续编《大学》《中庸》＋字学《甲骨文》＋蒙学《千字文》《三字经》＋专题《心之力》《阴符经》《六祖坛经》）
 
 ## 页面
 - 系列总览：https://q1z2q3-debug.github.io/runze-daokedao/
