@@ -39,7 +39,7 @@
 
 ## 字学与蒙学
 - [润泽说 道可道之诗经](https://q1z2q3-debug.github.io/daokedao-shijing/)：305 / 305 篇，305 篇 + 610 图 + 305 段朗读，v0.3.174 · 全书终校与离线包
-- [润泽说 道可道之礼记](https://q1z2q3-debug.github.io/daokedao-liji/)：2642 课　约 28.95 万字，49 篇全毕；已刊 2642 课 + 2642 图二 + 2219 图一源文（383 课图一待补），v0.1.337
+- [润泽说 道可道之礼记](https://q1z2q3-debug.github.io/daokedao-liji/)：2642 课　约 28.95 万字，49 篇全毕；已刊 2642 课 + 2642 图二 + 2231 图一源文（371 课图一待补），v0.1.338
 - [润泽说 道可道之史记](https://q1z2q3-debug.github.io/daokedao-shiji/)：2407 课　约 26.16 万字，49 篇；已刊 2407 课 + 4814 图，v0.11.88 · 孝武本纪
 - [润泽说 道可道之甲骨文](https://q1z2q3-debug.github.io/daokedao-jiaguwen/)：77 卷，924 字位；详解 372 条，v0.80.0
 - [润泽说 蒙学之千字文](https://q1z2q3-debug.github.io/daokedao-qianziwen/)：33 课，三十三课，依句意分课，v0.5.4
