@@ -584,8 +584,8 @@ APK_BOOKS = [
          dl="https://github.com/q1z2q3-debug/daokedao-yuanjue/releases/download/apk-v0.4.9/daokedao-yuanjue-v0.4.9.apk"),
     dict(key="xinzhili", title="心之力", ver="2.7.0", size="2.7 MB", file="xinzhili-2.7.0.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-xinzhili/releases/download/apk-v2.7.0/daokedao-xinzhili-v2.7.0.apk"),
-    dict(key="tangshi", title="唐诗", ver="1.7.2", size="63 MB", file="tangshi-v1.7.2.apk", mode="direct",
-         dl="https://github.com/q1z2q3-debug/daokedao-tangshi/releases/download/apk-v1.7.2/daokedao-tangshi-v1.7.2.apk"),
+    dict(key="tangshi", title="唐诗", ver="1.7.3", size="63 MB", file="tangshi-v1.7.3.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-tangshi/releases/download/apk-v1.7.3/daokedao-tangshi-v1.7.3.apk"),
 ]
 
 APK_MAP = {b["key"]: b for b in APK_BOOKS}
