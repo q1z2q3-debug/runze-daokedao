@@ -74,7 +74,7 @@
 - 起信论 APK 0.6.3（0.9 MB）：https://github.com/q1z2q3-debug/daokedao-qixinlun/releases/download/apk-v0.6.3/daokedao-qixinlun-v0.6.3.apk
 - 圆觉经 APK 0.4.9（0.8 MB）：https://github.com/q1z2q3-debug/daokedao-yuanjue/releases/download/apk-v0.4.9/daokedao-yuanjue-v0.4.9.apk
 - 心之力 APK 2.7.0（2.7 MB）：https://github.com/q1z2q3-debug/daokedao-xinzhili/releases/download/apk-v2.7.0/daokedao-xinzhili-v2.7.0.apk
-- 唐诗 APK 1.7.4（63 MB）：https://github.com/q1z2q3-debug/daokedao-tangshi/releases/download/apk-v1.7.4/daokedao-tangshi-v1.7.4.apk
+- 唐诗 APK 1.7.5（63 MB）：https://github.com/q1z2q3-debug/daokedao-tangshi/releases/download/apk-v1.7.5/daokedao-tangshi-v1.7.5.apk
 - 下载总入口：https://q1z2q3-debug.github.io/runze-daokedao/#apk（二十三部已备 APK：经典九部＋佛典续编《楞严》《楞伽》《起信》《圆觉》＋《诗经》《礼记》《史记》《左传》《春秋》＋四书续编《大学》《中庸》＋字学《甲骨文》＋蒙学《千字文》《三字经》《唐诗》＋专题《心之力》《阴符经》《六祖坛经》）
 
 ## 页面
