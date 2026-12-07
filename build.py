@@ -548,7 +548,7 @@ EXTRA_BOOKS = [
          repo="https://github.com/q1z2q3-debug/daokedao-xinzhili",
          note="底本为网络通行本，源流不明，一字不改；据跋中数字与七处同音错字，判为同谱系校改扩写本，两本对勘并列存疑。"),
     dict(key="maoshi", no="22", group="专题", title="润泽说 道可道之毛诗证境",
-         sub="以六十七首诗词为经，以其人生境遇为纬；七卷三十五题，附编五种",
+         sub="以六十七首诗词为经，以其人生境遇为纬；七卷三十五题，附编五种；另出少儿注音本（三年级可读，难字标音）",
          chars="七卷三十五题", struct="七卷 + 附编五种（系年考、托名辨、改字台账、存目、诗法）",
          ver="v0.2.0",
          site="https://q1z2q3-debug.github.io/daokedao-maoshi/",
