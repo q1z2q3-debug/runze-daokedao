@@ -232,8 +232,8 @@ BOOKS = [
         title="润泽说 道可道之左传",
         en="Zuo Zhuan: Twelve Dukes, Two Hundred Fifty-Five Years",
         sub="十二公为卷、一年为格，共二百五十五格；每格十四节，故事图 HTML、义理图 SVG",
-        chars="151.0 万字（隐 11 + 桓 18 + 庄 32 + 闵 2 + 僖 33 + 文 18 + 宣 18 + 成 18 全卷 + 襄 昭 1 年 年，附七卷末小结）", struct="12 公 255 格；隐公卷毕、桓公卷毕（ZZ001–ZZ029），庄公卷 32 格（ZZ030–ZZ061）全部成稿，终于「国将兴，听于民；将亡，听于神」与共仲贼子般；含幽之同盟、王子颓之乱、二五耦、毁家纾难、献捷三层、不夺其时诸义；庄公、闵公卷均附卷末小结；僖公卷起于 ZZ064 元年（师无私焉·侯伯三事）",
-        ver="vv0.7.32",
+        chars="154.2 万字（隐 11 + 桓 18 + 庄 32 + 闵 2 + 僖 33 + 文 18 + 宣 18 + 成 18 全卷 + 襄 31 + 昭 2 年，附八卷末小结）", struct="12 公 255 格；隐公卷毕、桓公卷毕（ZZ001–ZZ029），庄公卷 32 格（ZZ030–ZZ061）全部成稿，终于「国将兴，听于民；将亡，听于神」与共仲贼子般；含幽之同盟、王子颓之乱、二五耦、毁家纾难、献捷三层、不夺其时诸义；庄公、闵公卷均附卷末小结；僖公卷起于 ZZ064 元年（师无私焉·侯伯三事）",
+        ver="v0.7.33",
         site="https://q1z2q3-debug.github.io/daokedao-zuozhuan/",
         repo="https://github.com/q1z2q3-debug/daokedao-zuozhuan",
         doi="",
@@ -371,7 +371,7 @@ BOOKS = [
                ("襄公卷 ZZ167 十七年（宋国区区而有诅有祝·有诅有祝）", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz167.html"),
                ("襄公卷 ZZ168 十八年（在其君之德也·君德）", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz168.html"),
                ("襄公卷 ZZ169 十九年（在我而已·在我而已）", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz169.html"),
-               ("襄公卷 ZZ173 二十三年（美疢不如恶石）", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz173.html")],
+               ("昭公二年 ZZ183（周礼尽在鲁矣）", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz183.html")],
         claim="《左传》把《春秋》一行「某事某」的干字，还原成有人说话、有人犹豫、有人失手的过程。它是中国第一部把事讲完的史书，也是「礼」唯一可检验的现场。此本一公为卷、一年为格，二百五十五格，与已刊《春秋》同号对读：经看笔法，传看人事，三传异同另列一节。",
         body=[
             "每格十四节：章旨、经传、传文、校勘、字义与句读、今译、史要、三传异同、义理、时代之问、跨典、存疑、双卡、少年读。传文依《春秋左传正义》（杜预注、孔颖达疏），参校《国语》、清华简《系年》与今本《竹书纪年》；异文入校勘与存疑，不改传文。",
@@ -547,6 +547,13 @@ EXTRA_BOOKS = [
          site="https://q1z2q3-debug.github.io/daokedao-xinzhili/",
          repo="https://github.com/q1z2q3-debug/daokedao-xinzhili",
          note="底本为网络通行本，源流不明，一字不改；据跋中数字与七处同音错字，判为同谱系校改扩写本，两本对勘并列存疑。"),
+    dict(key="maoshi", no="22", group="专题", title="润泽说 道可道之毛诗证境",
+         sub="以六十七首诗词为经，以其人生境遇为纬；七卷三十五题，附编五种",
+         chars="七卷三十五题", struct="七卷 + 附编五种（系年考、托名辨、改字台账、存目、诗法）",
+         ver="v0.2.0",
+         site="https://q1z2q3-debug.github.io/daokedao-maoshi/",
+         repo="https://github.com/q1z2q3-debug/daokedao-maoshi",
+         note="诗改在后、境在前，用后改之诗推当年之必失真，故四版逐句台账、对不上者留空；系年只到年季者不凑月日；托名误系者不入正编。"),
 ]
 
 # dl: 下载落点。direct = 该仓 Release 附件直链（API 已核实 name+size，curl 复核 200）；
