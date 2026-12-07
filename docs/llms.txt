@@ -52,7 +52,7 @@
 - [润泽说 道可道之黄帝阴符经](https://q1z2q3-debug.github.io/daokedao-yinfujing/)：三章，三章三十一句；逐句六段体例，v1.0.0
 - [润泽说 道可道之六祖坛经 · 自性五句与风幡公案](https://q1z2q3-debug.github.io/daokedao-liuzu/)：一万二千字，说明 · 正文五节 · 并读 · 附记，v0.3.0
 - [润泽说 道可道之心之力](https://q1z2q3-debug.github.io/daokedao-xinzhili/)：76 目　30.63 万字，七卷三十五章 + 附章乙 + 附录四种；84 图，v2.7.0
-- [润泽说 道可道之毛诗证境](https://q1z2q3-debug.github.io/daokedao-maoshi/)：七卷四十八题，七卷 + 附编五种（系年考、托名辨、改字台账、存目、诗法），v0.54.0
+- [润泽说 道可道之毛诗证境](https://q1z2q3-debug.github.io/daokedao-maoshi/)：七卷四十八题，七卷 + 附编八种（系年考、托名辨、改字台账、存目、诗法、广目、补诗、总图），v0.55.0
 
 ## 安卓离线包
 - 道德经 APK 2.14.3（30.6 MB）：https://github.com/q1z2q3-debug/runze-daodejing/releases/download/apk-v2.14.3/daokedao-daodejing-v2.14.3.apk
@@ -80,6 +80,7 @@
 - 心之力 APK 2.7.0（2.7 MB）：https://github.com/q1z2q3-debug/daokedao-xinzhili/releases/download/apk-v2.7.0/daokedao-xinzhili-v2.7.0.apk
 - 唐诗 APK 1.7.6（63 MB）：https://github.com/q1z2q3-debug/daokedao-tangshi/releases/download/apk-v1.7.6/daokedao-tangshi-v1.7.6.apk
 - 宋诗 APK 0.7.3（35.7 MB）：https://github.com/q1z2q3-debug/daokedao-songshi/releases/download/apk-v0.7.3/daokedao-songshi-v0.7.3.apk
+- 毛诗证境 APK 0.55.0（5.0 MB）：https://github.com/q1z2q3-debug/daokedao-maoshi/releases/download/apk-v0.55.0/daokedao-maoshi-v0.55.0.apk
 - 下载总入口：https://q1z2q3-debug.github.io/runze-daokedao/#apk（二十四部已备 APK：经典九部＋佛典续编《楞严》《楞伽》《起信》《圆觉》＋《诗经》《礼记》《史记》《左传》《春秋》＋四书续编《大学》《中庸》＋字学《甲骨文》＋蒙学《千字文》《三字经》《唐诗》《宋诗》＋专题《心之力》《阴符经》《六祖坛经》）
 
 ## 页面

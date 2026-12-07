@@ -555,9 +555,9 @@ EXTRA_BOOKS = [
          repo="https://github.com/q1z2q3-debug/daokedao-xinzhili",
          note="底本为网络通行本，源流不明，一字不改；据跋中数字与七处同音错字，判为同谱系校改扩写本，两本对勘并列存疑。"),
     dict(key="maoshi", no="22", group="专题", title="润泽说 道可道之毛诗证境",
-         sub="以六十七首诗词为经，以其人生境遇为纬；七卷四十八题，附编五种；正编四十八章全讫，附编六种已成，广目系年九十八项，补诗编二十首、七卷总图七幅（v0.53.0）；另出少儿注音本（难字标音）、正文一句一读不用表格，与书法幅（每章一幅；五式章法、五款毛笔字轮换，不重样）",
-         chars="七卷四十八题", struct="七卷 + 附编五种（系年考、托名辨、改字台账、存目、诗法）",
-         ver="v0.54.0",
+         sub="以四十八题诗词为经，以其人生境遇为纬；七卷四十八题全讫，附编八种（系年考、托名辨、改字台账、存目、诗法、广目系年九十八项、补诗编二十项、七卷总图七幅含年度密度带）；新增全书目录页（一章三入口）与安卓离线包（v0.55.0，零权限断网可读）；另出少儿注音本（难字标音）、正文一句一读不用表格，与书法幅（每章一幅；五式章法、五款毛笔字轮换，不重样）",
+         chars="七卷四十八题", struct="七卷 + 附编八种（系年考、托名辨、改字台账、存目、诗法、广目、补诗、总图）",
+         ver="v0.55.0",
          site="https://q1z2q3-debug.github.io/daokedao-maoshi/",
          repo="https://github.com/q1z2q3-debug/daokedao-maoshi",
          note="诗改在后、境在前，用后改之诗推当年之必失真，故四版逐句台账、对不上者留空；系年只到年季者不凑月日；托名误系者不入正编。"),
@@ -617,6 +617,8 @@ APK_BOOKS = [
          dl="https://github.com/q1z2q3-debug/daokedao-tangshi/releases/download/apk-v1.7.6/daokedao-tangshi-v1.7.6.apk"),
     dict(key="songshi", title="宋诗", ver="0.7.3", size="35.7 MB", file="songshi-v0.7.3.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-songshi/releases/download/apk-v0.7.3/daokedao-songshi-v0.7.3.apk"),
+    dict(key="maoshi", title="毛诗证境", ver="0.55.0", size="5.0 MB", file="daokedao-maoshi-v0.55.0.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-maoshi/releases/download/apk-v0.55.0/daokedao-maoshi-v0.55.0.apk"),
 ]
 
 APK_MAP = {b["key"]: b for b in APK_BOOKS}
