@@ -550,7 +550,7 @@ EXTRA_BOOKS = [
     dict(key="maoshi", no="22", group="专题", title="润泽说 道可道之毛诗证境",
          sub="以六十七首诗词为经，以其人生境遇为纬；七卷三十五题，附编五种；卷三十二题已收口，卷四已开卷；另出少儿注音本（难字标音）、正文一句一读不用表格，与书法幅（每章一幅；五式章法、五款毛笔字轮换，不重样）",
          chars="七卷三十五题", struct="七卷 + 附编五种（系年考、托名辨、改字台账、存目、诗法）",
-         ver="v0.33.0",
+         ver="v0.34.0",
          site="https://q1z2q3-debug.github.io/daokedao-maoshi/",
          repo="https://github.com/q1z2q3-debug/daokedao-maoshi",
          note="诗改在后、境在前，用后改之诗推当年之必失真，故四版逐句台账、对不上者留空；系年只到年季者不凑月日；托名误系者不入正编。"),
