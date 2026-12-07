@@ -571,6 +571,8 @@ APK_BOOKS = [
          dl="https://github.com/q1z2q3-debug/daokedao-shangshu/releases/download/apk-v0.3.9/daokedao-shangshu-v0.3.9.apk"),
     dict(key="mengzi", title="孟子", ver="0.37.0", size="3.9 MB", file="mengzi-0.37.0.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-mengzi/releases/download/apk-v0.37.0/mengzi-0.37.0.apk"),
+    dict(key="liji", title="礼记", ver="0.1.370", size="31.5 MB", file="liji-0.1.370.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-liji/releases/download/apk-v0.1.370/daokedao-liji-v0.1.370.apk"),
     dict(key="xiaojing", title="孝经", ver="0.1.5", size="1.1 MB", file="xiaojing-0.1.5.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-xiaojing/releases/download/apk-v0.1.5/xiaojing-0.1.5.apk"),
     dict(key="lunyu", title="论语", ver="0.16.44", size="19.3 MB", file="lunyu-0.16.44.apk", mode="direct",

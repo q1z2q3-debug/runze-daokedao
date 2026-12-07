@@ -62,6 +62,7 @@
 - 三字经 APK 3.3（22.8 MB）：https://github.com/q1z2q3-debug/daokedao-sanzijing/releases/download/apk-v3.3/sanzijing-3.3.apk
 - 尚书 APK 0.3.9（0.5 MB）：https://github.com/q1z2q3-debug/daokedao-shangshu/releases/download/apk-v0.3.9/daokedao-shangshu-v0.3.9.apk
 - 孟子 APK 0.37.0（3.9 MB）：https://github.com/q1z2q3-debug/daokedao-mengzi/releases/download/apk-v0.37.0/mengzi-0.37.0.apk
+- 礼记 APK 0.1.370（31.5 MB）：https://github.com/q1z2q3-debug/daokedao-liji/releases/download/apk-v0.1.370/daokedao-liji-v0.1.370.apk
 - 孝经 APK 0.1.5（1.1 MB）：https://github.com/q1z2q3-debug/daokedao-xiaojing/releases/download/apk-v0.1.5/xiaojing-0.1.5.apk
 - 论语 APK 0.16.44（19.3 MB）：https://github.com/q1z2q3-debug/daokedao-lunyu/releases/download/apk-v0.16.44/lunyu-0.16.44.apk
 - 千字文 APK 0.5.4（7.9 MB）：https://github.com/q1z2q3-debug/daokedao-qianziwen/releases/download/apk-v0.5.4/qianziwen-0.5.4.apk
