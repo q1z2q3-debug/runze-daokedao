@@ -1,5 +1,6 @@
 8506a0083cf32e543aa5d28a703330c0e2ffba226260acb9e2636e3ea2c7c0c9  daokedao-erya-v1.0.3.apk
 a6cf419c2b23800004bab71b98a726cdab80dad024fa705bdd6d43b145b93d2a  daokedao-maoshi-v0.55.0.apk
+b545b9ee666b4e6cfcc5d156bccd6ded58d7351f7cf2f4dced871c5e4b7544c5  daokedao-shiming-v1.0.0.apk
 ad7273178e6e0d9769c44d8d1eec8b4c1a4866543a323356273662256622d8cf  daokedao-shuowen-v0.1.0.apk
 d18f4b11c1d3e674178cd71aad8d8a5fb5171f9353db95e65daebe1c23e73770  daokedao-sunzi-v0.1.63.apk
 fabdae9e7e9d168c28e31eebe5d6b08b05e256e2247127f07e8daabbf2ff5a10  lengqie-0.8.6.apk
