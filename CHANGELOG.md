@@ -1,3 +1,10 @@
+## 2026-12-08 · 尔雅 v1.0.3（第二处占位符；v1.0.1/v1.0.2 俱为闪退包）
+
+- v1.0.2 仍闪退：`MainActivity.java` 的 `Color.parseColor("__PAPER__")` 未替换，`Unknown color` 崩于 `onCreate`——模板占位符不止包名一处。
+- v1.0.3 两处俱实装；出包脚本改为通用替换＋`__[A-Z][A-Z_]*__` 残留即拒出包；审计加「dex 内不得含占位符字面、须见 #F7F4EE」。
+- 总站卡片与二维码改指 `apk-v1.0.3`；`apk-v1.0.1`、`apk-v1.0.2` 两个 Release 与 tag 均已删除。
+- 包：`daokedao-erya-v1.0.3.apk`，versionCode 1003，2,739,174 B，SHA-256 `8506a0083cf32e543aa5d28a703330c0e2ffba226260acb9e2636e3ea2c7c0c9`。
+
 ## 2026-12-08 · 尔雅 v1.0.2（修闪退，旧包撤下）
 
 - 尔雅 v1.0.1 的 APK 打开即闪退：`MainActivity.java` 首行 `package __PACKAGE__;` 未替换，dex 内类为 `__PACKAGE__.MainActivity`，与 Manifest 的 `.MainActivity`（即 `com.runze.daokedaoerya.MainActivity`）不符，ClassNotFoundException。
