@@ -642,6 +642,8 @@ APK_BOOKS = [
          dl="https://github.com/q1z2q3-debug/daokedao-maoshi/releases/download/apk-v0.55.0/daokedao-maoshi-v0.55.0.apk"),
     dict(key="shuowen", title="说文解字", ver="0.1.0", size="42.1 MB", file="daokedao-shuowen-v0.1.0.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-shuowen/releases/download/apk-v0.1.0/daokedao-shuowen-v0.1.0.apk"),
+    dict(key="erya", title="尔雅", ver="1.0.1", size="2.6 MB", file="daokedao-erya-v1.0.1.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-erya/releases/download/apk-v1.0.1/daokedao-erya-v1.0.1.apk"),
 ]
 
 APK_MAP = {b["key"]: b for b in APK_BOOKS}
