@@ -1,3 +1,10 @@
+## 2026-12-08 · 尔雅 v1.0.2（修闪退，旧包撤下）
+
+- 尔雅 v1.0.1 的 APK 打开即闪退：`MainActivity.java` 首行 `package __PACKAGE__;` 未替换，dex 内类为 `__PACKAGE__.MainActivity`，与 Manifest 的 `.MainActivity`（即 `com.runze.daokedaoerya.MainActivity`）不符，ClassNotFoundException。
+- v1.0.2 已实装包名，`build_apk.sh` 改为编译前自动替换、替换未成即拒绝出包；总站 APK 卡与二维码改指 `apk-v1.0.2`，`apk-v1.0.1` 的 Release 与 tag 已删除，避免继续下载坏包。
+- 包：`daokedao-erya-v1.0.2.apk`，versionCode 1002，2,739,174 B，SHA-256 `c93813ed0217d46dc1f5d88d44afcaa3081582e116e8da7d394f93f3a04bf592`。
+- 审计口径补一门：`launchable-activity` 必须等于 `<package>.MainActivity` 且 `dexdump` 内存在同名类——只看 `aapt2 badging` 会漏过此错（badging 只读 Manifest）。
+
 ## 2026-12-08 · 尔雅入册（字学 26 号）并出离线包
 
 - 新书《润泽说 道可道之尔雅》入总站书目「字学」第 26 号（说文 25 号之后）：十九篇导读全满，一课双图＋田字格，v1.0.1；卡片「进入阅读」指向新站。
