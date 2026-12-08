@@ -53,6 +53,7 @@
 - [润泽说 道可道之六祖坛经 · 自性五句与风幡公案](https://q1z2q3-debug.github.io/daokedao-liuzu/)：一万二千字，说明 · 正文五节 · 并读 · 附记，v0.3.0
 - [润泽说 道可道之心之力](https://q1z2q3-debug.github.io/daokedao-xinzhili/)：76 目　30.63 万字，七卷三十五章 + 附章乙 + 附录四种；84 图，v2.7.0
 - [润泽说 道可道之毛诗证境](https://q1z2q3-debug.github.io/daokedao-maoshi/)：七卷四十八题，七卷 + 附编八种（系年考、托名辨、改字台账、存目、诗法、广目、补诗、总图），v0.55.0
+- [润泽说 道可道之读史](https://q1z2q3-debug.github.io/daokedao-ershisi/)：第一卷·三十章，九向 + 三十章（史记）+ 附编四种，v0.1.3
 
 ## 安卓离线包
 - 道德经 APK 2.14.3（30.6 MB）：https://github.com/q1z2q3-debug/runze-daodejing/releases/download/apk-v2.14.3/daokedao-daodejing-v2.14.3.apk
