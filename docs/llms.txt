@@ -26,7 +26,7 @@
 - [庄子](https://q1z2q3-debug.github.io/daokedao-zhuangzi/)：润泽说 道可道之庄子，29.8 万字，28 篇 + 附录（内七 / 外十五 / 杂六 / 法度），v1.33.0，DOI https://doi.org/10.5281/zenodo.24217537
 - [金刚经](https://q1z2q3-debug.github.io/daokedao-jingang/)：润泽说 道可道之金刚经，7.8 万字，32 分 + 后记 + 附录五篇，v1.0.2，DOI https://doi.org/10.5281/zenodo.24222027
 - [坛经](https://q1z2q3-debug.github.io/daokedao-tanjing/)：润泽说 道可道之坛经，4.0 万字，总序 + 凡例 + 十品 + 后记 + 附录三表，v1.2.1，DOI https://doi.org/10.5281/zenodo.24223179
-- [尚书](https://q1z2q3-debug.github.io/daokedao-shangshu/)：润泽说 道可道之尚书，26.0 万字，58 篇 + 7 附录 + 校勘台（511 条账目），v0.4.1，未送 DOI 存档
+- [尚书](https://q1z2q3-debug.github.io/daokedao-shangshu/)：润泽说 道可道之尚书，26.0 万字，58 篇 + 7 附录 + 校勘台（511 条账目），v0.4.2，未送 DOI 存档
 - [孟子](https://q1z2q3-debug.github.io/daokedao-mengzi/)：润泽说 道可道之孟子，57.1 万字，261 页 + 261 图 + 卷首页与全本离线版，v0.37.0，未送 DOI 存档
 - [孝经](https://q1z2q3-debug.github.io/daokedao-xiaojing/)：润泽说 道可道之孝经，5.4 万字，18 章 + 18 图 + 卷首四件与全本离线版，v0.1.5，未送 DOI 存档
 - [论语](https://q1z2q3-debug.github.io/daokedao-lunyu/)：润泽说 道可道之论语，145.0 万字，511 课（512 页）+ 专题八篇 + 论文三篇，v0.16.44，未送 DOI 存档
@@ -52,10 +52,10 @@
 - [润泽说 道可道之大学](https://q1z2q3-debug.github.io/daokedao-daxue/)：11 章，经一章、传十章；附图 11 页、附录 7 件，v1.0.1
 - [润泽说 道可道之中庸](https://q1z2q3-debug.github.io/daokedao-zhongyong/)：33 章，三十三章；附图 33 页、附录 7 件，v1.0.1
 - [润泽说 道可道之黄帝阴符经](https://q1z2q3-debug.github.io/daokedao-yinfujing/)：三章，三章三十一句；逐句六段体例，v1.0.0
-- [润泽说 道可道之六祖坛经 · 自性五句与风幡公案](https://q1z2q3-debug.github.io/daokedao-liuzu/)：一万二千字，说明 · 正文五节 · 并读 · 附记，v0.4.1
+- [润泽说 道可道之六祖坛经 · 自性五句与风幡公案](https://q1z2q3-debug.github.io/daokedao-liuzu/)：一万二千字，说明 · 正文五节 · 并读 · 附记，v0.4.2
 - [润泽说 道可道之心之力](https://q1z2q3-debug.github.io/daokedao-xinzhili/)：76 目　30.63 万字，七卷三十五章 + 附章乙 + 附录四种；84 图，v2.7.0
 - [润泽说 道可道之毛诗证境](https://q1z2q3-debug.github.io/daokedao-maoshi/)：七卷四十八题，七卷 + 附编八种（系年考、托名辨、改字台账、存目、诗法、广目、补诗、总图），v0.55.0
-- [润泽说 道可道之读史](https://q1z2q3-debug.github.io/daokedao-ershisi/)：第一卷·三十章，九向读事 + 五蕴读人（材料跨史、简帛、金石、考古）+ 三十章（史记）+ 五蕴模型附录 + 附编四种，v0.4.1
+- [润泽说 道可道之读史](https://q1z2q3-debug.github.io/daokedao-ershisi/)：第一卷·三十章，九向读事 + 五蕴读人（材料跨史、简帛、金石、考古）+ 三十章（史记）+ 五蕴模型附录 + 附编四种，v0.4.2
 
 ## 安卓离线包
 - 道德经 APK 2.14.3（30.6 MB）：https://github.com/q1z2q3-debug/runze-daodejing/releases/download/apk-v2.14.3/daokedao-daodejing-v2.14.3.apk
