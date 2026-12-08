@@ -1,3 +1,9 @@
+## 2026-12-09 · 方言 v1.0.0 入册（字学 29 号，小学五路之「域」）
+
+- 《方言》十三卷导读层全备（v1.0.0），入总站 `EXTRA_BOOKS` **no=29 · group 字学**，与说文（形·25）、尔雅（类·26）、释名（声·27）、广雅（广·28）并列，合成小学五路：形、类、声、广、域；首页与问答页三处「另列字学《甲骨文》《说文解字》《尔雅》《释名》《广雅》」文案同步补《方言》。
+- APK 首发：`daokedao-fangyan-v1.0.0.apk`，versionCode 1000，3,278,224 B，SHA-256 `ba05838748f5d130fdb13ce447f8f889f432f1b75cccadfdff52d9f0ab5449dc`；`APK_BOOKS` 加条目并指 `apk-v1.0.0` Release 直链，二维码 `docs/assets/apk-qr/fangyan.png`（1026×1026，cv2 解出原文）编码同一 Release 链（总站 apk/ 二进制不入库）。
+- 书库侧同步：`docs/dl/` 放包与 `SHA256SUMS.txt`，首页开下载块（`<!-- apk-dl:start -->` 包住，灌 APK 资产时剥除）；`apk_audit.py` BOOKS 补 `('fangyan','daokedao-fangyan','方言')`，`--only fangyan` 七门 1/1 PASS（报告 `APK-AUDIT-fangyan-v1.0.0.md`）。
+
 ## 2026-12-08 · 广雅 v1.0.0 入册（字学 28 号，小学四路之「广」）
 
 - 《广雅》十九篇导读层全备（v1.0.0），入总站 `EXTRA_BOOKS` **no=28 · group 字学**，与说文（形·25）、尔雅（类·26）、释名（声·27）并列，合成小学四路：形、类、声、广；首页与问答页三处「另列字学《甲骨文》《说文解字》《尔雅》《释名》」文案同步补《广雅》。
