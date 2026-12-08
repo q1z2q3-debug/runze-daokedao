@@ -1,3 +1,9 @@
+## 2026-12-08 · 释名 v1.0.0 入册（字学 27 号，小学第三足）
+
+- 《释名》八卷二十七篇导读层全备（v1.0.0），入总站 `EXTRA_BOOKS` **no=27 · group 字学**，与说文（形·25）、尔雅（类·26）并列；首页三处「另列字学《甲骨文》《说文解字》《尔雅》」文案同步补《释名》。
+- APK 首发：`daokedao-shiming-v1.0.0.apk`，versionCode 1000，4,768,966 B，SHA-256 `b545b9ee666b4e6cfcc5d156bccd6ded58d7351f7cf2f4dced871c5e4b7544c5`；`APK_BOOKS` 加条目并指 `apk-v1.0.0` Release 直链，二维码 `docs/assets/apk-qr/shiming.png` 编码同一 Release 链（总站 apk/ 二进制不入库）。
+- `apk_audit.py` 的 BOOKS 补 `('shiming','daokedao-shiming','释名')`；释名与尔雅两门 15/15 PASS。
+
 ## 2026-12-08 · 尔雅 v1.0.3（第二处占位符；v1.0.1/v1.0.2 俱为闪退包）
 
 - v1.0.2 仍闪退：`MainActivity.java` 的 `Color.parseColor("__PAPER__")` 未替换，`Unknown color` 崩于 `onCreate`——模板占位符不止包名一处。
