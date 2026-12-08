@@ -1,7 +1,7 @@
 ## 2026-12-08 · 广雅 v1.0.0 入册（字学 28 号，小学四路之「广」）
 
 - 《广雅》十九篇导读层全备（v1.0.0），入总站 `EXTRA_BOOKS` **no=28 · group 字学**，与说文（形·25）、尔雅（类·26）、释名（声·27）并列，合成小学四路：形、类、声、广；首页与问答页三处「另列字学《甲骨文》《说文解字》《尔雅》《释名》」文案同步补《广雅》。
-- APK 首发：`daokedao-guangya-v1.0.0.apk`，versionCode 1000，4,148,280 B，SHA-256 `ae49ffb582a55fed7b99fe368e5b7d90a03fde2a22b2dfe3e0275c70c5756742`；`APK_BOOKS` 加条目并指 `apk-v1.0.0` Release 直链，二维码 `docs/assets/apk-qr/guangya.png` 编码同一 Release 链（总站 apk/ 二进制不入库）。
+- APK 首发：`daokedao-guangya-v1.0.0.apk`，versionCode 1000，4,172,856 B，SHA-256 `3416609b3c3836a4a4d4c3e69721510f78da37e94e54151a0365ba3bcb8519f1`（重打包：底本缺字改标〔缺〕、字体子集按站点全量重建）；`APK_BOOKS` 加条目并指 `apk-v1.0.0` Release 直链，二维码 `docs/assets/apk-qr/guangya.png` 编码同一 Release 链（总站 apk/ 二进制不入库）。
 - 书库侧同步：`docs/dl/` 放包与 `SHA256SUMS.txt`，首页开下载块（`<!-- apk-dl:start -->` 包住，灌 APK 资产时剥除）。
 
 ## 2026-12-08 · 释名 v1.0.0 入册（字学 27 号，小学第三足）
