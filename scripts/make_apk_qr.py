@@ -17,6 +17,14 @@ for key, f in items:
     dl = dict(dl_pat.findall(src)).get(key, "")
     tracked = os.popen(f'git ls-files "docs/apk/{f}"').read().strip()
     url = f"{SITE}/apk/{f}" if tracked else (dl or f"{SITE}/apk/{f}")
-    img = qrcode.make(url, box_size=10, border=4)
+    # 长链（Release 直链 100+ 字符）模块密，10px/模块 小图解码器读不出；
+    # 自适应放大：整图不小于 1000px，静区 8 模块。
+    q = qrcode.QRCode(box_size=10, border=8, error_correction=qrcode.constants.ERROR_CORRECT_M)
+    q.add_data(url)
+    q.make(fit=True)
+    n = q.modules_count + 16
+    bs = max(10, -(-1000 // n))
+    img = q.make_image(fill_color="black", back_color="white")
+    img = img.resize((n * bs, n * bs), 0)
     img.save(f"docs/assets/apk-qr/{key}.png")
     print(key, url)
