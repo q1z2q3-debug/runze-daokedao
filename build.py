@@ -443,7 +443,9 @@ BOOKS = [
                ("卷六 述事守御 MZ041 鲁问（择务而从事）", "https://q1z2q3-debug.github.io/daokedao-mozi/ch/mz041.html"),
                ("卷六 述事守御 MZ042 公输（治于神者，众人不知其功）", "https://q1z2q3-debug.github.io/daokedao-mozi/ch/mz042.html"),
                ("卷六 守御 MZ043 备城门（守围城九法）", "https://q1z2q3-debug.github.io/daokedao-mozi/ch/mz043.html"),
-               ("卷六 守御 MZ044 备高临、MZ045 备梯、MZ046 备水（以机胜高，以远胜近）", "https://q1z2q3-debug.github.io/daokedao-mozi/ch/mz044.html")],
+               ("卷六 守御 MZ044 备高临（以机胜高，以远胜近）", "https://q1z2q3-debug.github.io/daokedao-mozi/ch/mz044.html"),
+               ("卷六 守御 MZ045 备梯（城高则梯不及）", "https://q1z2q3-debug.github.io/daokedao-mozi/ch/mz045.html"),
+               ("卷六 守御 MZ046 备水（审地势之高下）", "https://q1z2q3-debug.github.io/daokedao-mozi/ch/mz046.html")],
         claim="《墨子》五十三篇的四体分卷通释读本：论说、墨经、述事、守御四体分立，一篇一格。每格十四节，「真伪与晚出」为固定一节；图一按体分工（述事篇故事图、论说墨经篇论式图），图二义理图一句断语压底。",
         body=[
             "每格十四节：章旨、原文、校勘与句读、字义、今译、篇旨与结构、义理四论与反证、墨学之辨、名物与制度、时代之问、跨典、真伪与晚出、双卡、少年读。原文依孙诒让《墨子间诂》，参校毕沅、王念孙、俞樾；异文入校勘，不改原文。",
