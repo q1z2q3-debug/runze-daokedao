@@ -42,7 +42,7 @@
 - [润泽说 道可道之礼记](https://q1z2q3-debug.github.io/daokedao-liji/)：2642 课　约 28.95 万字，49 篇全毕；已刊 2642 课 + 2642 图二 + 2642 图一（图一 346 起为纸本精描，全帙已收满），0.1.370
 - [润泽说 道可道之史记](https://q1z2q3-debug.github.io/daokedao-shiji/)：2407 课　约 26.16 万字，49 篇；已刊 2407 课 + 4814 图，v0.11.88 · 孝武本纪
 - [润泽说 道可道之说文解字](https://q1z2q3-debug.github.io/daokedao-shuowen/)：540 课　约 25.89 万字，14 篇；540 部全满；540 课 + 540 图一 + 540 图二 + 540 田字格 + 52 定形，v0.1.0 · 五百四十部全满 · 离线包
-- [润泽说 道可道之尔雅](https://q1z2q3-debug.github.io/daokedao-erya/)：19 课　约 1.20 万字，19 篇全满；19 课 + 19 图一（纸本）+ 19 图二（义理 SVG）+ 19 田字格，v1.0.0 · 十九篇全满
+- [润泽说 道可道之尔雅](https://q1z2q3-debug.github.io/daokedao-erya/)：19 课　约 1.20 万字，19 篇全满；19 课 + 19 图一（纸本）+ 19 图二（义理 SVG）+ 19 田字格，v1.0.1 · 十九篇全满 · 导读层
 - [润泽说 道可道之甲骨文](https://q1z2q3-debug.github.io/daokedao-jiaguwen/)：77 卷，924 字位；详解 372 条，v0.80.0
 - [润泽说 蒙学之千字文](https://q1z2q3-debug.github.io/daokedao-qianziwen/)：33 课，三十三课，依句意分课，v0.5.4
 - [润泽说 少儿启蒙国学读本·三字经](https://q1z2q3-debug.github.io/daokedao-sanzijing/)：201 课，402 页；立人—知世—劝学，v3.3
