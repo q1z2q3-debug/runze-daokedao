@@ -366,7 +366,7 @@ BOOKS = [
                ("ZZ241 哀公十三年 可胜而弗能居（neng-sheng-bu-neng-ju）", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz241.html"),
                ("ZZ242 哀公十四年 需事之贼也（xu-shi-zhi-zei）", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz242.html"),
                ("ZZ243 哀公十五年 食焉不辟其难（shi-yan-bu-bi-qi-nan）", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz243.html"),
-               ("ZZ244", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz244.html"),
+               ("ZZ244 哀公十六年 周仁之谓信（zhou-ren-lv-yi·孔丘卒·白公之乱）", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz244.html"),
                ("襄公卷 ZZ166 十六年（歌诗必类·歌诗必类）", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz166.html"),
                ("襄公卷 ZZ167 十七年（宋国区区而有诅有祝·有诅有祝）", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz167.html"),
                ("襄公卷 ZZ168 十八年（在其君之德也·君德）", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz168.html"),
