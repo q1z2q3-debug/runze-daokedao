@@ -357,7 +357,7 @@ BOOKS = [
                ("哀公四年·楚袭梁霍：晋国未宁，安能恶于楚|https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz232.html", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz232.html"),
                ("哀公五年·柏人：私仇不及公，义之经也|https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz233.html", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz233.html"),
                ("哀公六年·城父三卜：由己率常，可矣|https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz234.html", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz234.html"),
-               ("ZZ235 哀公七年·百牢与入邾|https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz235.html", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz235.html"),
+               ("哀公七年·百牢与入邾：小以事大，信也|https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz235.html", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz235.html"),
                ("襄公卷 ZZ157 七年（为臣而君过而不悛·过而不悛）", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz157.html"),
                 ("襄公卷 ZZ158 八年（小国无文德而有武功·文德武功）", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz158.html"),
                 ("襄公卷 ZZ159 九年（我实不德而要人以盟·要盟非礼）", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz159.html"),
