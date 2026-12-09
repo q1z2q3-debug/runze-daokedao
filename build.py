@@ -588,6 +588,33 @@ BOOKS = [
             "口径：唐·佛陀多罗译一卷 CBETA T17n0842（大正藏第17册），单译孤本无别译对勘；真伪两存，近代吕澂、胡适及日本学界疑伪之辨另置附录不入正文。如来藏—真常唯心系圆顿一经，佛典对读《楞严》常住真心、《起信》一心二门、《坛经》自性印心，《楞伽》藏识为源头旁参。以五蕴杯管模型贯穿——杯为圆觉真心能容之体，管为迷悟流转之流；阅读版单文件自包含、断网可读。读法承系列「雄东融西」：东方心性智慧为体、西方现代学科为用，类比标明不同层、不可等同、不以西学判教。",
         ],
     ),
+        dict(
+            key="hanfeizi", no="29", group="诸子", short="韩非子",
+            title="润泽说 道可道之韩非子",
+            en="Han Feizi: Fifty-Five Chapters in Six Scrolls, Four Bodies",
+            sub="六卷五十五格，按今本篇第逐格推进；每格十四节，论式图／故事图／辩难图／法式图四体双图",
+            chars="HF001–HF055 已成（55 / 55 格，全书告竣，六卷完，附六卷卷末小结，母本纯汉字约 10.05 万字）",
+            struct="6 卷 55 格：卷一 9（HF001–HF009 初见秦、存韩、难言、爱臣、主道、有度、二柄、扬权、八奸）；卷二 10（HF010–HF019 十过、孤愤、说难、和氏、奸劫弑臣、亡征、三守、备内、南面、饰邪）；卷三 4（HF020–HF023 解老、喻老、说林上、说林下）；卷四 12（HF024–HF035 观行、安危、守道、用人、功名、大体、内储说上七术、内储说下六微、外储说左上／左下／右上／右下）；卷五 13（HF036–HF048 难一至难四、难势、问辩、问田、定法、说疑、诡使、六反、八说、八经）；卷六 7（HF049–HF055 五蠹、显学、忠孝、人主、饬令、心度、制分）",
+            ver="v0.1.61",
+            site="https://q1z2q3-debug.github.io/daokedao-hanfeizi/",
+            repo="https://github.com/q1z2q3-debug/daokedao-hanfeizi",
+            doi="",
+            extra=[("卷首（封面 · 扉页 · 前言 · 序 · 体例 · 卷表）", "https://q1z2q3-debug.github.io/daokedao-hanfeizi/book.html"),
+                   ("卷一 初见秦 HF001 初见秦（不期修古，不法常可）", "https://q1z2q3-debug.github.io/daokedao-hanfeizi/ch/hf001.html"),
+                   ("卷二 孤愤 HF011 孤愤（智术之士与当涂之人不两立）", "https://q1z2q3-debug.github.io/daokedao-hanfeizi/ch/hf011.html"),
+                   ("卷三 解老 HF020 解老（道者万物之所然）", "https://q1z2q3-debug.github.io/daokedao-hanfeizi/ch/hf020.html"),
+                   ("卷四 观行 HF024 观行（镜无见疵之罪）", "https://q1z2q3-debug.github.io/daokedao-hanfeizi/ch/hf024.html"),
+                   ("卷五 难一 HF036 难一（尧安在）", "https://q1z2q3-debug.github.io/daokedao-hanfeizi/ch/hf036.html"),
+                   ("卷五 定法 HF043 定法（法术二术）", "https://q1z2q3-debug.github.io/daokedao-hanfeizi/ch/hf043.html"),
+                   ("卷六 五蠹 HF049 五蠹（守株待兔）", "https://q1z2q3-debug.github.io/daokedao-hanfeizi/ch/hf049.html"),
+                   ("卷六 制分 HF055 制分（任数不任人·全书终）", "https://q1z2q3-debug.github.io/daokedao-hanfeizi/ch/hf055.html")],
+            claim="《韩非子》是先秦法家的集大成：法、术、势三字，五十五篇反复说，说到极处只剩「分」与「数」两个字。此本按今本篇第逐格推进，六卷五十五格，一格十四节：章旨、原文节录、校勘与句读、字义、今译、篇旨与结构、义理四论与反证、韩学之辨、名物与制度、时代之问、跨典、真伪与晚出、双卡、少年读。",
+            body=[
+                "底本用王先慎《韩非子集解》，参校识典古籍、古诗文网、子夜星、国学典籍网诸通行本；原文不确定处标「标疑」，不以己意充数——被否定的说法不删，入「存疑」两存。",
+                "双图双版，各用一体：图一「故事图／论式图／辩难图／法式图」单文件 HTML，按本篇体例分幕，只取原文实有之事，不编不演义；图二「义理图」手写 SVG，760×540，纸墨五色，一图一断语，断语压底。故事图不用 AI 生图，义理图不使位图。",
+                "义理四论与反证一节，每论必设一反证——反证立不住才留；此为本系列的读法，也是不敢自欺处。韩学之辨只辨异同、不排座次；忠孝一篇锋芒最利，与显学、五蠹合读方见其所对是「学」而非「德」。",
+            ],
+        ),
 ]
 
 EXTRA_BOOKS = [
@@ -1032,7 +1059,7 @@ def build_index():
     ALL_BOOK = {b["key"]: b for b in BOOKS + EXTRA_BOOKS}
     BUDDHIST_KEYS = ["xinjing", "jingang", "tanjing", "lengyan", "lengqie", "qixinlun", "yuanjue", "liuzu"]
     OTHER_GROUPS = [
-        ("道 · 易 · 诸子", ["daodejing", "yijing", "zhuangzi", "yinfujing"]),
+        ("道 · 易 · 诸子", ["daodejing", "yijing", "zhuangzi", "yinfujing", "hanfeizi"]),
         ("经 部", ["shangshu", "shijing", "liji", "xiaojing", "chunqiu", "zuozhuan"]),
         ("四 书", ["mengzi", "lunyu", "daxue", "zhongyong"]),
         ("史 部", ["shiji"]),
@@ -1040,7 +1067,8 @@ def build_index():
     ]
     SHORT_FALLBACK = {"shijing": "诗经", "liji": "礼记", "shiji": "史记",
         "jiaguwen": "甲骨文", "qianziwen": "千字文", "sanzijing": "三字经",
-        "daxue": "大学", "zhongyong": "中庸", "yinfujing": "阴符经", "liuzu": "六祖坛经"}
+        "daxue": "大学", "zhongyong": "中庸", "yinfujing": "阴符经", "liuzu": "六祖坛经",
+        "hanfeizi": "韩非子"}
     def _label(k):
         b = ALL_BOOK.get(k, {})
         return b.get("short") or SHORT_FALLBACK.get(k) or b.get("title", k)
