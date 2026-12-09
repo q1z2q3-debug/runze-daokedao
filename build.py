@@ -902,6 +902,8 @@ APK_BOOKS = [
          dl="https://github.com/q1z2q3-debug/daokedao-hanfeizi/releases/download/v0.1.62/daokedao-hanfeizi-v0.1.61.apk"),
     dict(key="sunzi", title="孙子", ver="0.1.63", size="2.5 MB", file="daokedao-sunzi-v0.1.63.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-sunzi/releases/download/apk-v0.1.63/daokedao-sunzi-v0.1.63.apk"),
+    dict(key="shangjunshu", title="商君书", ver="0.1.30", size="1.7 MB", file="daokedao-shangjunshu-v0.1.30.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-shangjunshu/releases/download/apk-v0.1.30/daokedao-shangjunshu-v0.1.30.apk"),
     dict(key="zuozhuan", title="左传", ver="0.7.108", size="8.5 MB", file="daokedao-zuozhuan-v0.7.108.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-zuozhuan/releases/download/v0.7.108/daokedao-zuozhuan-v0.7.108.apk"),
 ]
