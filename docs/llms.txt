@@ -40,6 +40,7 @@
 - [圆觉经](https://q1z2q3-debug.github.io/daokedao-yuanjue/)：润泽说 道可道之圆觉经，约 5.4 万字（53,785 汉字），12 章 + 通序 + 真伪附录；一卷；十二章七段成稿，注疏诸说入栏，唯文殊章清远专疏锚段待精读，v0.4.9，未送 DOI 存档
 
 ## 字学与蒙学
+- [润泽说 道可道之宋词](https://q1z2q3-debug.github.io/daokedao-songci/)：八十课　附册八首，80 课 + 8 附册 · 主图 80 · 书法 80 · 朗诵 88 段，v0.11.5 · 全卷入册 · 离线包
 - [润泽说 道可道之诗经](https://q1z2q3-debug.github.io/daokedao-shijing/)：305 / 305 篇，305 篇 + 610 图 + 305 段朗读，v0.3.174 · 全书终校与离线包
 - [润泽说 道可道之礼记](https://q1z2q3-debug.github.io/daokedao-liji/)：2642 课　约 28.95 万字，49 篇全毕；已刊 2642 课 + 2642 图二 + 2642 图一（图一 346 起为纸本精描，全帙已收满），0.1.370
 - [润泽说 道可道之史记](https://q1z2q3-debug.github.io/daokedao-shiji/)：2407 课　约 26.16 万字，49 篇；已刊 2407 课 + 4814 图，v0.11.88 · 孝武本纪
@@ -64,6 +65,7 @@
 - [润泽说 道可道之读史](https://q1z2q3-debug.github.io/daokedao-ershisi/)：第一卷·三十章，九向读事 + 五蕴读人（材料跨史、简帛、金石、考古）+ 三十章（史记）+ 五蕴模型附录 + 附编四种，v0.9.13
 
 ## 安卓离线包
+- 宋词 APK 0.11.5（43.5 MB）：https://github.com/q1z2q3-debug/daokedao-songci/releases/download/apk-v0.11.5/daokedao-songci-v0.11.5.apk
 - 道德经 APK 2.14.3（30.6 MB）：https://github.com/q1z2q3-debug/runze-daodejing/releases/download/apk-v2.14.3/daokedao-daodejing-v2.14.3.apk
 - 易传 APK 1.50.0（5.3 MB）：https://github.com/q1z2q3-debug/daokedao-yijing/releases/download/apk-v1.50.0/yijing-1.50.0.apk
 - 心经通释 APK 1.1.0（4.0 MB）：https://github.com/q1z2q3-debug/daokedao-xinjing/releases/download/apk-v1.1.0/xinjing-1.1.0.apk

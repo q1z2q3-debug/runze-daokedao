@@ -591,6 +591,13 @@ BOOKS = [
 ]
 
 EXTRA_BOOKS = [
+    dict(key="songci", no="31", group="蒙学", title="润泽说 道可道之宋词",
+         sub="八十课，十五辑，一课一首；儿童版／家长版对读，书法栏、拼音声调线谱＋田字格、一课一主图、一课一朗诵；唐五代八首另册单行",
+         chars="八十课　附册八首", struct="80 课 + 8 附册 · 主图 80 · 书法 80 · 朗诵 88 段",
+         ver="v0.11.5 · 全卷入册 · 离线包",
+         site="https://q1z2q3-debug.github.io/daokedao-songci/",
+         repo="https://github.com/q1z2q3-debug/daokedao-songci",
+         note="底本《全宋词》，参校《宋词三百首》与各人别集。八十课分十五辑：辑一·天真十二、辑二·四时八、辑三·离思十一、辑四·田园六、辑五·醉语七、辑六·花木四、辑七·城郭五、辑八·深院二、辑九·长亭四、辑十·秋声三、辑十一·湖山三、辑十二·梦天、辑十三·风云九、辑十四·黍离四、辑十五·清音一；唐五代八首不入正编，另册 docs／fulu.html（附01–附08）。每课四层：行书书法栏、拼音声调线谱接田字格、儿童版说这首词在说什么做三件事认三个字、家长版讲为什么这一首在这里并解词牌与作者。主图走 Pillow 分层作画 1328×1776，孩子可入画而不画正脸；朗诵分段合成、底乐压至 volume 0.12。"),
     dict(key="shijing", no="17", group="经部", title="润泽说 道可道之诗经",
          sub="国风 160、小雅 74、大雅 31、周颂 31、鲁颂 4、商颂 5，三百五篇全；一篇一页，十一节同构，一篇二图一段朗读",
          chars="305 / 305 篇", struct="305 篇 + 610 图 + 305 段朗读",
@@ -753,6 +760,8 @@ EXTRA_BOOKS = [
 #     page  = 该仓公开存在但暂无对应 Release 附件，指向 Releases 列表页；
 #     none  = 公开仓也查不到，卡片保留、按钮改「该版本暂未开放下载」、不留死链。
 APK_BOOKS = [
+    dict(key="songci", title="宋词", ver="0.11.5", size="43.5 MB", file="daokedao-songci-v0.11.5.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-songci/releases/download/apk-v0.11.5/daokedao-songci-v0.11.5.apk"),
     dict(key="daodejing", title="道德经", ver="2.14.3", size="30.6 MB", file="daodejing-2.14.3.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/runze-daodejing/releases/download/apk-v2.14.3/daokedao-daodejing-v2.14.3.apk"),
     dict(key="yijing", title="易传", ver="1.50.0", size="5.3 MB", file="yijing-1.50.0.apk", mode="direct",
