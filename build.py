@@ -1000,6 +1000,8 @@ APK_BOOKS = [
          dl="https://github.com/q1z2q3-debug/daokedao-fangyan/releases/download/apk-v1.0.0/daokedao-fangyan-v1.0.0.apk"),
     dict(key="shenglv", title="声律启蒙", ver="0.30.2", size="63.1 MB", file="daokedao-shenglv-v0.30.2.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-shenglv/releases/download/apk-v0.30.2/daokedao-shenglv-v0.30.2.apk"),
+    dict(key="liwengduiyun", title="笠翁对韵", ver="0.29.1", size="70.4 MB", file="daokedao-liwengduiyun-v0.29.1.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-liwengduiyun/releases/download/apk-v0.29.1/daokedao-liwengduiyun-v0.29.1.apk"),
     dict(key="xunzi", title="荀子", ver="0.1.32", size="2.2 MB", file="daokedao-xunzi-v0.1.32.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-xunzi/releases/download/apk-v0.1.32/daokedao-xunzi-v0.1.32.apk"),
     dict(key="hanfeizi", title="韩非子", ver="0.1.62", size="2.2 MB", file="daokedao-hanfeizi-v0.1.61.apk", mode="direct",

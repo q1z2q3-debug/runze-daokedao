@@ -105,6 +105,7 @@
 - 广雅 APK 1.0.0（4.0 MB）：https://github.com/q1z2q3-debug/daokedao-guangya/releases/download/apk-v1.0.0/daokedao-guangya-v1.0.0.apk
 - 方言 APK 1.0.0（3.1 MB）：https://github.com/q1z2q3-debug/daokedao-fangyan/releases/download/apk-v1.0.0/daokedao-fangyan-v1.0.0.apk
 - 声律启蒙 APK 0.30.2（63.1 MB）：https://github.com/q1z2q3-debug/daokedao-shenglv/releases/download/apk-v0.30.2/daokedao-shenglv-v0.30.2.apk
+- 笠翁对韵 APK 0.29.1（70.4 MB）：https://github.com/q1z2q3-debug/daokedao-liwengduiyun/releases/download/apk-v0.29.1/daokedao-liwengduiyun-v0.29.1.apk
 - 荀子 APK 0.1.32（2.2 MB）：https://github.com/q1z2q3-debug/daokedao-xunzi/releases/download/apk-v0.1.32/daokedao-xunzi-v0.1.32.apk
 - 韩非子 APK 0.1.62（2.2 MB）：https://github.com/q1z2q3-debug/daokedao-hanfeizi/releases/download/v0.1.62/daokedao-hanfeizi-v0.1.61.apk
 - 孙子 APK 0.1.63（2.5 MB）：https://github.com/q1z2q3-debug/daokedao-sunzi/releases/download/apk-v0.1.63/daokedao-sunzi-v0.1.63.apk
