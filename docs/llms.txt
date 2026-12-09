@@ -55,7 +55,7 @@
 - [润泽说 蒙学之千字文](https://q1z2q3-debug.github.io/daokedao-qianziwen/)：33 课，三十三课，依句意分课，v0.9.16
 - [润泽说 少儿启蒙国学读本·三字经](https://q1z2q3-debug.github.io/daokedao-sanzijing/)：201 课，402 页；立人—知世—劝学，v3.3
 - [润泽说 道可道之宋诗](https://q1z2q3-debug.github.io/daokedao-songshi/)：六十四课，64 课；64 份声调线谱（含田字格）· 64 页讲义，v0.4.0 · 全卷入册
-- [润泽说 道可道之声律启蒙](https://q1z2q3-debug.github.io/daokedao-shenglv/)：九十课（全卷齐），三十韵九十课全齐 · 90 幅对图 · 90 条朗诵音轨（男女对读）· 90 份声调线谱，v0.30.1 · 十五咸收卷，全卷九十课
+- [润泽说 道可道之声律启蒙](https://q1z2q3-debug.github.io/daokedao-shenglv/)：九十课（全卷齐），三十韵九十课全齐 · 90 幅对图 · 90 条朗诵音轨（男女对读）· 90 份声调线谱，v0.30.2 · 九十课 · 音轨已 ASR 复听
 - [润泽说 道可道之唐诗](https://q1z2q3-debug.github.io/daokedao-tangshi/)：九十九课，99 课；99 主图 · 99 组字源图 · 99 份声调线谱 · 99 条跟读音轨，v1.7.2 · 封面出、图文音齐
 - [润泽说 道可道之大学](https://q1z2q3-debug.github.io/daokedao-daxue/)：11 章，经一章、传十章；附图 11 页、附录 7 件，v1.0.1
 - [润泽说 道可道之中庸](https://q1z2q3-debug.github.io/daokedao-zhongyong/)：33 章，三十三章；附图 33 页、附录 7 件，v1.0.1
@@ -98,7 +98,7 @@
 - 释名 APK 1.0.0（4.5 MB）：https://github.com/q1z2q3-debug/daokedao-shiming/releases/download/apk-v1.0.0/daokedao-shiming-v1.0.0.apk
 - 广雅 APK 1.0.0（4.0 MB）：https://github.com/q1z2q3-debug/daokedao-guangya/releases/download/apk-v1.0.0/daokedao-guangya-v1.0.0.apk
 - 方言 APK 1.0.0（3.1 MB）：https://github.com/q1z2q3-debug/daokedao-fangyan/releases/download/apk-v1.0.0/daokedao-fangyan-v1.0.0.apk
-- 声律启蒙 APK 0.30.1（63.1 MB）：https://github.com/q1z2q3-debug/daokedao-shenglv/releases/download/apk-v0.30.1/daokedao-shenglv-v0.30.1.apk
+- 声律启蒙 APK 0.30.2（63.1 MB）：https://github.com/q1z2q3-debug/daokedao-shenglv/releases/download/apk-v0.30.2/daokedao-shenglv-v0.30.2.apk
 - 荀子 APK 0.1.32（2.2 MB）：https://github.com/q1z2q3-debug/daokedao-xunzi/releases/download/apk-v0.1.32/daokedao-xunzi-v0.1.32.apk
 - 韩非子 APK 0.1.62（2.2 MB）：https://github.com/q1z2q3-debug/daokedao-hanfeizi/releases/download/v0.1.62/daokedao-hanfeizi-v0.1.61.apk
 - 孙子 APK 0.1.63（2.5 MB）：https://github.com/q1z2q3-debug/daokedao-sunzi/releases/download/apk-v0.1.63/daokedao-sunzi-v0.1.63.apk
