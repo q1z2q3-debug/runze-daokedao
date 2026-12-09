@@ -615,6 +615,29 @@ BOOKS = [
                 "义理四论与反证一节，每论必设一反证——反证立不住才留；此为本系列的读法，也是不敢自欺处。韩学之辨只辨异同、不排座次；忠孝一篇锋芒最利，与显学、五蠹合读方见其所对是「学」而非「德」。",
             ],
         ),
+        dict(
+            key="shangjunshu", no="32", group="诸子", short="商君书",
+            title="润泽说 道可道之商君书",
+            en="Shangjun Shu: Twenty-Four Surviving Chapters, Five Scrolls",
+            sub="五卷二十四格，按今本篇第逐格推进（第16刑约、第21御盗亡篇不列格）；每格十四节，策式／论式／格言体三体双图",
+            chars="SJ001–SJ004 已成（4 / 24 格，卷一推进中）",
+            struct="5 卷 24 格：卷一 4（SJ001 更法、SJ002 垦令、SJ003 农战、SJ004 去强）；卷二 3（SJ005 说民、SJ006 算地、SJ007 开塞）；卷三 4（SJ008 壹言、SJ009 错法、SJ010 战法、SJ011 立本）；卷四 3（SJ012 兵守、SJ013 靳令、SJ014 修权）；卷五 10（SJ015 徕民、SJ017 赏刑、SJ018 画策、SJ019 境内、SJ020 弱民、SJ022 外内、SJ023 君臣、SJ024 禁使、SJ025 慎法、SJ026 定分）",
+            ver="v0.1.5",
+            site="https://q1z2q3-debug.github.io/daokedao-shangjunshu/",
+            repo="https://github.com/q1z2q3-debug/daokedao-shangjunshu",
+            doi="",
+            extra=[("卷首（封面 · 扉页 · 前言 · 序 · 体例 · 卷表）", "https://q1z2q3-debug.github.io/daokedao-shangjunshu/book.html"),
+                   ("卷一 SJ001 更法（不法古，不修今）", "https://q1z2q3-debug.github.io/daokedao-shangjunshu/ch/sj001.html"),
+                   ("卷一 SJ002 垦令（二十事，一归于耕）", "https://q1z2q3-debug.github.io/daokedao-shangjunshu/ch/sj002.html"),
+                   ("卷一 SJ003 农战（利出一孔，作壹而强）", "https://q1z2q3-debug.github.io/daokedao-shangjunshu/ch/sj003.html"),
+                   ("卷一 SJ004 去强（削平其恃，法乃一）", "https://q1z2q3-debug.github.io/daokedao-shangjunshu/ch/sj004.html")],
+            claim="《商君书》是法家最「可用」的一部：不讲道理，只列条件；不给愿景，只给验收。此本按今本篇第逐格推进，五卷二十四格（第16刑约、第21御盗有目无文，不列格），一格十四节：章旨、原文、校勘与句读、字义、今译、篇旨与结构、义理四论与反证、商学之辨、名物与制度、时代之问、跨典、真伪与晚出、双卡、少年读。",
+            body=[
+                "底本用蒋礼鸿《商君书锥指》，参校严万里、高亨、陈启天诸本；原文阙疑处标「底本未得」，不以己意充数。垦令二十条、农战中段文长者，节录而存目，节录处必标。",
+                "双图双版：图一「故事图／策式图／论式图」单文件 HTML，图二「义理图」手写 SVG，760×540，一图一断语，断语压底。义理图四行正文之外必设「一反」卡——反证立不住才留。",
+                "商学之辨不止辨儒法，也辨道家：『以强去强者弱』的句法近《老子》，而同一个『弱』字，一是自然之理，一是统治之术，貌同而心异。",
+            ],
+        ),
 ]
 
 EXTRA_BOOKS = [
@@ -1065,7 +1088,7 @@ def build_index():
     ALL_BOOK = {b["key"]: b for b in BOOKS + EXTRA_BOOKS}
     BUDDHIST_KEYS = ["xinjing", "jingang", "tanjing", "lengyan", "lengqie", "qixinlun", "yuanjue", "liuzu"]
     OTHER_GROUPS = [
-        ("道 · 易 · 诸子", ["daodejing", "yijing", "zhuangzi", "yinfujing", "sunzi", "hanfeizi"]),
+        ("道 · 易 · 诸子", ["daodejing", "yijing", "zhuangzi", "yinfujing", "sunzi", "hanfeizi", "shangjunshu"]),
         ("经 部", ["shangshu", "shijing", "liji", "xiaojing", "chunqiu", "zuozhuan"]),
         ("四 书", ["mengzi", "lunyu", "daxue", "zhongyong"]),
         ("史 部", ["shiji"]),
@@ -1075,7 +1098,7 @@ def build_index():
         "jiaguwen": "甲骨文", "qianziwen": "千字文", "sanzijing": "三字经",
         "daxue": "大学", "zhongyong": "中庸", "yinfujing": "阴符经", "liuzu": "六祖坛经",
         "hanfeizi": "韩非子",
-        "sunzi": "孙子"}
+        "sunzi": "孙子", "shangjunshu": "商君书"}
     def _label(k):
         b = ALL_BOOK.get(k, {})
         return b.get("short") or SHORT_FALLBACK.get(k) or b.get("title", k)
