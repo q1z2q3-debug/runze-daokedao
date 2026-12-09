@@ -658,6 +658,31 @@ BOOKS = [
                 "商学之辨不止辨儒法，也辨道家：『以强去强者弱』的句法近《老子》，而同一个『弱』字，一是自然之理，一是统治之术，貌同而心异。",
             ],
         ),
+
+    dict(
+            key="guanzi", no="33", group="诸子", short="管子",
+            title="润泽说 道可道之管子",
+            en="Guanzi: Twenty-Four Selected Chapters, Five Scrolls",
+            sub="八组选格为五卷二十四格（经言/外言/内言/短语区言/轻重），每格十四节，事象图 HTML＋义理图 SVG",
+            chars="卷一 经言六格已成（6 / 24），VERSION 0.1.7",
+            struct="5 卷 24 格：卷一 经言 6（GZ001 牧民、GZ002 形势、GZ003 权修、GZ004 立政、GZ005 乘马、GZ006 七法）；卷二 外言 4（五辅、八观、法禁、重令）；卷三 内言 4（大匡、小匡、霸言、戒）；卷四 短语区言 5（君臣上、心术上、白心、水地、任法）；卷五 明法内业轻重 5（明法、内业、七臣七主、国蓄、轻重甲）",
+            ver="v0.1.7",
+            site="https://q1z2q3-debug.github.io/daokedao-guanzi/",
+            repo="https://github.com/q1z2q3-debug/daokedao-guanzi",
+            doi="",
+            extra=[("卷首（封面 · 扉页 · 前言 · 序 · 体例 · 卷表）", "https://q1z2q3-debug.github.io/daokedao-guanzi/book.html"),
+                   ("卷一 GZ001 牧民（仓廪实而知礼节）", "https://q1z2q3-debug.github.io/daokedao-guanzi/ch/gz001.html"),
+                   ("卷一 GZ002 形势（天不变其常）", "https://q1z2q3-debug.github.io/daokedao-guanzi/ch/gz002.html"),
+                   ("卷一 GZ003 权修（取于民有度）", "https://q1z2q3-debug.github.io/daokedao-guanzi/ch/gz003.html"),
+                   ("卷一 GZ004 立政（德当其位，功当其禄）", "https://q1z2q3-debug.github.io/daokedao-guanzi/ch/gz004.html"),
+                   ("卷一 GZ005 乘马（地者，政之本也）", "https://q1z2q3-debug.github.io/daokedao-guanzi/ch/gz005.html"),
+                   ("一卷 GZ006 七法（治民有器，为兵有数）", "https://q1z2q3-debug.github.io/daokedao-guanzi/ch/gz006.html")],
+            claim="《管子》七十六篇，是先秦唯一以「治理技术」为主体的经典：它先承认人是要吃饭的，再承认人是要体面的，然后把这两件事编成一套可交付官吏去办的条目。此本取八组要篇为五卷二十四格，一格十四节。",
+            body=[
+                "底本用黎翔凤《管子校注》，参校郭沫若《管子集校》、颜昌峣《管子校释》、戴望《管子校正》。选格之体：经言取其纲、外言取其目、内言取其事、短语区言取其理、轻重取其术。",
+                "全书以「取于民有度，用之有止」为界，以「仓廪实而知礼节，四维张则令行」为纲；轻重诸篇之术，必与《权修》《八观》并读，方不致成国家垄断之借口。",
+            ],
+        ),
 ]
 
 EXTRA_BOOKS = [
