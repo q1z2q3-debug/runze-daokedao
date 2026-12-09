@@ -857,6 +857,8 @@ APK_BOOKS = [
          dl="https://github.com/q1z2q3-debug/daokedao-xunzi/releases/download/apk-v0.1.32/daokedao-xunzi-v0.1.32.apk"),
     dict(key="hanfeizi", title="韩非子", ver="0.1.62", size="2.2 MB", file="daokedao-hanfeizi-v0.1.61.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-hanfeizi/releases/download/v0.1.62/daokedao-hanfeizi-v0.1.61.apk"),
+    dict(key="sunzi", title="孙子", ver="0.1.63", size="2.5 MB", file="daokedao-sunzi-v0.1.63.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-sunzi/releases/download/apk-v0.1.63/daokedao-sunzi-v0.1.63.apk"),
     dict(key="zuozhuan", title="左传", ver="0.7.108", size="8.5 MB", file="daokedao-zuozhuan-v0.7.108.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-zuozhuan/releases/download/v0.7.108/daokedao-zuozhuan-v0.7.108.apk"),
 ]
@@ -1063,7 +1065,7 @@ def build_index():
     ALL_BOOK = {b["key"]: b for b in BOOKS + EXTRA_BOOKS}
     BUDDHIST_KEYS = ["xinjing", "jingang", "tanjing", "lengyan", "lengqie", "qixinlun", "yuanjue", "liuzu"]
     OTHER_GROUPS = [
-        ("道 · 易 · 诸子", ["daodejing", "yijing", "zhuangzi", "yinfujing", "hanfeizi"]),
+        ("道 · 易 · 诸子", ["daodejing", "yijing", "zhuangzi", "yinfujing", "sunzi", "hanfeizi"]),
         ("经 部", ["shangshu", "shijing", "liji", "xiaojing", "chunqiu", "zuozhuan"]),
         ("四 书", ["mengzi", "lunyu", "daxue", "zhongyong"]),
         ("史 部", ["shiji"]),
@@ -1072,7 +1074,8 @@ def build_index():
     SHORT_FALLBACK = {"shijing": "诗经", "liji": "礼记", "shiji": "史记",
         "jiaguwen": "甲骨文", "qianziwen": "千字文", "sanzijing": "三字经",
         "daxue": "大学", "zhongyong": "中庸", "yinfujing": "阴符经", "liuzu": "六祖坛经",
-        "hanfeizi": "韩非子"}
+        "hanfeizi": "韩非子",
+        "sunzi": "孙子"}
     def _label(k):
         b = ALL_BOOK.get(k, {})
         return b.get("short") or SHORT_FALLBACK.get(k) or b.get("title", k)
