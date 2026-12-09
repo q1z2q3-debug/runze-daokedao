@@ -855,6 +855,8 @@ APK_BOOKS = [
          dl="https://github.com/q1z2q3-debug/daokedao-shenglv/releases/download/apk-v0.30.1/daokedao-shenglv-v0.30.1.apk"),
     dict(key="xunzi", title="荀子", ver="0.1.32", size="2.2 MB", file="daokedao-xunzi-v0.1.32.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-xunzi/releases/download/apk-v0.1.32/daokedao-xunzi-v0.1.32.apk"),
+    dict(key="hanfeizi", title="韩非子", ver="0.1.62", size="2.2 MB", file="daokedao-hanfeizi-v0.1.61.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-hanfeizi/releases/download/v0.1.62/daokedao-hanfeizi-v0.1.61.apk"),
 ]
 
 APK_MAP = {b["key"]: b for b in APK_BOOKS}
