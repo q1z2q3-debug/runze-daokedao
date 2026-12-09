@@ -78,6 +78,7 @@
 - 坛经 APK 1.2.1（2.4 MB）：https://github.com/q1z2q3-debug/daokedao-tanjing/releases/download/apk-v1.2.1/tanjing-1.2.1.apk
 - 三字经 APK 3.3（22.8 MB）：https://github.com/q1z2q3-debug/daokedao-sanzijing/releases/download/apk-v3.3/sanzijing-3.3.apk
 - 尚书 APK 0.3.9（0.5 MB）：https://github.com/q1z2q3-debug/daokedao-shangshu/releases/download/apk-v0.3.9/daokedao-shangshu-v0.3.9.apk
+- 管子 APK 0.1.29（2.1 MB）：https://github.com/q1z2q3-debug/daokedao-guanzi/releases/download/apk-v0.1.29/daokedao-guanzi-v0.1.29.apk
 - 孟子 APK 0.37.0（3.9 MB）：https://github.com/q1z2q3-debug/daokedao-mengzi/releases/download/apk-v0.37.0/mengzi-0.37.0.apk
 - 礼记 APK 0.1.370（31.5 MB）：https://github.com/q1z2q3-debug/daokedao-liji/releases/download/apk-v0.1.370/daokedao-liji-v0.1.370.apk
 - 孝经 APK 0.1.5（1.1 MB）：https://github.com/q1z2q3-debug/daokedao-xiaojing/releases/download/apk-v0.1.5/xiaojing-0.1.5.apk
