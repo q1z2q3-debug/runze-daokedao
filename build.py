@@ -660,6 +660,29 @@ BOOKS = [
         ),
 
     dict(
+            key="lvshi", no="34", group="诸子", short="吕氏春秋",
+            title="润泽说 道可道之吕氏春秋",
+            en="Lushi Chunqiu: Twenty-Five Selected Chapters, Five Scrolls",
+            sub="按十二纪·八览·六论自身结构取格，五卷二十五格（春生／夏与秋教兵／冬与序意／览人事／论论说），每格十四节，故事图 HTML＋义理图 SVG",
+            chars="卷一 十二纪·春 开笔（1 / 25），VERSION 0.1.1",
+            struct="5 卷 25 格：卷一 十二纪·春 5（本生、贵公、去私、当染、尽数）；卷二 十二纪·夏与秋 5（劝学、尊师、荡兵、论威、顺民）；卷三 十二纪·冬与序意 5（节丧、忠廉、长见、士节、序意）；卷四 八览 5（有始、察今、先识、审分、恃君）；卷五 六论 5（不苟、察传、贵直、似顺、上农）",
+            ver="v0.1.1",
+            site="https://q1z2q3-debug.github.io/daokedao-lvshi/",
+            repo="https://github.com/q1z2q3-debug/daokedao-lvshi",
+            doi="",
+            site2="",
+            repo2="",
+            extra=[("卷首（封面 · 扉页 · 前言 · 序 · 体例 · 卷表）", "https://q1z2q3-debug.github.io/daokedao-lvshi/book.html"),
+                   ("卷一 LS001 本生（物养性，非性养物）", "https://q1z2q3-debug.github.io/daokedao-lvshi/ch/ls001.html")],
+            claim="《吕氏春秋》是一部「拼」出来的书，也是一部「备」的书：十二纪备天时、八览备人事、六论备论说。此本按它自身的结构取格，五卷二十五格，一格十四节。",
+            body=[
+                "底本用古诗文网所载原文，参校毕沅、陈奇猷诸本；篇次标号「一曰」「二曰」照原书。",
+                "双图双版：图一故事图／论式图单文件 HTML，图二义理图手写 SVG，760×540，一图一断语，断语压底；四行正文之外必设「一反」卡。",
+                "吕学之辨必与儒、道、墨、法四家对看：《本生》「役物」与《荀子·修身》同语，《贵公》「天下之天下」与《孟子》天下观互证。",
+            ],
+        ),
+
+    dict(
             key="guanzi", no="33", group="诸子", short="管子",
             title="润泽说 道可道之管子",
             en="Guanzi: Twenty-Four Selected Chapters, Five Scrolls",
