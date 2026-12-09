@@ -930,6 +930,8 @@ EXTRA_BOOKS = [
 #     page  = 该仓公开存在但暂无对应 Release 附件，指向 Releases 列表页；
 #     none  = 公开仓也查不到，卡片保留、按钮改「该版本暂未开放下载」、不留死链。
 APK_BOOKS = [
+    dict(key="lvshi", title="吕氏春秋", ver="0.1.31", size="2.1 MB", file="daokedao-lvshi-v0.1.31.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-lvshi/releases/download/apk-v0.1.31/daokedao-lvshi-v0.1.31.apk"),
     dict(key="songci", title="宋词", ver="0.11.5", size="43.5 MB", file="daokedao-songci-v0.11.5.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-songci/releases/download/apk-v0.11.5/daokedao-songci-v0.11.5.apk"),
     dict(key="daodejing", title="道德经", ver="2.14.3", size="30.6 MB", file="daodejing-2.14.3.apk", mode="direct",

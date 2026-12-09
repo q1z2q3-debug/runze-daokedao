@@ -70,6 +70,7 @@
 - [润泽说 道可道之读史](https://q1z2q3-debug.github.io/daokedao-ershisi/)：第一卷·三十章，九向读事 + 五蕴读人（材料跨史、简帛、金石、考古）+ 三十章（史记）+ 五蕴模型附录 + 附编四种，v0.9.44
 
 ## 安卓离线包
+- 吕氏春秋 APK 0.1.31（2.1 MB）：https://github.com/q1z2q3-debug/daokedao-lvshi/releases/download/apk-v0.1.31/daokedao-lvshi-v0.1.31.apk
 - 宋词 APK 0.11.5（43.5 MB）：https://github.com/q1z2q3-debug/daokedao-songci/releases/download/apk-v0.11.5/daokedao-songci-v0.11.5.apk
 - 道德经 APK 2.14.3（30.6 MB）：https://github.com/q1z2q3-debug/runze-daodejing/releases/download/apk-v2.14.3/daokedao-daodejing-v2.14.3.apk
 - 易传 APK 1.50.0（5.3 MB）：https://github.com/q1z2q3-debug/daokedao-yijing/releases/download/apk-v1.50.0/yijing-1.50.0.apk
