@@ -1003,6 +1003,8 @@ APK_BOOKS = [
          dl="https://github.com/q1z2q3-debug/daokedao-shiming/releases/download/apk-v1.0.0/daokedao-shiming-v1.0.0.apk"),
     dict(key="guangya", title="广雅", ver="1.0.0", size="4.0 MB", file="daokedao-guangya-v1.0.0.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-guangya/releases/download/apk-v1.0.0/daokedao-guangya-v1.0.0.apk"),
+    dict(key="guangyun", title="广韵", ver="8.42.0", size="32.8 MB", file="daokedao-guangyun-v8.42.0.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-guangyun/releases/download/apk-v8.42.0/daokedao-guangyun-v8.42.0.apk"),
     dict(key="fangyan", title="方言", ver="1.0.0", size="3.1 MB", file="daokedao-fangyan-v1.0.0.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-fangyan/releases/download/apk-v1.0.0/daokedao-fangyan-v1.0.0.apk"),
     dict(key="shenglv", title="声律启蒙", ver="0.30.2", size="63.1 MB", file="daokedao-shenglv-v0.30.2.apk", mode="direct",

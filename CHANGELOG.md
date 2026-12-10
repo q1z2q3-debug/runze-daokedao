@@ -1,3 +1,8 @@
+## v1.1.2　廣韻 APK 上架
+
+- `APK_BOOKS` 增 guangyun：v8.42.0／32.8 MB／Release `apk-v8.42.0` 直链。
+- 二维码 `docs/assets/apk-qr/guangyun.png` 生成；`docs/apk/SHA256SUMS.txt` 记 `d34427b4…`；APK 副本不入库。
+
 ## v1.1.1　廣韻全書掛站
 
 - 廣韻条：63 课／v6.1.0 → **212 课／v8.42.0**；struct 改为「二百六韵逐韵一课，全讫」；字集 2796 → 10688。
