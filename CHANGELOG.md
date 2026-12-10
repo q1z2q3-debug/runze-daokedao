@@ -2,6 +2,9 @@
 
 - `APK_BOOKS` 增 guangyun：v8.42.0／32.8 MB／Release `apk-v8.42.0` 直链。
 - 二维码 `docs/assets/apk-qr/guangyun.png` 生成；`docs/apk/SHA256SUMS.txt` 记 `d34427b4…`；APK 副本不入库。
+- 附带修复：`docs/apk/SHA256SUMS.txt` 曾因只对单包重算而被覆盖成 1 行，本轮改为对目录内 23 个包全量重算（23 行），全系列校验恢复。
+- `scripts/apk_audit.py` 的 BOOKS 补 `('guangyun','daokedao-guangyun','广韵')`；全量审计 29 部，广韵 **PASS**（其余 19 部失败为历次旧包缺 SHA／异证书，非本轮引入）。
+
 
 ## v1.1.1　廣韻全書掛站
 
