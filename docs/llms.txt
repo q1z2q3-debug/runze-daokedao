@@ -61,7 +61,7 @@
 - [润泽说 道可道之声律启蒙](https://q1z2q3-debug.github.io/daokedao-shenglv/)：九十课（全卷齐），三十韵九十课全齐 · 90 幅对图 · 90 条朗诵音轨（男女对读）· 90 份声调线谱，v0.30.2 · 九十课 · 音轨已 ASR 复听
 - [润泽说 道可道之笠翁对韵](https://q1z2q3-debug.github.io/daokedao-liwengduiyun/)：九十课（001–090）· 全卷完 · APK v0.29.1，上平十五韵四十五课（上卷完）＋下平十五韵四十五课（下卷完），三十韵九十课全 · 90 幅对图 · 90 份声调线谱 · 90 条朗诵音轨，v0.29.1 · 全卷九十课完卷 · 安卓包已出（29010）
 - [润泽说 道可道之增广贤文](https://q1z2q3-debug.github.io/daokedao-zengguangxianwen/)：全卷五十八课完刊，全卷五十八课（六则一课，三百四十八则）· 卷上 001–029、卷下 030–058 · 已刊 001–058（卷上完 · 卷下完），v0.4.1 · 合册＋安卓包
-- [润泽说 道可道之幼学琼林](https://q1z2q3-debug.github.io/daokedao-youxueqionglin/)：九百六十八句，三十三类 · 卷一至卷四 · 一百六十四课 · 已刊 001–007（天文收卷、地舆开卷），v0.3.0 · 天文五课＋地舆二课
+- [润泽说 道可道之幼学琼林](https://q1z2q3-debug.github.io/daokedao-youxueqionglin/)：九百六十八句，三十三类 · 卷一至卷四 · 一百六十四课 · 已刊 001–010（天文收卷、地舆五课），v0.4.0 · 天文五课＋地舆五课
 - [润泽说 道可道之唐诗](https://q1z2q3-debug.github.io/daokedao-tangshi/)：九十九课，99 课；99 主图 · 99 组字源图 · 99 份声调线谱 · 99 条跟读音轨，v1.7.2 · 封面出、图文音齐
 - [润泽说 道可道之大学](https://q1z2q3-debug.github.io/daokedao-daxue/)：11 章，经一章、传十章；附图 11 页、附录 7 件，v1.0.1
 - [润泽说 道可道之中庸](https://q1z2q3-debug.github.io/daokedao-zhongyong/)：33 章，三十三章；附图 33 页、附录 7 件，v1.0.1
