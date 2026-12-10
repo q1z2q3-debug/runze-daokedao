@@ -871,7 +871,8 @@ EXTRA_BOOKS = [
     dict(key="zengguangxianwen", no="3", group="蒙学", title="润泽说 道可道之增广贤文",
          sub="三百四十八则、五十八课：六则一课，一句一句讲世情；六格句图＋声调线谱＋男女对读",
          chars="全卷五十八课完刊", struct="全卷五十八课（六则一课，三百四十八则）· 卷上 001–029、卷下 030–058 · 已刊 001–058（卷上完 · 卷下完）",
-         ver="v0.3.0 · 全卷完刊",
+         ver="v0.4.0 · 合册出",
+         extra=[("卷首与合册（封面 · 扉页 · 前言 · 凡例 · 课次 · 全卷五十八课）", "https://q1z2q3-debug.github.io/daokedao-zengguangxianwen/book.html")],
          site="https://q1z2q3-debug.github.io/daokedao-zengguangxianwen/",
          repo="https://github.com/q1z2q3-debug/daokedao-zengguangxianwen",
          note="清·佚名《增广贤文》，底本用中国孔子网《古训增广贤文》全文，按「。」切则，共三百四十八则；六则一课，全卷五十八课。与《声律启蒙》《笠翁对韵》同一副皮，但骨不同：那两卷靠「对」，这一卷靠「接」——一格一则，左是上句，右是接住它的下句，中缝朱点即「接」。儿童版只问「这句话在说什么、什么时候用得上」；家长版逐则读解，点三个词、答四问。异文随文注明，不径改底本。"),
@@ -1258,12 +1259,14 @@ def build_index():
 <p style="margin:0;color:#3A342C;">{b['claim']}</p></div>
 <div class="meta">{b['chars']}<br>{b['struct']}<br>{b['ver']}<br><a href="{b['site']}" style="font-size:13px;">进入阅读</a>{apk_link(b['key'])}</div>
 </div>""" for b in BOOKS)
+    def extra_links(b):
+        return "".join(f'<br><a href="{u}" style="font-size:13px;">{H.escape(n)}</a>' for n, u in b.get("extra", []))
     def extra_row(b):
         return f"""<div class="row"><div class="no">{b['no']}</div>
 <div><h3><a href="{b['site']}">{b['title']}</a></h3>
 <p class="small" style="margin:0 0 8px;">{b['sub']}</p>
 <p style="margin:0;color:#3A342C;">{b['note']}</p></div>
-<div class="meta">{b['chars']}<br>{b['struct']}<br>{b['ver']}<br><a href="{b['site']}" style="font-size:13px;">进入阅读</a>{apk_link(b['key'])}</div></div>"""
+<div class="meta">{b['chars']}<br>{b['struct']}<br>{b['ver']}<br><a href="{b['site']}" style="font-size:13px;">进入阅读</a>{apk_link(b['key'])}{extra_links(b)}</div></div>"""
     extra_rows_sishu = "".join(extra_row(b) for b in EXTRA_BOOKS if b["group"] == "四书")
     extra_rows_jingbu = "".join(extra_row(b) for b in EXTRA_BOOKS if b["group"] == "经部")
     extra_rows_shibu = "".join(extra_row(b) for b in EXTRA_BOOKS if b["group"] == "史部")
