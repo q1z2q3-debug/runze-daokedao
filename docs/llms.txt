@@ -46,7 +46,7 @@
 ## 字学与蒙学
 - [润泽说 道可道之宋词](https://q1z2q3-debug.github.io/daokedao-songci/)：八十课　附册八首，80 课 + 8 附册 · 主图 80 · 书法 80 · 朗诵 88 段，v0.11.5 · 全卷入册 · 离线包
 - [润泽说 道可道之元曲](https://q1z2q3-debug.github.io/daokedao-yuanqu/)：八十课　附册四支，80 课 + 4 附册 · 主图 80 · 书法 80 · 朗诵 84 段，v0.1.94 · 全卷入册 · 离线包
-- [润泽说 道可道之弟子规](https://q1z2q3-debug.github.io/daokedao-dizigui/)：四十七课　八章，31 课上线 · 47 课在编 · 主图 31 · 书法 31 · 图法 v2，v0.1.3 · 五章已上，信章收于改过
+- [润泽说 道可道之弟子规](https://q1z2q3-debug.github.io/daokedao-dizigui/)：四十七课　八章，39 课上线 · 47 课在编 · 主图 39 · 书法 39 · 图法 v2，v0.1.4 · 六章已上，泛爱众收于理
 - [润泽说 道可道之诗经](https://q1z2q3-debug.github.io/daokedao-shijing/)：305 / 305 篇，305 篇 + 610 图 + 305 段朗读，v0.3.174 · 全书终校与离线包
 - [润泽说 道可道之礼记](https://q1z2q3-debug.github.io/daokedao-liji/)：2642 课　约 28.95 万字，49 篇全毕；已刊 2642 课 + 2642 图二 + 2642 图一（图一 346 起为纸本精描，全帙已收满），0.1.370
 - [润泽说 道可道之史记](https://q1z2q3-debug.github.io/daokedao-shiji/)：2407 课　约 26.16 万字，49 篇；已刊 2407 课 + 4814 图，v0.11.88 · 孝武本纪
