@@ -784,8 +784,8 @@ EXTRA_BOOKS = [
 
     dict(key="baijiaxing", no="92", group="蒙学", title="润泽说 道可道之百家姓",
          sub="四卷八十四课，一课六姓，五百零四姓（单姓四百四十四、复姓六十）：得姓之由、郡望、人物；儿童版认三字，家长版六姓逐条，书法栏可打印临写",
-         chars="41 课 · 246 姓", struct="八十四课（卷一至卷三单姓七十四课、卷四复姓十课）· 卷一 001–025 全收（一百五十姓）· 卷二 026–041 已刊（九十六姓）· 主图 41 · 书法栏 41 · 跟读音频待供",
-         ver="v0.1.4 · 卷二续推（至四十一课，二百四十六姓）",
+         chars="50 课 · 300 姓（卷一、卷二全收）", struct="八十四课（卷一至卷三单姓七十四课、卷四复姓十课）· 卷一 001–025 全收（一百五十姓）· 卷二 026–050 全收（一百五十姓）· 通行本前三百位已齐 · 主图 50 · 书法栏 50 · 跟读音频待供",
+         ver="v0.2.0 · 卷二全收（五十课、三百姓）",
          site="https://q1z2q3-debug.github.io/daokedao-baijiaxing/",
          repo="https://github.com/q1z2q3-debug/daokedao-baijiaxing",
          extra=[("全卷目录（四卷八十四课）", "https://q1z2q3-debug.github.io/daokedao-baijiaxing/mulu.html"),
