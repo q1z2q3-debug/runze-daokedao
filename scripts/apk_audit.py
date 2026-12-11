@@ -26,6 +26,7 @@ RELEASE_FPR = 'ab46bead'
 BOOKS = [
     ('yuanqu', 'daokedao-yuanqu', '元曲'),
     ('guangyun', 'daokedao-guangyun', '广韵'),
+    ('jiyun', 'daokedao-jiyun', '集韵'),
     ('daodejing', 'runze-daodejing', '道德经'),
     ('yijing', 'daokedao-yijing-pub', '易传'),
     ('xinjing', 'daokedao-xinjing', '心经通释'),

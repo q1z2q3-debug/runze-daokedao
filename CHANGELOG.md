@@ -1,3 +1,10 @@
+## v1.1.4　集韵入册（字学·第33）
+
+- EXTRA_BOOKS 增 jiyun：213 课（导读七＋逐韵二百六），十卷二百六韵全讫，v0.2.206。
+- APK_BOOKS 增 jiyun：daokedao-jiyun-v0.2.206.apk（28.0 MB，Runze-release 签），二维码 docs/assets/apk-qr/jiyun.png。
+- apk_audit BOOKS 补 ('jiyun', 'daokedao-jiyun', '集韵')。
+- 首页字学组、ALL-BOOKS、llms.txt 同步重出，182 页。
+
 ## v1.1.3　廣韻 v8.42.1 校勘版挂站
 
 - 广韵条 ver 改 v8.42.1；`APK_BOOKS` guangyun 条改 v8.42.1／32.9 MB／Release `apk-v8.42.1` 直链。
