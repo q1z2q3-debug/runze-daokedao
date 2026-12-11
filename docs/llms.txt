@@ -46,7 +46,7 @@
 ## 字学与蒙学
 - [润泽说 道可道之宋词](https://q1z2q3-debug.github.io/daokedao-songci/)：八十课　附册八首，80 课 + 8 附册 · 主图 80 · 书法 80 · 朗诵 88 段，v0.11.5 · 全卷入册 · 离线包
 - [润泽说 道可道之元曲](https://q1z2q3-debug.github.io/daokedao-yuanqu/)：八十课　附册四支，80 课 + 4 附册 · 主图 80 · 书法 80 · 朗诵 84 段，v0.1.94 · 全卷入册 · 离线包
-- [润泽说 道可道之弟子规](https://q1z2q3-debug.github.io/daokedao-dizigui/)：四十七课　八章，47 课全上线 · 360 句 · 主图 47 · 书法 47 · 跟读音频 47 · 附录 4 则，v1.1.1 · 全卷连读与附册齐，跟读音频四十七课
+- [润泽说 道可道之弟子规](https://q1z2q3-debug.github.io/daokedao-dizigui/)：四十七课　八章，47 课全上线 · 360 句 · 主图 47 · 书法 47 · 跟读音频 47 · 附录 4 则，v1.1.2 · 全卷连读与附册齐，跟读音频四十七课，安卓离线包
 - [润泽说 道可道之诗经](https://q1z2q3-debug.github.io/daokedao-shijing/)：305 / 305 篇，305 篇 + 610 图 + 305 段朗读，v0.3.174 · 全书终校与离线包
 - [润泽说 道可道之礼记](https://q1z2q3-debug.github.io/daokedao-liji/)：2642 课　约 28.95 万字，49 篇全毕；已刊 2642 课 + 2642 图二 + 2642 图一（图一 346 起为纸本精描，全帙已收满），0.1.370
 - [润泽说 道可道之史记](https://q1z2q3-debug.github.io/daokedao-shiji/)：2407 课　约 26.16 万字，49 篇；已刊 2407 课 + 4814 图，v0.11.88 · 孝武本纪
@@ -118,6 +118,7 @@
 - 孙子 APK 0.1.63（2.5 MB）：https://github.com/q1z2q3-debug/daokedao-sunzi/releases/download/apk-v0.1.63/daokedao-sunzi-v0.1.63.apk
 - 商君书 APK 0.1.30（1.7 MB）：https://github.com/q1z2q3-debug/daokedao-shangjunshu/releases/download/apk-v0.1.30/daokedao-shangjunshu-v0.1.30.apk
 - 左传 APK 0.7.108（8.5 MB）：https://github.com/q1z2q3-debug/daokedao-zuozhuan/releases/download/v0.7.108/daokedao-zuozhuan-v0.7.108.apk
+- 弟子规 APK 1.1.2（20.2 MB）：https://github.com/q1z2q3-debug/daokedao-dizigui/releases/download/apk-v1.1.2/daokedao-dizigui-v1.1.2.apk
 - 下载总入口：https://q1z2q3-debug.github.io/runze-daokedao/#apk（二十五部已备 APK：经典九部＋佛典续编《楞严》《楞伽》《起信》《圆觉》＋《诗经》《礼记》《史记》《左传》《春秋》＋四书续编《大学》《中庸》＋字学《甲骨文》＋蒙学《千字文》《三字经》《唐诗》《宋诗》《声律启蒙》＋专题《心之力》《阴符经》《六祖坛经》）
 
 ## 页面
