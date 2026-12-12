@@ -784,15 +784,15 @@ EXTRA_BOOKS = [
 
     dict(key="baijiaxing", no="92", group="蒙学", title="润泽说 道可道之百家姓",
          sub="四卷八十四课，一课六姓，五百零四姓（单姓四百四十四、复姓六十）：得姓之由、郡望、人物；儿童版认三字，家长版六姓逐条，书法栏可打印临写",
-         chars="84 课 · 504 姓 · 跟读卷一 25 条全收", struct="四卷八十四课全部付刊：卷一 001–025、卷二 026–050（单姓 1–300）、卷三 051–068（单姓 301–408）、卷四 069–084（复姓与余姓 409–504）· 主图 84 · 书法栏 84 · 跟读音轨卷一 001–025 全出（共 25 条）（内嵌离线可播，多音姓用同音代字并过 ASR 复核）",
-         ver="v1.0.5 · 音轨 017–024，卷一 25 条全收",
+         chars="84 课 · 504 姓 · 跟读 33 条（卷一全 + 卷二开卷）", struct="四卷八十四课全部付刊：卷一 001–025、卷二 026–050（单姓 1–300）、卷三 051–068（单姓 301–408）、卷四 069–084（复姓与余姓 409–504）· 主图 84 · 书法栏 84 · 跟读音轨卷一 001–025 全出（共 25 条）（内嵌离线可播，多音姓用同音代字并过 ASR 复核）",
+         ver="v1.0.6 · 音轨 026–033，卷二开卷",
          site="https://q1z2q3-debug.github.io/daokedao-baijiaxing/",
          repo="https://github.com/q1z2q3-debug/daokedao-baijiaxing",
          extra=[("全卷目录（四卷八十四课）", "https://q1z2q3-debug.github.io/daokedao-baijiaxing/mulu.html"),
                 ("卷一末课（梅盛林刁 钟徐）", "https://q1z2q3-debug.github.io/daokedao-baijiaxing/lesson025.html"),
                 ("全卷末课（爱阳佟第五 言福）", "https://q1z2q3-debug.github.io/daokedao-baijiaxing/lesson084.html"),
                 ("姓目（504 姓按拼音排）", "https://q1z2q3-debug.github.io/daokedao-baijiaxing/suomu.html"),
-                ("跟读卷末 MP3（024 娄危江童 颜郭）", "https://q1z2q3-debug.github.io/daokedao-baijiaxing/audio/lesson024.mp3")],
+                ("跟读卷二新条 MP3（033 程嵇邢滑 裴陆）", "https://q1z2q3-debug.github.io/daokedao-baijiaxing/audio/lesson033.mp3")],
          note="底本为通行本《百家姓》，五百零四姓：单姓四百四十四、复姓六十，四字一句共一百二十六句。一课六姓（一又半句），单姓与复姓皆整除（444÷6=74、60÷6=10），课界不跨姓、不拆姓。卷一 001–025 收单姓 1–150 位，卷二 026–050 收 151–300 位，卷三 051–068 收单姓 301–408 位，卷四 069–084 收复姓六十与余下单姓三十六。每课六层：原文栏（六姓大字、逐字拼音、通行本位次）、儿童版（说什么／做三件／认三字）、家长版（六姓逐条：得姓之由、郡望、人物，末附「讲给孩子」）、书法栏（页内矢量田字格，楷体取自内嵌 woff2）、主图（Pillow 所作「六姓木牌挂架」，纸墙谱系、木牌、案上器物按课轮换）。分寸：得姓之由多说不一者标「相传」「一说」；人物只取史载确实者，生僻姓宁缺不编；郡望讲作「这一姓某一代最盛之地」，不讲血统；避讳改姓（严、尤、何）讲作活命的选择。"),
 
     dict(key="shijing", no="17", group="经部", title="润泽说 道可道之诗经",
