@@ -56,6 +56,8 @@ BOOKS = [
     ('shenglv', 'daokedao-shenglv', '声律启蒙'),
     ('liwengduiyun', 'daokedao-liwengduiyun', '笠翁对韵'),
     ('songci', 'daokedao-songci', '宋词'),
+    ('dizigui', 'daokedao-dizigui', '弟子规'),
+    ('baijiaxing', 'daokedao-baijiaxing', '道可道之百家姓'),
 ]
 REMOTE = {'yijing': 'daokedao-yijing', 'xiaojing': 'daokedao-xiaojing'}
 
