@@ -1087,6 +1087,8 @@ APK_BOOKS = [
          dl="https://github.com/q1z2q3-debug/daokedao-zuozhuan/releases/download/v0.7.108/daokedao-zuozhuan-v0.7.108.apk"),
     dict(key="dizigui", title="弟子规", ver="1.1.2", size="20.2 MB", file="daokedao-dizigui-v1.1.2.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-dizigui/releases/download/apk-v1.1.2/daokedao-dizigui-v1.1.2.apk"),
+    dict(key="baijiaxing", title="百家姓", ver="1.2.0", size="40.8 MB", file="daokedao-baijiaxing-v1.2.0.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-baijiaxing/releases/download/apk-v1.2.0/daokedao-baijiaxing-v1.2.0.apk"),
 ]
 
 APK_MAP = {b["key"]: b for b in APK_BOOKS}
