@@ -48,6 +48,7 @@
 | 广韵 | [daokedao-guangyun](https://github.com/q1z2q3-debug/daokedao-guangyun) | [阅读站](https://q1z2q3-debug.github.io/daokedao-guangyun/) | 8.42.1 |
 | 玉篇 | [daokedao-yupian](https://github.com/q1z2q3-debug/daokedao-yupian) | [阅读站](https://q1z2q3-debug.github.io/daokedao-yupian/) | 0.1.559 |
 | 集韵 | [daokedao-jiyun](https://github.com/q1z2q3-debug/daokedao-jiyun) | [阅读站](https://q1z2q3-debug.github.io/daokedao-jiyun/) | 0.2.206 |
+| 康熙字典 | [daokedao-kangxi](https://github.com/q1z2q3-debug/daokedao-kangxi) | [阅读站](https://q1z2q3-debug.github.io/daokedao-kangxi/) | 0.1.1 |
 | 甲骨文 | [daokedao-jiaguwen](https://github.com/q1z2q3-debug/daokedao-jiaguwen) | [阅读站](https://q1z2q3-debug.github.io/daokedao-jiaguwen/) | 0.80.0 |
 
 ### 道可道 · 蒙学
@@ -148,7 +149,7 @@
 - 弟子规 APK 1.1.2（20.2 MB）：<https://github.com/q1z2q3-debug/daokedao-dizigui/releases/download/apk-v1.1.2/daokedao-dizigui-v1.1.2.apk>
 - 百家姓 APK 1.2.0（40.8 MB）：<https://github.com/q1z2q3-debug/daokedao-baijiaxing/releases/download/apk-v1.2.0/daokedao-baijiaxing-v1.2.0.apk>
 
-48 部书皆有安卓安装包；网页阅读版仍是主入口，包内为同一份内容。总站下载入口：<https://q1z2q3-debug.github.io/runze-daokedao/#apk>
+49 部书已立站；其中 48 部已有安卓安装包，康熙字典 APK 制作中；网页阅读版仍是主入口，包内为同一份内容。总站下载入口：<https://q1z2q3-debug.github.io/runze-daokedao/#apk>
 
 ## 机器读取
 
