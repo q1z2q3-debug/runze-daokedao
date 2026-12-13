@@ -1,4 +1,4 @@
-f245a58229f7377f138f30b8986301d81c8621c80993b94acde0d03725148e1a  daokedao-baijiaxing-v1.2.0.apk
+61a5d0b63b82c7edd86bdddc5a985ec3a8b6a920b4ad1dbc8958177a354068e4  daokedao-baijiaxing-v1.2.2.apk
 9640dadacdb35db009c0ff4770b98448a5b47e82d7bd4cc22e98651ecd4c1c90  daokedao-dizigui-v1.1.2.apk
 8506a0083cf32e543aa5d28a703330c0e2ffba226260acb9e2636e3ea2c7c0c9  daokedao-erya-v1.0.3.apk
 ba05838748f5d130fdb13ce447f8f889f432f1b75cccadfdff52d9f0ab5449dc  daokedao-fangyan-v1.0.0.apk

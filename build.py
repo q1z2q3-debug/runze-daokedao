@@ -785,10 +785,10 @@ EXTRA_BOOKS = [
     dict(key="baijiaxing", no="92", group="蒙学", title="润泽说 道可道之百家姓",
          sub="四卷八十四课，一课六姓，五百零四姓（单姓四百四十四、复姓六十）：得姓之由、郡望、人物；儿童版认三字，家长版六姓逐条，书法栏可打印临写",
          chars="84 课 · 504 姓 · 跟读 84 条（全卷收官）", struct="四卷八十四课全部付刊：卷一 001–025、卷二 026–050（单姓 1–300）、卷三 051–068（单姓 301–408）、卷四 069–084（复姓与余姓 409–504）· 主图 84 · 书法栏 84 · 跟读音轨全卷 84 条（内嵌离线可播，多音姓用同音代字并过 ASR 复核）",
-         ver="v1.2.0 · 音轨全卷收官（84 条）",
+         ver="v1.2.2 · 音轨全卷收官 · 目录可查姓/课号/拼音",
          site="https://q1z2q3-debug.github.io/daokedao-baijiaxing/",
          repo="https://github.com/q1z2q3-debug/daokedao-baijiaxing",
-         extra=[("全卷目录（四卷八十四课）", "https://q1z2q3-debug.github.io/daokedao-baijiaxing/mulu.html"),
+         extra=[("全卷目录（可查姓、课号、拼音）", "https://q1z2q3-debug.github.io/daokedao-baijiaxing/mulu.html"),
                 ("卷一末课（梅盛林刁 钟徐）", "https://q1z2q3-debug.github.io/daokedao-baijiaxing/lesson025.html"),
                 ("全卷末课（爱阳佟第五 言福）", "https://q1z2q3-debug.github.io/daokedao-baijiaxing/lesson084.html"),
                 ("姓目（504 姓按拼音排）", "https://q1z2q3-debug.github.io/daokedao-baijiaxing/suomu.html"),
@@ -1087,8 +1087,8 @@ APK_BOOKS = [
          dl="https://github.com/q1z2q3-debug/daokedao-zuozhuan/releases/download/v0.7.108/daokedao-zuozhuan-v0.7.108.apk"),
     dict(key="dizigui", title="弟子规", ver="1.1.2", size="20.2 MB", file="daokedao-dizigui-v1.1.2.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-dizigui/releases/download/apk-v1.1.2/daokedao-dizigui-v1.1.2.apk"),
-    dict(key="baijiaxing", title="百家姓", ver="1.2.0", size="40.8 MB", file="daokedao-baijiaxing-v1.2.0.apk", mode="direct",
-         dl="https://github.com/q1z2q3-debug/daokedao-baijiaxing/releases/download/apk-v1.2.0/daokedao-baijiaxing-v1.2.0.apk"),
+    dict(key="baijiaxing", title="百家姓", ver="1.2.2", size="40.8 MB", file="daokedao-baijiaxing-v1.2.2.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-baijiaxing/releases/download/apk-v1.2.2/daokedao-baijiaxing-v1.2.2.apk"),
 ]
 
 APK_MAP = {b["key"]: b for b in APK_BOOKS}
