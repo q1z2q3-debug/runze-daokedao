@@ -1,3 +1,10 @@
+# v1.1.10　康熙字典 APK 挂总站（2026-12-14）
+
+- `APK_BOOKS` 增 kangxi 条目：v0.1.1、3.2 MB、Release 直链；总站包数 49，与书目数一致。
+- `docs/apk/` 副本与 `SHA256SUMS.txt` 同步；`docs/assets/apk-qr/kangxi.png` 生成并解码核验（指向 Release 直链）。
+- `docs/llms-books.txt` APK 段补康熙行，改「49 部书皆有安卓安装包」。
+- 重建 182 页。
+
 # v1.1.9　《康熙字典》入册，书目至四十九部（2026-12-14）
 
 - `EXTRA_BOOKS` 增 `daokedao-kangxi` 条目（no=35、group=字学、v0.1.1、39 课/三十六卷 213 部），紧排《玉篇》之前。

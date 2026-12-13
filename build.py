@@ -1079,6 +1079,8 @@ APK_BOOKS = [
          dl="https://github.com/q1z2q3-debug/daokedao-shiming/releases/download/apk-v1.0.0/daokedao-shiming-v1.0.0.apk"),
     dict(key="guangya", title="广雅", ver="1.0.0", size="4.0 MB", file="daokedao-guangya-v1.0.0.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-guangya/releases/download/apk-v1.0.0/daokedao-guangya-v1.0.0.apk"),
+    dict(key="kangxi", title="康熙字典", ver="0.1.1", size="3.2 MB", file="daokedao-kangxi-v0.1.1.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-kangxi/releases/download/apk-v0.1.1/daokedao-kangxi-v0.1.1.apk"),
     dict(key="yupian", title="玉篇", ver="0.1.559", size="30.2 MB", file="daokedao-yupian-v0.1.559.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-yupian/releases/download/apk-v0.1.559/daokedao-yupian-v0.1.559.apk"),
     dict(key="jiyun", title="集韵", ver="0.2.206", size="28.0 MB", file="daokedao-jiyun-v0.2.206.apk", mode="direct",
