@@ -1,3 +1,10 @@
+# v1.1.20　《詞林正韻》入册，书目至五十八部（2026-12-14）
+
+- `EXTRA_BOOKS` 增 `daokedao-cilinzhengyun`（no=44、字学、v0.1.1、22 课／十九部全讫）。
+- 计数「五十七部」→「五十八部」，「字学十八部」→「字学十九部」，字学书目串补《詞林正韻》。
+- `APK_BOOKS` 增 clz（2.7 MB、Release 直链），副本、SHA、二维码（`assets/apk-qr/clz.png`）同步。
+- `docs/llms-books.txt` 字学表与 APK 段补詞林正韻行。
+
 # v1.1.12　《切韻》入册，书目至五十一部（2026-12-14）
 
 - `EXTRA_BOOKS` 增 `daokedao-qieyun`（no=37、字学、v0.1.1、57 课／平声五十四已落）。
