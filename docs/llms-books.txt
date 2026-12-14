@@ -51,6 +51,7 @@
 | 康熙字典 | [daokedao-kangxi](https://github.com/q1z2q3-debug/daokedao-kangxi) | [阅读站](https://q1z2q3-debug.github.io/daokedao-kangxi/) | 0.1.1 |
 | 韻補 | [daokedao-yunbu](https://github.com/q1z2q3-debug/daokedao-yunbu) | [阅读站](https://q1z2q3-debug.github.io/daokedao-yunbu/) | 0.1.1 |
 | 切韻 | [daokedao-qieyun](https://github.com/q1z2q3-debug/daokedao-qieyun) | [阅读站](https://q1z2q3-debug.github.io/daokedao-qieyun/) | 0.1.2 |
+| 洪武正韻 | [daokedao-hongwu](https://github.com/q1z2q3-debug/daokedao-hongwu) | [阅读站](https://q1z2q3-debug.github.io/daokedao-hongwu/) | 0.1.1 |
 | 音韻闡微 | [daokedao-yinchangwei](https://github.com/q1z2q3-debug/daokedao-yinchangwei) | [阅读站](https://q1z2q3-debug.github.io/daokedao-yinchangwei/) | 0.1.1 |
 | 中原音韻 | [daokedao-zhongyuan](https://github.com/q1z2q3-debug/daokedao-zhongyuan) | [阅读站](https://q1z2q3-debug.github.io/daokedao-zhongyuan/) | 0.1.1 |
 | 甲骨文 | [daokedao-jiaguwen](https://github.com/q1z2q3-debug/daokedao-jiaguwen) | [阅读站](https://q1z2q3-debug.github.io/daokedao-jiaguwen/) | 0.80.0 |
@@ -140,6 +141,7 @@
 - 广雅 APK 1.0.0（4.0 MB）：<https://github.com/q1z2q3-debug/daokedao-guangya/releases/download/apk-v1.0.0/daokedao-guangya-v1.0.0.apk>
 - 玉篇 APK 0.1.559（30.2 MB）：<https://github.com/q1z2q3-debug/daokedao-yupian/releases/download/apk-v0.1.559/daokedao-yupian-v0.1.559.apk>
 - 切韻 APK 0.1.2（21.0 MB，197 课全收）：<https://github.com/q1z2q3-debug/daokedao-qieyun/releases/download/apk-v0.1.2/daokedao-qieyun-v0.1.2.apk>
+- 洪武正韻 APK 0.1.1（2.3 MB，十六卷全讫）：<https://github.com/q1z2q3-debug/daokedao-hongwu/releases/download/apk-v0.1.1/daokedao-hongwu-v0.1.1.apk>
 - 音韻闡微 APK 0.1.1（2.5 MB，十八卷全讫）：<https://github.com/q1z2q3-debug/daokedao-yinchangwei/releases/download/apk-v0.1.1/daokedao-yinchangwei-v0.1.1.apk>
 - 中原音韻 APK 0.1.1（2.6 MB，19 部全讫）：<https://github.com/q1z2q3-debug/daokedao-zhongyuan/releases/download/apk-v0.1.1/daokedao-zhongyuan-v0.1.1.apk>
 - 韻補 APK 0.1.1（3.5 MB）：<https://github.com/q1z2q3-debug/daokedao-yunbu/releases/download/apk-v0.1.1/daokedao-yunbu-v0.1.1.apk>
