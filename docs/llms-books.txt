@@ -57,6 +57,10 @@
 | 禮部韻略 | [daokedao-libuyunlve](https://github.com/q1z2q3-debug/daokedao-libuyunlve) | [阅读站](https://q1z2q3-debug.github.io/daokedao-libuyunlve/) | 0.1.1 |
 | 類篇 | [daokedao-leipian](https://github.com/q1z2q3-debug/daokedao-leipian) | [阅读站](https://q1z2q3-debug.github.io/daokedao-leipian/) | 0.1.0 |
 | 龍龕手鑑 | [daokedao-longkanshoujian](https://github.com/q1z2q3-debug/daokedao-longkanshoujian) | [阅读站](https://q1z2q3-debug.github.io/daokedao-longkanshoujian/) | 0.1.0 |
+| 韻鏡 | [daokedao-yunjing](https://github.com/q1z2q3-debug/daokedao-yunjing) | [阅读站](https://q1z2q3-debug.github.io/daokedao-yunjing/) | 0.1.0 |
+| 七音略 | [daokedao-qiyinlve](https://github.com/q1z2q3-debug/daokedao-qiyinlve) | [阅读站](https://q1z2q3-debug.github.io/daokedao-qiyinlve/) | 0.1.0 |
+| 切韻指掌圖 | [daokedao-zhizhangtu](https://github.com/q1z2q3-debug/daokedao-zhizhangtu) | [阅读站](https://q1z2q3-debug.github.io/daokedao-zhizhangtu/) | 0.1.0 |
+| 四聲等子 | [daokedao-dengzi](https://github.com/q1z2q3-debug/daokedao-dengzi) | [阅读站](https://q1z2q3-debug.github.io/daokedao-dengzi/) | 0.1.0 |
 | 詞林正韻 | [daokedao-cilinzhengyun](https://github.com/q1z2q3-debug/daokedao-cilinzhengyun) | [阅读站](https://q1z2q3-debug.github.io/daokedao-cilinzhengyun/) | 0.1.1 |
 | 洪武正韻 | [daokedao-hongwu](https://github.com/q1z2q3-debug/daokedao-hongwu) | [阅读站](https://q1z2q3-debug.github.io/daokedao-hongwu/) | 0.1.1 |
 | 音韻闡微 | [daokedao-yinchangwei](https://github.com/q1z2q3-debug/daokedao-yinchangwei) | [阅读站](https://q1z2q3-debug.github.io/daokedao-yinchangwei/) | 0.1.1 |
@@ -154,6 +158,10 @@
 - 禮部韻略 APK 0.1.1（11.9 MB，一百六部全讫）：<https://github.com/q1z2q3-debug/daokedao-libuyunlve/releases/download/apk-v0.1.1/daokedao-libuyunlve-v0.1.1.apk>
 - 類篇 APK 0.1.0（2.6 MB，五百四十部全讫）：<https://github.com/q1z2q3-debug/daokedao-leipian/releases/download/apk-v0.1.0/daokedao-leipian-v0.1.0.apk>
 - 龍龕手鑑 APK 0.1.0（15.2 MB，一百四十九课）：<https://github.com/q1z2q3-debug/daokedao-longkanshoujian/releases/download/apk-v0.1.0/daokedao-longkanshoujian-v0.1.0.apk>
+- 韻鏡 APK 0.1.0（5.2 MB）：<https://github.com/q1z2q3-debug/daokedao-yunjing/releases/download/apk-v0.1.0/daokedao-yunjing-v0.1.0.apk>
+- 七音略 APK 0.1.0（5.0 MB）：<https://github.com/q1z2q3-debug/daokedao-qiyinlve/releases/download/apk-v0.1.0/daokedao-qiyinlve-v0.1.0.apk>
+- 切韻指掌圖 APK 0.1.0（2.7 MB）：<https://github.com/q1z2q3-debug/daokedao-zhizhangtu/releases/download/apk-v0.1.0/daokedao-zhizhangtu-v0.1.0.apk>
+- 四聲等子 APK 0.1.0（3.5 MB）：<https://github.com/q1z2q3-debug/daokedao-dengzi/releases/download/apk-v0.1.0/daokedao-dengzi-v0.1.0.apk>
 - 詞林正韻 APK 0.1.1（2.7 MB，十九部全讫）：<https://github.com/q1z2q3-debug/daokedao-cilinzhengyun/releases/download/apk-v0.1.1/daokedao-cilinzhengyun-v0.1.1.apk>
 - 洪武正韻 APK 0.1.1（2.3 MB，十六卷全讫）：<https://github.com/q1z2q3-debug/daokedao-hongwu/releases/download/apk-v0.1.1/daokedao-hongwu-v0.1.1.apk>
 - 音韻闡微 APK 0.1.1（2.5 MB，十八卷全讫）：<https://github.com/q1z2q3-debug/daokedao-yinchangwei/releases/download/apk-v0.1.1/daokedao-yinchangwei-v0.1.1.apk>
