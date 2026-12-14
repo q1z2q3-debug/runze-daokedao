@@ -64,6 +64,7 @@
 | 五音集韻 | [daokedao-wuyinjinyun](https://github.com/q1z2q3-debug/daokedao-wuyinjinyun) | [阅读站](https://q1z2q3-debug.github.io/daokedao-wuyinjinyun/) | 0.1.0 |
 | 轉注古音略 | [daokedao-zhuanzhuguyinlve](https://github.com/q1z2q3-debug/daokedao-zhuanzhuguyinlve) | [阅读站](https://q1z2q3-debug.github.io/daokedao-zhuanzhuguyinlve/) | 0.1.0 |
 | 屈宋古音義 | [daokedao-qusongguyinyi](https://github.com/q1z2q3-debug/daokedao-qusongguyinyi) | [阅读站](https://q1z2q3-debug.github.io/daokedao-qusongguyinyi/) | 0.1.0 |
+| 音論 | [daokedao-yinlun](https://github.com/q1z2q3-debug/daokedao-yinlun) | [阅读站](https://q1z2q3-debug.github.io/daokedao-yinlun/) | 0.1.0 |
 | 詞林正韻 | [daokedao-cilinzhengyun](https://github.com/q1z2q3-debug/daokedao-cilinzhengyun) | [阅读站](https://q1z2q3-debug.github.io/daokedao-cilinzhengyun/) | 0.1.1 |
 | 洪武正韻 | [daokedao-hongwu](https://github.com/q1z2q3-debug/daokedao-hongwu) | [阅读站](https://q1z2q3-debug.github.io/daokedao-hongwu/) | 0.1.1 |
 | 音韻闡微 | [daokedao-yinchangwei](https://github.com/q1z2q3-debug/daokedao-yinchangwei) | [阅读站](https://q1z2q3-debug.github.io/daokedao-yinchangwei/) | 0.1.1 |
@@ -168,6 +169,7 @@
 - 五音集韻 APK 0.1.0（2.8 MB）：<https://github.com/q1z2q3-debug/daokedao-wuyinjinyun/releases/download/apk-v0.1.0/daokedao-wuyinjinyun-v0.1.0.apk>
 - 轉注古音略 APK 0.1.0（12.1 MB）：<https://github.com/q1z2q3-debug/daokedao-zhuanzhuguyinlve/releases/download/apk-v0.1.0/daokedao-zhuanzhuguyinlve-v0.1.0.apk>
 - 屈宋古音義 APK 0.1.0（3.8 MB）：<https://github.com/q1z2q3-debug/daokedao-qusongguyinyi/releases/download/apk-v0.1.0/daokedao-qusongguyinyi-v0.1.0.apk>
+- 音論 APK 0.1.0（2.4 MB）：<https://github.com/q1z2q3-debug/daokedao-yinlun/releases/download/apk-v0.1.0/daokedao-yinlun-v0.1.0.apk>
 - 詞林正韻 APK 0.1.1（2.7 MB，十九部全讫）：<https://github.com/q1z2q3-debug/daokedao-cilinzhengyun/releases/download/apk-v0.1.1/daokedao-cilinzhengyun-v0.1.1.apk>
 - 洪武正韻 APK 0.1.1（2.3 MB，十六卷全讫）：<https://github.com/q1z2q3-debug/daokedao-hongwu/releases/download/apk-v0.1.1/daokedao-hongwu-v0.1.1.apk>
 - 音韻闡微 APK 0.1.1（2.5 MB，十八卷全讫）：<https://github.com/q1z2q3-debug/daokedao-yinchangwei/releases/download/apk-v0.1.1/daokedao-yinchangwei-v0.1.1.apk>
