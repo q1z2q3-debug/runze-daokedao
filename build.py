@@ -1153,7 +1153,7 @@ APK_BOOKS = [
          dl="https://github.com/q1z2q3-debug/daokedao-qieyun/releases/download/apk-v0.1.2/daokedao-qieyun-v0.1.2.apk"),
     dict(key="clz", title="詞林正韻", ver="0.1.1", size="2.7 MB", file="daokedao-cilinzhengyun-v0.1.1.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-cilinzhengyun/releases/download/apk-v0.1.1/daokedao-cilinzhengyun-v0.1.1.apk"),
-    dict(key="lbyl", title="禮部韻略", ver="0.1.1", size="12.0 MB", file="daokedao-libuyunlve-v0.1.1.apk", mode="direct",
+    dict(key="lbyl", title="禮部韻略", ver="0.1.1", size="11.9 MB", file="daokedao-libuyunlve-v0.1.1.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-libuyunlve/releases/download/apk-v0.1.1/daokedao-libuyunlve-v0.1.1.apk"),
     dict(key="shiyun", title="佩文詩韻", ver="0.1.1", size="11.9 MB", file="daokedao-shiyun-v0.1.1.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-shiyun/releases/download/apk-v0.1.1/daokedao-shiyun-v0.1.1.apk"),

@@ -125,7 +125,7 @@
 - 广雅 APK 1.0.0（4.0 MB）：https://github.com/q1z2q3-debug/daokedao-guangya/releases/download/apk-v1.0.0/daokedao-guangya-v1.0.0.apk
 - 切韻 APK 0.1.2（21.0 MB）：https://github.com/q1z2q3-debug/daokedao-qieyun/releases/download/apk-v0.1.2/daokedao-qieyun-v0.1.2.apk
 - 詞林正韻 APK 0.1.1（2.7 MB）：https://github.com/q1z2q3-debug/daokedao-cilinzhengyun/releases/download/apk-v0.1.1/daokedao-cilinzhengyun-v0.1.1.apk
-- 禮部韻略 APK 0.1.1（12.0 MB）：https://github.com/q1z2q3-debug/daokedao-libuyunlve/releases/download/apk-v0.1.1/daokedao-libuyunlve-v0.1.1.apk
+- 禮部韻略 APK 0.1.1（11.9 MB）：https://github.com/q1z2q3-debug/daokedao-libuyunlve/releases/download/apk-v0.1.1/daokedao-libuyunlve-v0.1.1.apk
 - 佩文詩韻 APK 0.1.1（11.9 MB）：https://github.com/q1z2q3-debug/daokedao-shiyun/releases/download/apk-v0.1.1/daokedao-shiyun-v0.1.1.apk
 - 古今韻會舉要 APK 0.1.1（3.8 MB）：https://github.com/q1z2q3-debug/daokedao-yunhui/releases/download/apk-v0.1.1/daokedao-yunhui-v0.1.1.apk
 - 五音集韻 APK 0.1.1（2.4 MB）：https://github.com/q1z2q3-debug/daokedao-wuyin/releases/download/apk-v0.1.1/daokedao-wuyin-v0.1.1.apk
