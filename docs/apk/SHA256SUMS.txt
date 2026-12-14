@@ -13,6 +13,7 @@ d34427b41e6c9c14b3f9c30b814e31f9bd61466a343afbbd93fa949c68d121b9  daokedao-guang
 75bd03431ddd52f900576cbe53180bfb5b09b04a3a863df35e973deed04c4dfc  daokedao-leipian-v0.1.0.apk
 937a54e622c93d3bac0b6e706d1bf2825482d6a2ecd2f2cca0df4b619eb50c88  daokedao-libuyunlve-v0.1.1.apk
 f74b6eb544299d19d7fdd88911e2801da8c92b34d54a8946cbf85210d0777052  daokedao-liwengduiyun-v0.29.1.apk
+85713c70560dd0e13a4baac18f593285400a9dcc1a90b465238d0edd80f970cf  daokedao-longkanshoujian-v0.1.0.apk
 86edc5a6ec4749a3e39fbc29a5a0b314443b4b18ef7a22486a4447f48ac94080  daokedao-lvshi-v0.1.31.apk
 a6cf419c2b23800004bab71b98a726cdab80dad024fa705bdd6d43b145b93d2a  daokedao-maoshi-v0.55.0.apk
 377684ff7ce3628001cc9272f8f53bd74f7f9e872ae5c8ac66066b932b5336ab  daokedao-qieyun-v0.1.2.apk
