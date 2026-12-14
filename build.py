@@ -797,13 +797,13 @@ EXTRA_BOOKS = [
 
     dict(key="qianjiashi", no="93", group="蒙学", title="润泽说 道可道之千家诗",
          sub="蒙学诗课，一课一诗：四句原文带拼音，逐句一解，儿童版认三个字，书法栏两字田字格，主图一诗一张（按节令与地点，不混物候）",
-         chars="卷一 七绝 · 已刊 12 课", struct="卷一 七绝 001–012 付刊：春日偶成、春日、春宵、城东早春、春夜、初春小雨、元日、上元侍宴、立春偶成、打球图、宫词、廷试 · 主图 12 · 书法栏 12 · 跟读音轨待录",
-         ver="v0.1.1 · 七绝十二课",
+         chars="卷一 七绝 · 已刊 18 课", struct="卷一 七绝 001–018 付刊：春日偶成、春日、春宵、城东早春、春夜、初春小雨、元日、上元侍宴、立春偶成、打球图、宫词、廷试、咏华清宫、清平调词、题邸间壁、绝句、海棠、清明 · 主图 18 · 书法栏 18 · 跟读音轨待录",
+         ver="v0.1.2 · 七绝十八课",
          site="https://q1z2q3-debug.github.io/daokedao-qianjiashi/",
          repo="https://github.com/q1z2q3-debug/daokedao-qianjiashi",
          extra=[("目录（可查诗题、诗人、诗句、课号）", "https://q1z2q3-debug.github.io/daokedao-qianjiashi/mulu.html"),
                 ("首课（春日偶成 程颢）", "https://q1z2q3-debug.github.io/daokedao-qianjiashi/lesson001.html"),
-                ("末课（廷试 夏竦）", "https://q1z2q3-debug.github.io/daokedao-qianjiashi/lesson012.html")],
+                ("末课（清明 杜牧）", "https://q1z2q3-debug.github.io/daokedao-qianjiashi/lesson018.html")],
          note="底本为通行本《千家诗》（旧题王相注），卷一七绝九十四首先出前六首。一课一诗：原文四句、逐字拼音（多音字与「一」的变读按本诗校正）；逐句一解，句加粗、释文随段，不用表；儿童版只留说什么／做三件／认三字；书法栏两字田字格取内嵌楷体；主图按三定（定人、定地、定时）作画，物候不混。"),
 
     dict(key="shijing", no="17", group="经部", title="润泽说 道可道之诗经",
