@@ -1,3 +1,10 @@
+# v1.1.11　《韻補》入册，书目至五十部（2026-12-14）
+
+- `EXTRA_BOOKS` 增 `daokedao-yunbu`（no=36、字学、v0.1.1、38 课／五卷三十五部），紧排康熙之前。
+- 计数「四十九部」→「五十部」7 处；「字学十部」→「字学十一部」，字学清单补《韻補》。
+- `APK_BOOKS` 增 yunbu（v0.1.1、3.5 MB、Release 直链），包数 50；`docs/apk/` 副本、`SHA256SUMS.txt`、`apk-qr/yunbu.png` 同步。
+- `docs/llms-books.txt` 字学表与 APK 段补韻補行，改「50 部书皆有安卓安装包」。
+
 # v1.1.10　康熙字典 APK 挂总站（2026-12-14）
 
 - `APK_BOOKS` 增 kangxi 条目：v0.1.1、3.2 MB、Release 直链；总站包数 49，与书目数一致。

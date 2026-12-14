@@ -49,6 +49,7 @@
 | 玉篇 | [daokedao-yupian](https://github.com/q1z2q3-debug/daokedao-yupian) | [阅读站](https://q1z2q3-debug.github.io/daokedao-yupian/) | 0.1.559 |
 | 集韵 | [daokedao-jiyun](https://github.com/q1z2q3-debug/daokedao-jiyun) | [阅读站](https://q1z2q3-debug.github.io/daokedao-jiyun/) | 0.2.206 |
 | 康熙字典 | [daokedao-kangxi](https://github.com/q1z2q3-debug/daokedao-kangxi) | [阅读站](https://q1z2q3-debug.github.io/daokedao-kangxi/) | 0.1.1 |
+| 韻補 | [daokedao-yunbu](https://github.com/q1z2q3-debug/daokedao-yunbu) | [阅读站](https://q1z2q3-debug.github.io/daokedao-yunbu/) | 0.1.1 |
 | 甲骨文 | [daokedao-jiaguwen](https://github.com/q1z2q3-debug/daokedao-jiaguwen) | [阅读站](https://q1z2q3-debug.github.io/daokedao-jiaguwen/) | 0.80.0 |
 
 ### 道可道 · 蒙学
@@ -135,6 +136,7 @@
 - 释名 APK 1.0.0（4.5 MB）：<https://github.com/q1z2q3-debug/daokedao-shiming/releases/download/apk-v1.0.0/daokedao-shiming-v1.0.0.apk>
 - 广雅 APK 1.0.0（4.0 MB）：<https://github.com/q1z2q3-debug/daokedao-guangya/releases/download/apk-v1.0.0/daokedao-guangya-v1.0.0.apk>
 - 玉篇 APK 0.1.559（30.2 MB）：<https://github.com/q1z2q3-debug/daokedao-yupian/releases/download/apk-v0.1.559/daokedao-yupian-v0.1.559.apk>
+- 韻補 APK 0.1.1（3.5 MB）：<https://github.com/q1z2q3-debug/daokedao-yunbu/releases/download/apk-v0.1.1/daokedao-yunbu-v0.1.1.apk>
 - 康熙字典 APK 0.1.1（3.2 MB）：<https://github.com/q1z2q3-debug/daokedao-kangxi/releases/download/apk-v0.1.1/daokedao-kangxi-v0.1.1.apk>
 - 集韵 APK 0.2.206（28.0 MB）：<https://github.com/q1z2q3-debug/daokedao-jiyun/releases/download/apk-v0.2.206/daokedao-jiyun-v0.2.206.apk>
 - 广韵 APK 8.42.1（32.9 MB）：<https://github.com/q1z2q3-debug/daokedao-guangyun/releases/download/apk-v8.42.1/daokedao-guangyun-v8.42.1.apk>
@@ -150,7 +152,7 @@
 - 弟子规 APK 1.1.2（20.2 MB）：<https://github.com/q1z2q3-debug/daokedao-dizigui/releases/download/apk-v1.1.2/daokedao-dizigui-v1.1.2.apk>
 - 百家姓 APK 1.2.0（40.8 MB）：<https://github.com/q1z2q3-debug/daokedao-baijiaxing/releases/download/apk-v1.2.0/daokedao-baijiaxing-v1.2.0.apk>
 
-49 部书皆有安卓安装包；网页阅读版仍是主入口，包内为同一份内容。总站下载入口：<https://q1z2q3-debug.github.io/runze-daokedao/#apk>
+50 部书皆有安卓安装包；网页阅读版仍是主入口，包内为同一份内容。总站下载入口：<https://q1z2q3-debug.github.io/runze-daokedao/#apk>
 
 ## 机器读取
 
