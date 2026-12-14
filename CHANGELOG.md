@@ -1,3 +1,9 @@
+## v1.1.22 ── 2026-12-14
+
+- 入册《類篇》（daokedao-leipian）二十课：五百四十部次谱，附 APK v0.1.0（2.6 MB，零权限）。
+- 全局计数：五十九部 → 六十部，字学二十部 → 字学二十一部；字学书目串补《類篇》；llms-books.txt 增行。
+- docs/apk 拷包并重算 SHA256SUMS（42 行）；assets/apk-qr/lp.png 入站。
+
 # v1.1.21　《禮部韻略》入册，书目至五十九部（2026-12-14）
 
 - `EXTRA_BOOKS` 增 `daokedao-libuyunlve`（no=45、字学、v0.1.1、110 课／一百六部全讫）。
