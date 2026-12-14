@@ -1248,6 +1248,8 @@ dict(key="shiyun", title="佩文詩韻", ver="0.1.1", size="11.9 MB", file="daok
          dl="https://github.com/q1z2q3-debug/daokedao-liwengduiyun/releases/download/apk-v0.29.1/daokedao-liwengduiyun-v0.29.1.apk"),
     dict(key="zengguangxianwen", title="增广贤文", ver="0.4.1", size="44.5 MB", file="daokedao-zengguangxianwen-v0.4.1.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-zengguangxianwen/releases/download/apk-v0.4.1/daokedao-zengguangxianwen-v0.4.1.apk"),
+    dict(key="youxueqionglin", title="幼学琼林", ver="0.52.0", size="26.7 MB", file="daokedao-youxueqionglin-v0.52.0.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-youxueqionglin/releases/download/apk-v0.52.0/daokedao-youxueqionglin-v0.52.0.apk"),
     dict(key="xunzi", title="荀子", ver="0.1.32", size="2.2 MB", file="daokedao-xunzi-v0.1.32.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-xunzi/releases/download/apk-v0.1.32/daokedao-xunzi-v0.1.32.apk"),
     dict(key="hanfeizi", title="韩非子", ver="0.1.62", size="2.2 MB", file="daokedao-hanfeizi-v0.1.61.apk", mode="direct",
