@@ -71,6 +71,7 @@
 | 古音表 | [daokedao-guyinbiao](https://github.com/q1z2q3-debug/daokedao-guyinbiao) | [阅读站](https://q1z2q3-debug.github.io/daokedao-guyinbiao/) | 0.1.0 |
 | 韻補正 | [daokedao-yunbuzheng](https://github.com/q1z2q3-debug/daokedao-yunbuzheng) | [阅读站](https://q1z2q3-debug.github.io/daokedao-yunbuzheng/) | 0.1.0 |
 | 古音叢目 | [daokedao-guyincongmu](https://github.com/q1z2q3-debug/daokedao-guyincongmu) | [阅读站](https://q1z2q3-debug.github.io/daokedao-guyincongmu/) | 0.1.0 |
+| 古音獵要 | [daokedao-guyinlieyao](https://github.com/q1z2q3-debug/daokedao-guyinlieyao) | [阅读站](https://q1z2q3-debug.github.io/daokedao-guyinlieyao/) | 0.1.0 |
 | 詞林正韻 | [daokedao-cilinzhengyun](https://github.com/q1z2q3-debug/daokedao-cilinzhengyun) | [阅读站](https://q1z2q3-debug.github.io/daokedao-cilinzhengyun/) | 0.1.1 |
 | 洪武正韻 | [daokedao-hongwu](https://github.com/q1z2q3-debug/daokedao-hongwu) | [阅读站](https://q1z2q3-debug.github.io/daokedao-hongwu/) | 0.1.1 |
 | 音韻闡微 | [daokedao-yinchangwei](https://github.com/q1z2q3-debug/daokedao-yinchangwei) | [阅读站](https://q1z2q3-debug.github.io/daokedao-yinchangwei/) | 0.1.1 |
@@ -182,6 +183,7 @@
 - 古音表 APK 0.1.0（2.2 MB）：<https://github.com/q1z2q3-debug/daokedao-guyinbiao/releases/download/apk-v0.1.0/daokedao-guyinbiao-v0.1.0.apk>
 - 韻補正 APK 0.1.0（4.7 MB）：<https://github.com/q1z2q3-debug/daokedao-yunbuzheng/releases/download/apk-v0.1.0/daokedao-yunbuzheng-v0.1.0.apk>
 - 古音叢目 APK 0.1.0（10.9 MB）：<https://github.com/q1z2q3-debug/daokedao-guyincongmu/releases/download/apk-v0.1.0/daokedao-guyincongmu-v0.1.0.apk>
+- 古音獵要 APK 0.1.0（8.5 MB）：<https://github.com/q1z2q3-debug/daokedao-guyinlieyao/releases/download/apk-v0.1.0/daokedao-guyinlieyao-v0.1.0.apk>
 - 詞林正韻 APK 0.1.1（2.7 MB，十九部全讫）：<https://github.com/q1z2q3-debug/daokedao-cilinzhengyun/releases/download/apk-v0.1.1/daokedao-cilinzhengyun-v0.1.1.apk>
 - 洪武正韻 APK 0.1.1（2.3 MB，十六卷全讫）：<https://github.com/q1z2q3-debug/daokedao-hongwu/releases/download/apk-v0.1.1/daokedao-hongwu-v0.1.1.apk>
 - 音韻闡微 APK 0.1.1（2.5 MB，十八卷全讫）：<https://github.com/q1z2q3-debug/daokedao-yinchangwei/releases/download/apk-v0.1.1/daokedao-yinchangwei-v0.1.1.apk>

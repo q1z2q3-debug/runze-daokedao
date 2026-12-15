@@ -77,6 +77,7 @@
 - [润泽说 道可道之古音表](https://q1z2q3-debug.github.io/daokedao-guyinbiao/)：18 課　二卷　古音十部，十八課；18 圖一＋18 圖二＋18 田字格；卷首三、部課十、後敘一、附錄四，v0.1.0 · 立書定稿
 - [润泽说 道可道之韻補正](https://q1z2q3-debug.github.io/daokedao-yunbuzheng/)：44 課　一卷　四類之正，四十四課；44 圖一＋44 圖二＋44 田字格；卷首三、注韻三十三、五聲通轉五、附錄三，v0.1.0 · 立書定稿
 - [润泽说 道可道之古音叢目](https://q1z2q3-debug.github.io/daokedao-guyincongmu/)：106 課　五卷　百韻叢目，一百零六課；106 圖一＋106 圖二＋106 田字格；卷首三、韻課一百、附錄三，v0.1.0 · 立書定稿
+- [润泽说 道可道之古音獵要](https://q1z2q3-debug.github.io/daokedao-guyinlieyao/)：83 課　五卷　約取之要，八十三課；83 圖一＋83 圖二＋83 田字格；卷首三、韻課七十七、附錄三，v0.1.0 · 立書定稿
 - [润泽说 道可道之詩本音](https://q1z2q3-debug.github.io/daokedao-shibenyin/)：29 課　十卷　三百五篇，二十九課；29 圖一＋29 圖二＋29 田字格；卷首三、組課廿三、附錄三，v0.1.0 · 立書定稿
 - [润泽说 道可道之龍龕手鑑](https://q1z2q3-debug.github.io/daokedao-longkanshoujian/)：149 课　部释一百四十二，一百四十九课；149 课 + 149 图一＋149 图二＋149 田字格；卷首五、部释一百四十二、附錄二，v0.1.0 · 立书定稿
 - [润泽说 道可道之類篇](https://q1z2q3-debug.github.io/daokedao-leipian/)：20 课　五百四十部俱讫，二十课；20 课 + 20 图一＋20 图二＋20 田字格；卷首四、部次十四（〈说文〉十四篇）、附录二，全讫，v0.1.0 · 五百四十部全讫 · 立书定稿
@@ -158,6 +159,7 @@
 - 古音表 APK 0.1.0（2.2 MB）：https://github.com/q1z2q3-debug/daokedao-guyinbiao/releases/download/apk-v0.1.0/daokedao-guyinbiao-v0.1.0.apk
 - 韻補正 APK 0.1.0（4.7 MB）：https://github.com/q1z2q3-debug/daokedao-yunbuzheng/releases/download/apk-v0.1.0/daokedao-yunbuzheng-v0.1.0.apk
 - 古音叢目 APK 0.1.0（10.9 MB）：https://github.com/q1z2q3-debug/daokedao-guyincongmu/releases/download/apk-v0.1.0/daokedao-guyincongmu-v0.1.0.apk
+- 古音獵要 APK 0.1.0（8.5 MB）：https://github.com/q1z2q3-debug/daokedao-guyinlieyao/releases/download/apk-v0.1.0/daokedao-guyinlieyao-v0.1.0.apk
 - 龍龕手鑑 APK 0.1.0（15.2 MB）：https://github.com/q1z2q3-debug/daokedao-longkanshoujian/releases/download/apk-v0.1.0/daokedao-longkanshoujian-v0.1.0.apk
 - 佩文詩韻 APK 0.1.1（11.9 MB）：https://github.com/q1z2q3-debug/daokedao-shiyun/releases/download/apk-v0.1.1/daokedao-shiyun-v0.1.1.apk
 - 古今韻會舉要 APK 0.1.1（3.8 MB）：https://github.com/q1z2q3-debug/daokedao-yunhui/releases/download/apk-v0.1.1/daokedao-yunhui-v0.1.1.apk
@@ -181,7 +183,7 @@
 - 左传 APK 0.7.108（8.5 MB）：https://github.com/q1z2q3-debug/daokedao-zuozhuan/releases/download/v0.7.108/daokedao-zuozhuan-v0.7.108.apk
 - 弟子规 APK 1.1.2（20.2 MB）：https://github.com/q1z2q3-debug/daokedao-dizigui/releases/download/apk-v1.1.2/daokedao-dizigui-v1.1.2.apk
 - 百家姓 APK 1.2.2（40.8 MB）：https://github.com/q1z2q3-debug/daokedao-baijiaxing/releases/download/apk-v1.2.2/daokedao-baijiaxing-v1.2.2.apk
-- 下载总入口：https://q1z2q3-debug.github.io/runze-daokedao/#apk（七十五部已备 APK：经典九部＋佛典续编四部＋经史诸部＋四书续编二部＋字学三十六部（含《玉篇》《康熙字典》《韻補》《切韻》《中原音韻》《音韻闡微》《洪武正韻》《五音集韻》《古今韻會舉要》《佩文詩韻》《詞林正韻》《禮部韻略》《類篇》《龍龕手鑑》《韻鏡》《七音略》《切韻指掌圖》《四聲等子》《經史正音切韻指南》《五音集韻》《轉注古音略》《屈宋古音義》《音論》《詩本音》《易音》《唐韻正》《古音表》《韻補正》《古音叢目》）＋蒙学诸部＋诸子与专题）
+- 下载总入口：https://q1z2q3-debug.github.io/runze-daokedao/#apk（七十六部已备 APK：经典九部＋佛典续编四部＋经史诸部＋四书续编二部＋字学三十七部（含《玉篇》《康熙字典》《韻補》《切韻》《中原音韻》《音韻闡微》《洪武正韻》《五音集韻》《古今韻會舉要》《佩文詩韻》《詞林正韻》《禮部韻略》《類篇》《龍龕手鑑》《韻鏡》《七音略》《切韻指掌圖》《四聲等子》《經史正音切韻指南》《五音集韻》《轉注古音略》《屈宋古音義》《音論》《詩本音》《易音》《唐韻正》《古音表》《韻補正》《古音叢目》《古音獵要》）＋蒙学诸部＋诸子与专题）
 
 ## 页面
 - 系列总览：https://q1z2q3-debug.github.io/runze-daokedao/
