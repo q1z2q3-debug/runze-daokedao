@@ -1450,6 +1450,24 @@ dict(key="shiyun", title="佩文詩韻", ver="0.1.1", size="11.9 MB", file="daok
 
 APK_MAP = {b["key"]: b for b in APK_BOOKS}
 
+# ---- 编号：分区-序号，全站唯一，由顺序现算（不再手写 no） ----
+_CODE = {"经典读本": "经典", "四书续编": "四书", "经部新编": "经部", "史部新编": "史部",
+         "字学": "字学", "蒙学": "蒙学", "专题": "专题"}
+_GROUP_ALIAS = {"四书": "四书续编", "经部": "经部新编", "史部": "史部新编"}
+
+
+def _assign_no(items, group):
+    for i, b in enumerate(items, 1):
+        b["no"] = f"{_CODE[group]}-{i:02d}"
+    return items
+
+
+_assign_no(BOOKS, "经典读本")
+for _g in ["四书", "经部", "史部", "字学", "蒙学", "专题"]:
+    _assign_no([b for b in EXTRA_BOOKS if b.get("group") == _g], _GROUP_ALIAS.get(_g, _g))
+_NOS = [b["no"] for b in BOOKS + EXTRA_BOOKS]
+assert len(_NOS) == len(set(_NOS)), "编号不唯一：" + ",".join(n for n in _NOS if _NOS.count(n) > 1)
+
 # ---- 账面口径：一律由数据算出，文案只引这些量 ----
 N_CLASSIC = len(BOOKS)
 N_EXTRA = len(EXTRA_BOOKS)
@@ -1878,7 +1896,7 @@ def build_books():
         paras = "".join(f"<p>{p}</p>" for p in b["body"])
         other = "　·　".join(f'<a href="{SITE}/books/{o["key"]}.html">{o["short"]}</a>' for o in BOOKS if o["key"] != b["key"])
         body = f"""<main><div class="wrap">
-<div class="eyebrow">第 {b['no']} 部</div><h1>{b['title']}</h1>
+<div class="eyebrow">{b['no']}</div><h1>{b['title']}</h1>
 <p class="lede">{b['sub']}。底本、字源、留痕，三样都不省。</p>
 <div class="def">{H.escape(b['claim'])}</div>
 {paras}
