@@ -1709,12 +1709,15 @@ def build_index():
         for g, ks in OTHER_GROUPS)
     ov_other_count = len(ALL_BOOK) - len(BUDDHIST_KEYS)
 
+    def nopkg_tag(key):
+        return '' if key in APK_MAP else '<br><span class="nopkg">暂无安卓包</span>'
+
     rows = "".join(f"""<div class="row">
 <div class="no">{b['no']}</div>
 <div><h3><a href="{SITE}/books/{b['key']}.html">{b['title']}</a></h3>
 <p class="small" style="margin:0 0 8px;">{b['sub']}</p>
 <p style="margin:0;color:#3A342C;">{b['claim']}</p></div>
-<div class="meta">{b['chars']}<br>{b['struct']}<br>{b['ver']}<br><a href="{b['site']}" style="font-size:13px;">进入阅读</a>{apk_link(b['key'])}</div>
+<div class="meta">{b['chars']}<br>{b['struct']}<br>{b['ver']}<br><a href="{b['site']}" style="font-size:13px;">进入阅读</a>{apk_link(b['key'])}{nopkg_tag(b['key'])}</div>
 </div>""" for b in BOOKS)
     def extra_links(b):
         return "".join(f'<br><a href="{u}" style="font-size:13px;">{H.escape(n)}</a>' for n, u in b.get("extra", []))
@@ -1723,7 +1726,7 @@ def build_index():
 <div><h3><a href="{b['site']}">{b['title']}</a></h3>
 <p class="small" style="margin:0 0 8px;">{b['sub']}</p>
 <p style="margin:0;color:#3A342C;">{b['note']}</p></div>
-<div class="meta">{b['chars']}<br>{b['struct']}<br>{b['ver']}<br><a href="{b['site']}" style="font-size:13px;">进入阅读</a>{apk_link(b['key'])}{extra_links(b)}</div></div>"""
+<div class="meta">{b['chars']}<br>{b['struct']}<br>{b['ver']}<br><a href="{b['site']}" style="font-size:13px;">进入阅读</a>{apk_link(b['key'])}{extra_links(b)}{nopkg_tag(b['key'])}</div></div>"""
     extra_rows_sishu = "".join(extra_row(b) for b in EXTRA_BOOKS if b["group"] == "四书")
     extra_rows_jingbu = "".join(extra_row(b) for b in EXTRA_BOOKS if b["group"] == "经部")
     extra_rows_shibu = "".join(extra_row(b) for b in EXTRA_BOOKS if b["group"] == "史部")
@@ -1762,6 +1765,7 @@ def build_index():
 .apk-name{{font-weight:600;font-size:14px;line-height:1.4;}}
 .apk-ver{{font-family:"Noto Sans SC",sans-serif;font-size:11.5px;color:var(--muted);margin:2px 0 7px;}}
 .apk-dl{{font-family:"Noto Sans SC",sans-serif;font-size:12.5px;color:var(--accent);}}
+.nopkg{{display:inline-block;font-size:11.5px;color:#8A5A3A;border:1px dashed #C9B99A;border-radius:6px;padding:1px 6px;margin-top:4px;}}
 .contact{{display:flex;gap:26px;align-items:center;flex-wrap:wrap;margin:26px 0 10px;}}
 .contact-qr{{width:168px;flex:0 0 168px;background:#fff;border:1px solid var(--line);padding:10px;}}
 .contact-qr img{{width:100%;height:auto;display:block;}}
