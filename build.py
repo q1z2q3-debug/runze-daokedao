@@ -1756,7 +1756,7 @@ def build_index():
 <h3>道可道 · 字学</h3>
 <div class="list">{extra_rows_zi}</div>
 <h3>道可道 · 蒙学</h3>
-<p class="small">蒙学十三部，按「识字蒙求—声韵对课—诗课—典故训诫」四路编排：<a href="mengxue.html">蒙学一脉总览 · 十三部四路走法 →</a></p>
+<p class="small">蒙学十三部，按「识字蒙求—声韵对课—诗课—典故训诫」四路编排：<a href="mengxue.html">蒙学一脉总览 · 十三部四路 · 未立库补录计划 →</a></p>
 <div class="list">{extra_rows_meng}</div>
 
 <h2>道可道 · 专题与补遗</h2>
