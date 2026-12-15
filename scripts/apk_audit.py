@@ -24,6 +24,7 @@ BT = os.path.join(SDK, 'build-tools/35.0.0')
 RELEASE_FPR = 'ab46bead'
 
 BOOKS = [
+    ('qianjiashi', 'daokedao-qianjiashi', '道可道之千家诗'),
     ('yuanqu', 'daokedao-yuanqu', '元曲'),
     ('guangyun', 'daokedao-guangyun', '广韵'),
     ('jiyun', 'daokedao-jiyun', '集韵'),

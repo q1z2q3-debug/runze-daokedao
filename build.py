@@ -1372,6 +1372,8 @@ dict(key="shiyun", title="佩文詩韻", ver="0.1.1", size="11.9 MB", file="daok
          dl="https://github.com/q1z2q3-debug/daokedao-zuozhuan/releases/download/v0.7.108/daokedao-zuozhuan-v0.7.108.apk"),
     dict(key="dizigui", title="弟子规", ver="1.1.2", size="20.2 MB", file="daokedao-dizigui-v1.1.2.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-dizigui/releases/download/apk-v1.1.2/daokedao-dizigui-v1.1.2.apk"),
+    dict(key="qianjiashi", title="千家诗", ver="0.1.14", size="26.5 MB", file="daokedao-qianjiashi-v0.1.14.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-qianjiashi/releases/download/apk-v0.1.14/daokedao-qianjiashi-v0.1.14.apk"),
     dict(key="baijiaxing", title="百家姓", ver="1.2.2", size="40.8 MB", file="daokedao-baijiaxing-v1.2.2.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-baijiaxing/releases/download/apk-v1.2.2/daokedao-baijiaxing-v1.2.2.apk"),
 ]

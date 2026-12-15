@@ -186,6 +186,7 @@
 - 商君书 APK 0.1.30（1.7 MB）：https://github.com/q1z2q3-debug/daokedao-shangjunshu/releases/download/apk-v0.1.30/daokedao-shangjunshu-v0.1.30.apk
 - 左传 APK 0.7.108（8.5 MB）：https://github.com/q1z2q3-debug/daokedao-zuozhuan/releases/download/v0.7.108/daokedao-zuozhuan-v0.7.108.apk
 - 弟子规 APK 1.1.2（20.2 MB）：https://github.com/q1z2q3-debug/daokedao-dizigui/releases/download/apk-v1.1.2/daokedao-dizigui-v1.1.2.apk
+- 千家诗 APK 0.1.14（26.5 MB）：https://github.com/q1z2q3-debug/daokedao-qianjiashi/releases/download/apk-v0.1.14/daokedao-qianjiashi-v0.1.14.apk
 - 百家姓 APK 1.2.2（40.8 MB）：https://github.com/q1z2q3-debug/daokedao-baijiaxing/releases/download/apk-v1.2.2/daokedao-baijiaxing-v1.2.2.apk
 - 下载总入口：https://q1z2q3-debug.github.io/runze-daokedao/#apk（七十八部已备 APK：经典九部＋佛典续编四部＋经史诸部＋四书续编二部＋字学三十九部（含《玉篇》《康熙字典》《韻補》《切韻》《中原音韻》《音韻闡微》《洪武正韻》《五音集韻》《古今韻會舉要》《佩文詩韻》《詞林正韻》《禮部韻略》《類篇》《龍龕手鑑》《韻鏡》《七音略》《切韻指掌圖》《四聲等子》《經史正音切韻指南》《五音集韻》《轉注古音略》《屈宋古音義》《音論》《詩本音》《易音》《唐韻正》《古音表》《韻補正》《古音叢目》《古音獵要》《古音餘》《古音略例》）＋蒙学诸部＋诸子与专题）
 
