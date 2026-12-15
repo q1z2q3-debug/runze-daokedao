@@ -797,13 +797,13 @@ EXTRA_BOOKS = [
 
     dict(key="qianjiashi", no="93", group="蒙学", title="润泽说 道可道之千家诗",
          sub="蒙学诗课，一课一诗：四句原文带拼音，逐句一解，儿童版认三个字，书法栏两字田字格，主图一诗一张（按节令与地点，不混物候）",
-         chars="卷一 七绝 096 课 · 卷二 五绝 036 课", struct="卷一 七绝 001–084 付刊：春日偶成、春日、春宵、城东早春、春夜、初春小雨、元日、上元侍宴、立春偶成、打球图、宫词、廷试、咏华清宫、清平调词、题邸间壁、绝句、海棠、清明、社日、寒食、江南春、上高侍郎、游园不值、客中行、题屏、绝句漫兴、庆全庵桃花、玄都观桃花、再游玄都观、滁州西涧、花影、北山、湖上、漫兴、春晴、春暮、落花、春暮游小园、莺梭、暮春即事、蚕妇吟、寒夜、登山、晚春、伤春、送春、三月晦日送春、客中初夏、有约、闲居初夏午睡起、三衢道中、即景、初夏游张园、鄂州南楼书事、山亭夏日、田家、村居即事、题榴花、村晚、书湖阴先生壁、乌衣巷、送元二使安西、题北榭碑、题淮南寺、秋月、七夕、立秋、秋夕、中秋月、江楼有感、题临安邸、晓出净慈寺送林子方、入直、夏日登车盖亭、直玉堂作、竹楼、直中书省、观书有感、泛舟、冷泉亭、冬景、枫桥夜泊、霜夜、早梅 · 主图 84 · 书法栏 84 · 跟读音轨 84",
-         ver="v0.1.22 · 卷二五绝 097–132 三十六课（音轨齐）",
+         chars="卷一 七绝 096 课 · 卷二 五绝 039 课（卷二收卷）", struct="卷一 七绝 001–084 付刊：春日偶成、春日、春宵、城东早春、春夜、初春小雨、元日、上元侍宴、立春偶成、打球图、宫词、廷试、咏华清宫、清平调词、题邸间壁、绝句、海棠、清明、社日、寒食、江南春、上高侍郎、游园不值、客中行、题屏、绝句漫兴、庆全庵桃花、玄都观桃花、再游玄都观、滁州西涧、花影、北山、湖上、漫兴、春晴、春暮、落花、春暮游小园、莺梭、暮春即事、蚕妇吟、寒夜、登山、晚春、伤春、送春、三月晦日送春、客中初夏、有约、闲居初夏午睡起、三衢道中、即景、初夏游张园、鄂州南楼书事、山亭夏日、田家、村居即事、题榴花、村晚、书湖阴先生壁、乌衣巷、送元二使安西、题北榭碑、题淮南寺、秋月、七夕、立秋、秋夕、中秋月、江楼有感、题临安邸、晓出净慈寺送林子方、入直、夏日登车盖亭、直玉堂作、竹楼、直中书省、观书有感、泛舟、冷泉亭、冬景、枫桥夜泊、霜夜、早梅 · 主图 84 · 书法栏 84 · 跟读音轨 84",
+         ver="v0.1.23 · 卷二五绝 097–135 三十九课收卷（音轨齐）",
          site="https://q1z2q3-debug.github.io/daokedao-qianjiashi/",
          repo="https://github.com/q1z2q3-debug/daokedao-qianjiashi",
          extra=[("目录（可查诗题、诗人、诗句、课号）", "https://q1z2q3-debug.github.io/daokedao-qianjiashi/mulu.html"),
                 ("首课（春日偶成 程颢）", "https://q1z2q3-debug.github.io/daokedao-qianjiashi/lesson001.html"),
-                ("末课（三闾庙 戴叔伦）", "https://q1z2q3-debug.github.io/daokedao-qianjiashi/lesson132.html")],
+                ("末课（答人 太上隐者）", "https://q1z2q3-debug.github.io/daokedao-qianjiashi/lesson135.html")],
          note="底本为通行本《千家诗》（旧题王相注），卷一七绝九十四首先出前六首。一课一诗：原文四句、逐字拼音（多音字与「一」的变读按本诗校正）；逐句一解，句加粗、释文随段，不用表；儿童版只留说什么／做三件／认三字；书法栏两字田字格取内嵌楷体；主图按三定（定人、定地、定时）作画，物候不混。"),
 
     dict(key="shijing", no="17", group="经部", title="润泽说 道可道之诗经",
@@ -1435,8 +1435,8 @@ dict(key="shiyun", title="佩文詩韻", ver="0.1.1", size="11.9 MB", file="daok
          dl="https://github.com/q1z2q3-debug/daokedao-zuozhuan/releases/download/v0.7.108/daokedao-zuozhuan-v0.7.108.apk"),
     dict(key="dizigui", title="弟子规", ver="1.1.2", size="20.2 MB", file="daokedao-dizigui-v1.1.2.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-dizigui/releases/download/apk-v1.1.2/daokedao-dizigui-v1.1.2.apk"),
-    dict(key="qianjiashi", title="千家诗", ver="0.1.22", size="40.9 MB", file="daokedao-qianjiashi-v0.1.22.apk", mode="direct",
-         dl="https://github.com/q1z2q3-debug/daokedao-qianjiashi/releases/download/apk-v0.1.22/daokedao-qianjiashi-v0.1.22.apk"),
+    dict(key="qianjiashi", title="千家诗", ver="0.1.23", size="41.9 MB", file="daokedao-qianjiashi-v0.1.23.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-qianjiashi/releases/download/apk-v0.1.23/daokedao-qianjiashi-v0.1.23.apk"),
     dict(key="baijiaxing", title="百家姓", ver="1.2.2", size="40.8 MB", file="daokedao-baijiaxing-v1.2.2.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-baijiaxing/releases/download/apk-v1.2.2/daokedao-baijiaxing-v1.2.2.apk"),
 ]
