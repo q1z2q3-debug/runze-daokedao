@@ -4,6 +4,9 @@
 from pathlib import Path
 import html as H
 import json
+import os
+import subprocess
+import sys
 
 ROOT = Path(__file__).resolve().parent
 DOCS = ROOT / "docs"
@@ -1784,7 +1787,7 @@ def build_index():
 <div class="list">{extra_rows_zhuan}</div>
 
 <h2 id="apk">安卓离线包</h2>
-<p class="small">{N_APK} 张书目 APK 卡（{N_APK_DIRECT} 张直下 Release 资产、{N_APK_PAGE} 张走 Release 列表）：扫码直接进入下载，或点二维码下方的卡片链接。{N_NOPKG} 部暂无安卓包（{'、'.join(NOPKG_TITLES)}），书目标注「暂无安卓包」，勿在卡中查找。均为零权限、断网可读、字体内置；安装时 Android 若提示「未知来源」，属侧载常规提示</p>
+<p class="small">{N_APK} 张书目 APK 卡（{N_APK_DIRECT} 张直下 Release 资产、{N_APK_PAGE} 张走 Release 列表）：扫码直接进入下载，或点二维码下方的卡片链接。{N_NOPKG} 部暂无安卓包（{'、'.join(NOPKG_TITLES)}），书目标注「暂无安卓包」，勿在卡中查找；另有《孙子》一卡（v0.1.63）书目条目未立，待下轮补目。均为零权限、断网可读、字体内置；安装时 Android 若提示「未知来源」，属侧载常规提示</p>
 <div class="apk-grid">{apk_cards}</div>
 <p class="small" style="margin-top:10px;">历代安装包按「只增不删」存于各书仓库的 <code>apk/versions/</code>（含 MANIFEST 与校验值），当前版另附于各仓 Release（<code>releases/tag/apk-v&lt;版本&gt;</code>），总站只挂当前版。书目 APK 卡共 {N_APK} 张（另有 {N_NOPKG} 部尚无包），也可直接进入网页阅读版；《道德经》书页、安装包与 DOI 均取仓内 VERSION（v2.14.3）。安装包校验值：<a href="{SITE}/apk/SHA256SUMS.txt">SHA256SUMS.txt</a>。</p>
 
@@ -2512,6 +2515,21 @@ Sitemap: https://q1z2q3-debug.github.io/runze-daokedao/sitemap.xml
 """
     (DOCS / "feed.xml").write_text(feed, encoding="utf-8")
 
+def gate_if_asked():
+    """构建期字节闸门：只报不拦。GATE=1 时构建完自动跑一遍。"""
+    if os.environ.get("DAOKEDAO_GATE") != "1":
+        return
+    try:
+        out = subprocess.run([sys.executable, str(ROOT / "tools" / "gate_bytes.py"), "--quiet"],
+                             capture_output=True, text=True, timeout=1800)
+        log = (out.stdout or "") + (out.stderr or "")
+        (ROOT / "gates.log").write_text(log, encoding="utf-8")
+        print("gate:", log.strip().splitlines()[-1] if log.strip() else "no output")
+    except Exception as exc:  # 只报不拦
+        print("gate skipped:", exc)
+
+
 if __name__ == "__main__":
     build_index(); build_books(); build_concepts(); build_qa(); build_cite(); build_chapters(); build_yizhuan_chapters(); build_devto(); build_machine()
     print("built", len(list(DOCS.rglob("*.html")), ), "html pages")
+    gate_if_asked()

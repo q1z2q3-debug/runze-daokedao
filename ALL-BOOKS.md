@@ -119,7 +119,7 @@
 | 10 | 润泽说 道可道之笠翁对韵 | [daokedao-liwengduiyun](https://github.com/q1z2q3-debug/daokedao-liwengduiyun) | 0.29.1 | [阅读站](https://q1z2q3-debug.github.io/daokedao-liwengduiyun/) | apk-v0.29.1 | 直下（v0.29.1，70.4 MB） |
 | 11 | 润泽说 道可道之增广贤文 | [daokedao-zengguangxianwen](https://github.com/q1z2q3-debug/daokedao-zengguangxianwen) | 0.4.1 | [阅读站](https://q1z2q3-debug.github.io/daokedao-zengguangxianwen/) | apk-v0.4.1 | 直下（v0.4.1，44.5 MB） |
 | 12 | 润泽说 道可道之幼学琼林 | [daokedao-youxueqionglin](https://github.com/q1z2q3-debug/daokedao-youxueqionglin) | 0.67.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-youxueqionglin/) | apk-v0.52.0 | 直下（v0.52.0，26.7 MB） |
-| 13 | 润泽说 道可道之蒙求 | [daokedao-mengqiu](https://github.com/q1z2q3-debug/daokedao-mengqiu) | 0.4.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-mengqiu/) | — | 暂无安卓包 |
+| 13 | 润泽说 道可道之蒙求 | [daokedao-mengqiu](https://github.com/q1z2q3-debug/daokedao-mengqiu) | 0.5.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-mengqiu/) | — | 暂无安卓包 |
 | 14 | 润泽说 道可道之唐诗 | [daokedao-tangshi](https://github.com/q1z2q3-debug/daokedao-tangshi) | 1.7.6 | [阅读站](https://q1z2q3-debug.github.io/daokedao-tangshi/) | apk-v1.7.6 | 直下（v1.7.6，63 MB） |
 
 ## 专题（5 部）
