@@ -77,6 +77,7 @@
 | 同文韻統 | [daokedao-tongwenyuntong](https://github.com/q1z2q3-debug/daokedao-tongwenyuntong) | [阅读站](https://q1z2q3-debug.github.io/daokedao-tongwenyuntong/) | 0.1.0 |
 | 音韻述微 | [daokedao-yinyunshuwei](https://github.com/q1z2q3-debug/daokedao-yinyunshuwei) | [阅读站](https://q1z2q3-debug.github.io/daokedao-yinyunshuwei/) | 0.1.0 |
 | 洪武正韻 | [daokedao-hongwuzhengyun](https://github.com/q1z2q3-debug/daokedao-hongwuzhengyun) | [阅读站](https://q1z2q3-debug.github.io/daokedao-hongwuzhengyun/) | 0.1.0 |
+| 增修互註禮部韻略 | [daokedao-zengxiulibuyunlve](https://github.com/q1z2q3-debug/daokedao-zengxiulibuyunlve) | [阅读站](https://q1z2q3-debug.github.io/daokedao-zengxiulibuyunlve/) | 0.1.0 |
 | 五音集韻 | [daokedao-wuyinjiyun](https://github.com/q1z2q3-debug/daokedao-wuyinjiyun) | [阅读站](https://q1z2q3-debug.github.io/daokedao-wuyinjiyun/) | 0.1.0 |
 | 詞林正韻 | [daokedao-cilinzhengyun](https://github.com/q1z2q3-debug/daokedao-cilinzhengyun) | [阅读站](https://q1z2q3-debug.github.io/daokedao-cilinzhengyun/) | 0.1.1 |
 | 洪武正韻 | [daokedao-hongwu](https://github.com/q1z2q3-debug/daokedao-hongwu) | [阅读站](https://q1z2q3-debug.github.io/daokedao-hongwu/) | 0.1.1 |
@@ -169,6 +170,7 @@
 - 广雅 APK 1.0.0（4.0 MB）：<https://github.com/q1z2q3-debug/daokedao-guangya/releases/download/apk-v1.0.0/daokedao-guangya-v1.0.0.apk>
 - 玉篇 APK 0.1.559（30.2 MB）：<https://github.com/q1z2q3-debug/daokedao-yupian/releases/download/apk-v0.1.559/daokedao-yupian-v0.1.559.apk>
 - 切韻 APK 0.1.2（21.0 MB，197 课全收）：<https://github.com/q1z2q3-debug/daokedao-qieyun/releases/download/apk-v0.1.2/daokedao-qieyun-v0.1.2.apk>
+- 增修互註禮部韻略 APK 0.1.0（20.9 MB，二百六韻 212 課）：<https://github.com/q1z2q3-debug/daokedao-zengxiulibuyunlve/releases/download/apk-v0.1.0/daokedao-zengxiulibuyunlve-v0.1.0.apk>
 - 古今韻會舉要 APK 0.2.0（11.3 MB，百七韻 113 課）：<https://github.com/q1z2q3-debug/daokedao-yunhui/releases/download/apk-v0.2.0/daokedao-yunhui-v0.2.0.apk>
 - 佩文詩韻 APK 0.1.1（11.9 MB，一百六韻全讫）：<https://github.com/q1z2q3-debug/daokedao-shiyun/releases/download/apk-v0.1.1/daokedao-shiyun-v0.1.1.apk>
 - 禮部韻略 APK 0.1.1（11.9 MB，一百六部全讫）：<https://github.com/q1z2q3-debug/daokedao-libuyunlve/releases/download/apk-v0.1.1/daokedao-libuyunlve-v0.1.1.apk>
