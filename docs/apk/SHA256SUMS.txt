@@ -14,6 +14,7 @@ b7a8b5c446dad12e7027be8578bd041bc654fb96fefb448b66724b10dd7f524e  daokedao-guyin
 d5ba4edb0b3060f9b4e46f377233cfe44ea10f9c6acef0d2be3587e4da15b4f0  daokedao-guyinlieyao-v0.1.0.apk
 3c84742db287245b310be5d0c6b0c46a92a851c4d4978b905153beeb3334bdea  daokedao-guyinlveli-v0.1.0.apk
 98f64528c3ce387b9ca5fd8900787be4980f5ae5f3eaaf0072d7c4c1efc5386d  daokedao-guyinyu-v0.1.0.apk
+596d8f42d6c9754646542d84a32c9437ca575fddb3da88ab0587f6c6c145b946  daokedao-guyunbiaozhun-v0.1.0.apk
 2094fc8711f7cf5beb78ab805042a6425d31f40baf45c8ad111189397640c83d  daokedao-hongwu-v0.1.1.apk
 0416c0feb5014bd9e1454ac773361de60431d91c73afcac0efdf5ac158b8fddc  daokedao-hongwuzhengyun-v0.1.0.apk
 77f736125ef303e0d0dfd5ede7cba591f075dcf991ab044f9c363369cb22e04f  daokedao-jiujingbuyun-v0.1.0.apk
