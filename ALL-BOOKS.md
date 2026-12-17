@@ -3,8 +3,8 @@
 作者：润泽（润泽博士）。  
 许可：**CC BY-NC-SA 4.0**。署名、非商业、相同方式共享；构建代码 MIT（见 `LICENSE-CODE`）。
 
-共 **95** 部：经典读本 22、四书续编 2、经部新编 2、史部新编 1、字学 49、蒙学 14、专题 5。
-安卓包：**89** 部有包（直下 / Release 列表两种形态），**6** 部暂无包，逐部标注。
+共 **84** 部：经典读本 22、四书续编 2、经部新编 2、史部新编 1、字学 38、蒙学 14、专题 5。
+安卓包：**78** 部有包（直下 / Release 列表两种形态），**6** 部暂无包，逐部标注。
 
 > 本文件由 `tools/sync_catalog.py` 实测生成，重跑即刷新。版本一律取各仓根级 `VERSION`；本地有克隆则读本地仓，否则读 GitHub `HEAD/VERSION` 兜底；tag 取 Release 实测。表内数字不手写。
 
@@ -55,7 +55,7 @@
 |---|---|---|---|---|---|---|
 | 01 | 润泽说 道可道之史记 | [daokedao-shiji](https://github.com/q1z2q3-debug/daokedao-shiji) | 0.8.9 | [阅读站](https://q1z2q3-debug.github.io/daokedao-shiji/) | — | 暂无安卓包 |
 
-## 字学（49 部）
+## 字学（38 部）
 
 | # | 书名 | 仓库 | 版本（实测） | Pages 入口 | Release 最新 tag | 安卓包 |
 |---|---|---|---|---|---|---|
@@ -74,40 +74,29 @@
 | 13 | 润泽说 道可道之切韻指掌圖 | [daokedao-zhizhangtu](https://github.com/q1z2q3-debug/daokedao-zhizhangtu) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-zhizhangtu/) | apk-v0.1.0 | 直下（v0.1.0，2.7 MB） |
 | 14 | 润泽说 道可道之四聲等子 | [daokedao-dengzi](https://github.com/q1z2q3-debug/daokedao-dengzi) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-dengzi/) | apk-v0.1.0 | 直下（v0.1.0，3.5 MB） |
 | 15 | 润泽说 道可道之切韻指南 | [daokedao-qieyunzhinan](https://github.com/q1z2q3-debug/daokedao-qieyunzhinan) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-qieyunzhinan/) | apk-v0.1.0 | 直下（v0.1.0，4.1 MB） |
-| 16 | 润泽说 道可道之轉注古音略 | [daokedao-zhuanzhuguyinlve](https://github.com/q1z2q3-debug/daokedao-zhuanzhuguyinlve) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-zhuanzhuguyinlve/) | apk-v0.1.0 | 直下（v0.1.0，12.1 MB） |
-| 17 | 润泽说 道可道之屈宋古音義 | [daokedao-qusongguyinyi](https://github.com/q1z2q3-debug/daokedao-qusongguyinyi) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-qusongguyinyi/) | apk-v0.1.0 | 直下（v0.1.0，3.8 MB） |
-| 18 | 润泽说 道可道之音論 | [daokedao-yinlun](https://github.com/q1z2q3-debug/daokedao-yinlun) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-yinlun/) | apk-v0.1.0 | 直下（v0.1.0，2.4 MB） |
-| 19 | 润泽说 道可道之易音 | [daokedao-yiyin](https://github.com/q1z2q3-debug/daokedao-yiyin) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-yiyin/) | apk-v0.1.0 | 直下（v0.1.0，7.6 MB） |
-| 20 | 润泽说 道可道之唐韻正 | [daokedao-tangyunzheng](https://github.com/q1z2q3-debug/daokedao-tangyunzheng) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-tangyunzheng/) | apk-v0.1.0 | 直下（v0.1.0，18.9 MB） |
-| 21 | 润泽说 道可道之古音表 | [daokedao-guyinbiao](https://github.com/q1z2q3-debug/daokedao-guyinbiao) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-guyinbiao/) | apk-v0.1.0 | 直下（v0.1.0，2.2 MB） |
-| 22 | 润泽说 道可道之韻補正 | [daokedao-yunbuzheng](https://github.com/q1z2q3-debug/daokedao-yunbuzheng) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-yunbuzheng/) | apk-v0.1.0 | 直下（v0.1.0，4.7 MB） |
-| 23 | 润泽说 道可道之古音叢目 | [daokedao-guyincongmu](https://github.com/q1z2q3-debug/daokedao-guyincongmu) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-guyincongmu/) | apk-v0.1.0 | 直下（v0.1.0，10.9 MB） |
-| 24 | 润泽说 道可道之古音獵要 | [daokedao-guyinlieyao](https://github.com/q1z2q3-debug/daokedao-guyinlieyao) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-guyinlieyao/) | apk-v0.1.0 | 直下（v0.1.0，8.5 MB） |
-| 25 | 润泽说 道可道之古音餘 | [daokedao-guyinyu](https://github.com/q1z2q3-debug/daokedao-guyinyu) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-guyinyu/) | apk-v0.1.0 | 直下（v0.1.0，11.3 MB） |
-| 26 | 润泽说 道可道之古音略例 | [daokedao-guyinlveli](https://github.com/q1z2q3-debug/daokedao-guyinlveli) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-guyinlveli/) | apk-v0.1.0 | 直下（v0.1.0，5.2 MB） |
-| 27 | 润泽说 道可道之同文韻統 | [daokedao-tongwenyuntong](https://github.com/q1z2q3-debug/daokedao-tongwenyuntong) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-tongwenyuntong/) | apk-v0.1.0 | 直下（v0.1.0，2.2 MB） |
-| 28 | 润泽说 道可道之音韻述微 | [daokedao-yinyunshuwei](https://github.com/q1z2q3-debug/daokedao-yinyunshuwei) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-yinyunshuwei/) | apk-v0.1.0 | 直下（v0.1.0，11.1 MB） |
-| 29 | 润泽说 道可道之洪武正韻 | [daokedao-hongwuzhengyun](https://github.com/q1z2q3-debug/daokedao-hongwuzhengyun) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-hongwuzhengyun/) | apk-v0.1.0 | 直下（v0.1.0，8.2 MB） |
-| 30 | 润泽说 道可道之九經補韻 | [daokedao-jiujingbuyun](https://github.com/q1z2q3-debug/daokedao-jiujingbuyun) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-jiujingbuyun/) | apk-v0.1.0 | 直下（v0.1.0，3.6 MB） |
-| 31 | 润泽说 道可道之孫氏唐韻考 | [daokedao-sunshityk](https://github.com/q1z2q3-debug/daokedao-sunshityk) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-sunshityk/) | apk-v0.1.0 | 直下（v0.1.0，26.5 MB） |
-| 32 | 润泽说 道可道之古今通韻 | [daokedao-gujintongyun](https://github.com/q1z2q3-debug/daokedao-gujintongyun) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-gujintongyun/) | apk-v0.1.0 | 直下（v0.1.0，12.4 MB） |
-| 33 | 润泽说 道可道之易韻 | [daokedao-yiyun](https://github.com/q1z2q3-debug/daokedao-yiyun) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-yiyun/) | apk-v0.1.0 | 直下（v0.1.0，12.6 MB） |
-| 34 | 润泽说 道可道之古韻標準 | [daokedao-guyunbiaozhun](https://github.com/q1z2q3-debug/daokedao-guyunbiaozhun) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-guyunbiaozhun/) | apk-v0.1.0 | 直下（v0.1.0，6.37 MB） |
-| 35 | 润泽说 道可道之六藝綱目 | [daokedao-liuyigangmu](https://github.com/q1z2q3-debug/daokedao-liuyigangmu) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-liuyigangmu/) | apk-v0.1.0 | 直下（v0.1.0，4.29 MB） |
-| 36 | 润泽说 道可道之五音集韻 | [daokedao-wuyinjiyun](https://github.com/q1z2q3-debug/daokedao-wuyinjiyun) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-wuyinjiyun/) | apk-v0.1.0 | 直下（v0.1.0，16.1 MB） |
-| 37 | 润泽说 道可道之古今韻會舉要 | [daokedao-yunhui](https://github.com/q1z2q3-debug/daokedao-yunhui) | 0.2.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-yunhui/) | apk-v0.2.0 | 直下（v0.2.0，11.3 MB） |
-| 38 | 润泽说 道可道之增修互註禮部韻略 | [daokedao-zengxiulibuyunlve](https://github.com/q1z2q3-debug/daokedao-zengxiulibuyunlve) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-zengxiulibuyunlve/) | apk-v0.1.0 | 直下（v0.1.0，20.9 MB） |
-| 39 | 润泽说 道可道之增修校正押韻釋疑 | [daokedao-yayunshiyi](https://github.com/q1z2q3-debug/daokedao-yayunshiyi) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-yayunshiyi/) | apk-v0.1.0 | 直下（v0.1.0，21.3 MB） |
-| 40 | 润泽说 道可道之詩本音 | [daokedao-shibenyin](https://github.com/q1z2q3-debug/daokedao-shibenyin) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-shibenyin/) | apk-v0.1.0 | 直下（v0.1.0，3.3 MB） |
-| 41 | 润泽说 道可道之龍龕手鑑 | [daokedao-longkanshoujian](https://github.com/q1z2q3-debug/daokedao-longkanshoujian) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-longkanshoujian/) | apk-v0.1.0 | 直下（v0.1.0，15.2 MB） |
-| 42 | 润泽说 道可道之類篇 | [daokedao-leipian](https://github.com/q1z2q3-debug/daokedao-leipian) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-leipian/) | apk-v0.1.0 | 直下（v0.1.0，2.6 MB） |
-| 43 | 润泽说 道可道之佩文詩韻 | [daokedao-shiyun](https://github.com/q1z2q3-debug/daokedao-shiyun) | 0.1.1 | [阅读站](https://q1z2q3-debug.github.io/daokedao-shiyun/) | apk-v0.1.1 | 直下（v0.1.1，11.9 MB） |
-| 44 | 润泽说 道可道之音韻闡微 | [daokedao-yinchangwei](https://github.com/q1z2q3-debug/daokedao-yinchangwei) | 0.1.1 | [阅读站](https://q1z2q3-debug.github.io/daokedao-yinchangwei/) | apk-v0.1.1 | 直下（v0.1.1，2.5 MB） |
-| 45 | 润泽说 道可道之中原音韻 | [daokedao-zhongyuan](https://github.com/q1z2q3-debug/daokedao-zhongyuan) | 0.1.1 | [阅读站](https://q1z2q3-debug.github.io/daokedao-zhongyuan/) | apk-v0.1.1 | 直下（v0.1.1，2.6 MB） |
-| 46 | 润泽说 道可道之韻補 | [daokedao-yunbu](https://github.com/q1z2q3-debug/daokedao-yunbu) | 0.1.1 | [阅读站](https://q1z2q3-debug.github.io/daokedao-yunbu/) | apk-v0.1.1 | 直下（v0.1.1，3.5 MB） |
-| 47 | 润泽说 道可道之玉篇 | [daokedao-yupian](https://github.com/q1z2q3-debug/daokedao-yupian) | 0.1.559 | [阅读站](https://q1z2q3-debug.github.io/daokedao-yupian/) | apk-v0.1.559 | 直下（v0.1.559，30.2 MB） |
-| 48 | 润泽说 道可道之集韵 | [daokedao-jiyun](https://github.com/q1z2q3-debug/daokedao-jiyun) | 0.2.206 | [阅读站](https://q1z2q3-debug.github.io/daokedao-jiyun/) | apk-v0.2.206 | 直下（v0.2.206，28.0 MB） |
-| 49 | 润泽说 道可道之甲骨文 | [daokedao-jiaguwen](https://github.com/q1z2q3-debug/daokedao-jiaguwen) | 0.80.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-jiaguwen/) | apk-v0.80.0 | 直下（v0.80.0，8.5 MB） |
+| 16 | 润泽说 道可道之古音十二種 | [daokedao-guyin](https://github.com/q1z2q3-debug/daokedao-guyin) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-guyin/) | — | 暂无安卓包 |
+| 17 | 润泽说 道可道之同文韻統 | [daokedao-tongwenyuntong](https://github.com/q1z2q3-debug/daokedao-tongwenyuntong) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-tongwenyuntong/) | apk-v0.1.0 | 直下（v0.1.0，2.2 MB） |
+| 18 | 润泽说 道可道之音韻述微 | [daokedao-yinyunshuwei](https://github.com/q1z2q3-debug/daokedao-yinyunshuwei) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-yinyunshuwei/) | apk-v0.1.0 | 直下（v0.1.0，11.1 MB） |
+| 19 | 润泽说 道可道之洪武正韻 | [daokedao-hongwuzhengyun](https://github.com/q1z2q3-debug/daokedao-hongwuzhengyun) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-hongwuzhengyun/) | apk-v0.1.0 | 直下（v0.1.0，8.2 MB） |
+| 20 | 润泽说 道可道之九經補韻 | [daokedao-jiujingbuyun](https://github.com/q1z2q3-debug/daokedao-jiujingbuyun) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-jiujingbuyun/) | apk-v0.1.0 | 直下（v0.1.0，3.6 MB） |
+| 21 | 润泽说 道可道之孫氏唐韻考 | [daokedao-sunshityk](https://github.com/q1z2q3-debug/daokedao-sunshityk) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-sunshityk/) | apk-v0.1.0 | 直下（v0.1.0，26.5 MB） |
+| 22 | 润泽说 道可道之古今通韻 | [daokedao-gujintongyun](https://github.com/q1z2q3-debug/daokedao-gujintongyun) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-gujintongyun/) | apk-v0.1.0 | 直下（v0.1.0，12.4 MB） |
+| 23 | 润泽说 道可道之易韻 | [daokedao-yiyun](https://github.com/q1z2q3-debug/daokedao-yiyun) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-yiyun/) | apk-v0.1.0 | 直下（v0.1.0，12.6 MB） |
+| 24 | 润泽说 道可道之古韻標準 | [daokedao-guyunbiaozhun](https://github.com/q1z2q3-debug/daokedao-guyunbiaozhun) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-guyunbiaozhun/) | apk-v0.1.0 | 直下（v0.1.0，6.37 MB） |
+| 25 | 润泽说 道可道之六藝綱目 | [daokedao-liuyigangmu](https://github.com/q1z2q3-debug/daokedao-liuyigangmu) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-liuyigangmu/) | apk-v0.1.0 | 直下（v0.1.0，4.29 MB） |
+| 26 | 润泽说 道可道之五音集韻 | [daokedao-wuyinjiyun](https://github.com/q1z2q3-debug/daokedao-wuyinjiyun) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-wuyinjiyun/) | apk-v0.1.0 | 直下（v0.1.0，16.1 MB） |
+| 27 | 润泽说 道可道之古今韻會舉要 | [daokedao-yunhui](https://github.com/q1z2q3-debug/daokedao-yunhui) | 0.2.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-yunhui/) | apk-v0.2.0 | 直下（v0.2.0，11.3 MB） |
+| 28 | 润泽说 道可道之增修互註禮部韻略 | [daokedao-zengxiulibuyunlve](https://github.com/q1z2q3-debug/daokedao-zengxiulibuyunlve) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-zengxiulibuyunlve/) | apk-v0.1.0 | 直下（v0.1.0，20.9 MB） |
+| 29 | 润泽说 道可道之增修校正押韻釋疑 | [daokedao-yayunshiyi](https://github.com/q1z2q3-debug/daokedao-yayunshiyi) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-yayunshiyi/) | apk-v0.1.0 | 直下（v0.1.0，21.3 MB） |
+| 30 | 润泽说 道可道之龍龕手鑑 | [daokedao-longkanshoujian](https://github.com/q1z2q3-debug/daokedao-longkanshoujian) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-longkanshoujian/) | apk-v0.1.0 | 直下（v0.1.0，15.2 MB） |
+| 31 | 润泽说 道可道之類篇 | [daokedao-leipian](https://github.com/q1z2q3-debug/daokedao-leipian) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-leipian/) | apk-v0.1.0 | 直下（v0.1.0，2.6 MB） |
+| 32 | 润泽说 道可道之佩文詩韻 | [daokedao-shiyun](https://github.com/q1z2q3-debug/daokedao-shiyun) | 0.1.1 | [阅读站](https://q1z2q3-debug.github.io/daokedao-shiyun/) | apk-v0.1.1 | 直下（v0.1.1，11.9 MB） |
+| 33 | 润泽说 道可道之音韻闡微 | [daokedao-yinchangwei](https://github.com/q1z2q3-debug/daokedao-yinchangwei) | 0.1.1 | [阅读站](https://q1z2q3-debug.github.io/daokedao-yinchangwei/) | apk-v0.1.1 | 直下（v0.1.1，2.5 MB） |
+| 34 | 润泽说 道可道之中原音韻 | [daokedao-zhongyuan](https://github.com/q1z2q3-debug/daokedao-zhongyuan) | 0.1.1 | [阅读站](https://q1z2q3-debug.github.io/daokedao-zhongyuan/) | apk-v0.1.1 | 直下（v0.1.1，2.6 MB） |
+| 35 | 润泽说 道可道之韻補 | [daokedao-yunbu](https://github.com/q1z2q3-debug/daokedao-yunbu) | 0.1.1 | [阅读站](https://q1z2q3-debug.github.io/daokedao-yunbu/) | apk-v0.1.1 | 直下（v0.1.1，3.5 MB） |
+| 36 | 润泽说 道可道之玉篇 | [daokedao-yupian](https://github.com/q1z2q3-debug/daokedao-yupian) | 0.1.559 | [阅读站](https://q1z2q3-debug.github.io/daokedao-yupian/) | apk-v0.1.559 | 直下（v0.1.559，30.2 MB） |
+| 37 | 润泽说 道可道之集韵 | [daokedao-jiyun](https://github.com/q1z2q3-debug/daokedao-jiyun) | 0.2.206 | [阅读站](https://q1z2q3-debug.github.io/daokedao-jiyun/) | apk-v0.2.206 | 直下（v0.2.206，28.0 MB） |
+| 38 | 润泽说 道可道之甲骨文 | [daokedao-jiaguwen](https://github.com/q1z2q3-debug/daokedao-jiaguwen) | 0.80.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-jiaguwen/) | apk-v0.80.0 | 直下（v0.80.0，8.5 MB） |
 
 ## 蒙学（14 部）
 
@@ -117,7 +106,7 @@
 | 02 | 润泽说 道可道之元曲 | [daokedao-yuanqu](https://github.com/q1z2q3-debug/daokedao-yuanqu) | 0.1.94 | [阅读站](https://q1z2q3-debug.github.io/daokedao-yuanqu/) | apk-v0.1.94 | 直下（v0.1.94，41.2 MB） |
 | 03 | 润泽说 道可道之弟子规 | [daokedao-dizigui](https://github.com/q1z2q3-debug/daokedao-dizigui) | 0.1.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-dizigui/) | apk-v1.1.2 | 直下（v1.1.2，20.2 MB） |
 | 04 | 润泽说 道可道之百家姓 | [daokedao-baijiaxing](https://github.com/q1z2q3-debug/daokedao-baijiaxing) | 1.2.2 | [阅读站](https://q1z2q3-debug.github.io/daokedao-baijiaxing/) | apk-v1.2.2 | 直下（v1.2.2，40.8 MB） |
-| 05 | 润泽说 道可道之千家诗 | [daokedao-qianjiashi](https://github.com/q1z2q3-debug/daokedao-qianjiashi) | 0.1.25 | [阅读站](https://q1z2q3-debug.github.io/daokedao-qianjiashi/) | apk-v0.1.25 | 直下（v0.1.25，53.9 MB） |
+| 05 | 润泽说 道可道之千家诗 | [daokedao-qianjiashi](https://github.com/q1z2q3-debug/daokedao-qianjiashi) | 0.1.29 | [阅读站](https://q1z2q3-debug.github.io/daokedao-qianjiashi/) | apk-v0.1.29 | 直下（v0.1.29，76.9 MB） |
 | 06 | 润泽说 蒙学之千字文 | [daokedao-qianziwen](https://github.com/q1z2q3-debug/daokedao-qianziwen) | 0.5.4 | [阅读站](https://q1z2q3-debug.github.io/daokedao-qianziwen/) | apk-v0.5.4 | 直下（v0.5.4，7.9 MB） |
 | 07 | 润泽说 少儿启蒙国学读本·三字经 | [daokedao-sanzijing](https://github.com/q1z2q3-debug/daokedao-sanzijing) | 4.24 | [阅读站](https://q1z2q3-debug.github.io/daokedao-sanzijing/) | v4.24 | 直下（v4.24，23.9 MB） |
 | 08 | 润泽说 道可道之宋诗 | [daokedao-songshi](https://github.com/q1z2q3-debug/daokedao-songshi) | 0.7.3 | [阅读站](https://q1z2q3-debug.github.io/daokedao-songshi/) | apk-v0.7.3 | 直下（v0.7.3，35.7 MB） |
@@ -125,7 +114,7 @@
 | 10 | 润泽说 道可道之笠翁对韵 | [daokedao-liwengduiyun](https://github.com/q1z2q3-debug/daokedao-liwengduiyun) | 0.29.1 | [阅读站](https://q1z2q3-debug.github.io/daokedao-liwengduiyun/) | apk-v0.29.1 | 直下（v0.29.1，70.4 MB） |
 | 11 | 润泽说 道可道之增广贤文 | [daokedao-zengguangxianwen](https://github.com/q1z2q3-debug/daokedao-zengguangxianwen) | 0.4.1 | [阅读站](https://q1z2q3-debug.github.io/daokedao-zengguangxianwen/) | apk-v0.4.1 | 直下（v0.4.1，44.5 MB） |
 | 12 | 润泽说 道可道之幼学琼林 | [daokedao-youxueqionglin](https://github.com/q1z2q3-debug/daokedao-youxueqionglin) | 0.67.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-youxueqionglin/) | apk-v0.52.0 | 直下（v0.52.0，26.7 MB） |
-| 13 | 润泽说 道可道之蒙求 | [daokedao-mengqiu](https://github.com/q1z2q3-debug/daokedao-mengqiu) | 0.21.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-mengqiu/) | — | 暂无安卓包 |
+| 13 | 润泽说 道可道之蒙求 | [daokedao-mengqiu](https://github.com/q1z2q3-debug/daokedao-mengqiu) | 0.78.0 | [阅读站](https://q1z2q3-debug.github.io/daokedao-mengqiu/) | v0.78.0 | 直下（v0.78.0，8.4 MB） |
 | 14 | 润泽说 道可道之唐诗 | [daokedao-tangshi](https://github.com/q1z2q3-debug/daokedao-tangshi) | 1.7.6 | [阅读站](https://q1z2q3-debug.github.io/daokedao-tangshi/) | apk-v1.7.6 | 直下（v1.7.6，63 MB） |
 
 ## 专题（5 部）
@@ -144,7 +133,7 @@
 - 润泽说 道可道之墨子（daokedao-mozi）：缺 tag
 - 润泽说 道可道之诗经（daokedao-shijing）：缺 tag
 - 润泽说 道可道之史记（daokedao-shiji）：缺 tag
-- 润泽说 道可道之蒙求（daokedao-mengqiu）：缺 tag
+- 润泽说 道可道之古音十二種（daokedao-guyin）：缺 tag
 - 润泽说 道可道之黄帝阴符经（daokedao-yinfujing）：缺 tag
 - 润泽说 道可道之六祖坛经 · 自性五句与风幡公案（daokedao-liuzu）：缺 tag
 - 润泽说 道可道之读史（daokedao-ershisi）：缺 tag
