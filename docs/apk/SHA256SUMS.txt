@@ -1,1 +1,2 @@
+44cafd084bacf2e32d914c2758740812be55a87ec48bf518cb9e43a8f52305c7  daokedao-mengqiu-v0.78.0.apk
 5da2b2b1e8ada8c94e3082e5618e4f60d44921948ecbe04b1224c2d677673577  daokedao-qianjiashi-v0.1.27.apk

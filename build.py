@@ -1231,7 +1231,7 @@ EXTRA_BOOKS = [
     dict(key="mengqiu", no="75", group="蒙学", title="润泽说 道可道之蒙求",
          sub="八句一韵一课，七十五课：二百九十八对、五百九十六句，一句一人一典；体例定稿，逐课续刊",
          chars="五百九十六句", struct="卷上三十五课（对 1–140）· 卷下三十九课（对 141–296）· 收卷四句一课 · 凡 75 课 298 对 596 句",
-         ver="v0.77.0 · 七十五课 · 五十五图 · 合册 5.1MB · APK 8.4MB",
+         ver="v0.78.0 · 七十五课 · 五十五图 · 补字模 · 合册 5.1MB · APK 8.4MB",
          site="https://q1z2q3-debug.github.io/daokedao-mengqiu/",
          repo="https://github.com/q1z2q3-debug/daokedao-mengqiu",
          note="唐·李瀚《蒙求》，底本用四库全书本《蒙求集注》二卷（宋徐子光注，汉籍リポジトリ KR3k0010）。四字一句、两两成对，一对称一典；原书八句换韵，故八句一课，不按故事长短断。一课四层：拼音声调线谱；儿童版只认「这八句是谁、做了什么」；家长版逐对读解、点典故出处；徐子光注节引（繁体存原貌，全文另存不删）。四库本夺字四例据内证补（李廞、江逌、发鬒、谢躄），异文入台账不径改。"),
@@ -1297,8 +1297,8 @@ EXTRA_BOOKS = [
 #     page  = 该仓公开存在但暂无对应 Release 附件，指向 Releases 列表页；
 #     none  = 公开仓也查不到，卡片保留、按钮改「该版本暂未开放下载」、不留死链。
 APK_BOOKS = [
-    dict(key="mengqiu", title="蒙求", ver="0.77.0", size="8.4 MB", file="daokedao-mengqiu-v0.77.0.apk", mode="direct",
-         dl="https://github.com/q1z2q3-debug/daokedao-mengqiu/releases/download/v0.77.0/daokedao-mengqiu-v0.77.0.apk"),
+    dict(key="mengqiu", title="蒙求", ver="0.78.0", size="8.4 MB", file="daokedao-mengqiu-v0.78.0.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-mengqiu/releases/download/v0.78.0/daokedao-mengqiu-v0.78.0.apk"),
     dict(key="lvshi", title="吕氏春秋", ver="0.1.31", size="2.1 MB", file="daokedao-lvshi-v0.1.31.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-lvshi/releases/download/apk-v0.1.31/daokedao-lvshi-v0.1.31.apk"),
     dict(key="yuanqu", title="元曲", ver="0.1.94", size="41.2 MB", file="daokedao-yuanqu-v0.1.94.apk", mode="direct",
