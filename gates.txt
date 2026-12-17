@@ -6,7 +6,7 @@
 ## 本轮合计（两档分开）
 
 - 字学档（< 1500 B）：本地可测 **39 部 / 3275 页**，命中 **2760 页**，部级报警 35 部。
-- 读本档（< 6000 B）：本地可测 **49 部 / 8271 页**，命中 **5571 页**，部级报警 19 部。
+- 读本档（< 6000 B）：本地可测 **49 部 / 8272 页**，命中 **5499 页**，部级报警 19 部。
 - 另剔「待补」占位页 44 页（不计入两档）。
 
 ## 首轮命中清单（评点阶段外部实测，逐条存证）
@@ -21,8 +21,8 @@
 
 | 书 | 版本 | 内容页 | 待补页 | 最小 | 中位 | 命中页 |
 |---|---|---|---|---|---|---|
-| ⚠ daokedao-guyin | 0.1.0 | 877 | 0 | 612 | 720 | 876 |
 | ⚠ 润泽说-心经 | 1.1.0 | 4 | 0 | 460 | 744 | 3 |
+| ⚠ daokedao-guyin | 0.1.0 | 878 | 0 | 612 | 748 | 876 |
 | ⚠ daokedao-jiaguwen | 0.80.0 | 84 | 0 | 440 | 807 | 81 |
 | ⚠ qianjiashi | 0.1.23 | 136 | 0 | 1263 | 1388 | 135 |
 | ⚠ daokedao-shuowen | 0.1.0 | 541 | 1 | 835 | 1521 | 540 |
@@ -34,7 +34,7 @@
 | ⚠ daokedao-ershisi | 0.1.0 | 3 | 0 | 3266 | 3562 | 2 |
 | ⚠ yuanqu | 0.1.94 | 82 | 0 | 2722 | 3569 | 82 |
 | ⚠ daokedao-guangya | 1.0.0 | 21 | 1 | 701 | 3591 | 20 |
-| ⚠ daokedao-liji | 0.1.370 | 2644 | 1 | 1746 | 4173 | 2354 |
+| ⚠ daokedao-liji | 0.1.371 | 2644 | 1 | 1746 | 4234 | 2282 |
 | ⚠ zengguangxianwen | 0.4.1 | 60 | 0 | 2414 | 4599 | 58 |
 | ⚠ liwengduiyun | 0.29.1 | 91 | 0 | 3383 | 5427 | 87 |
 | ⚠ daokedao-maoshi | 0.55.0 | 106 | 0 | 2021 | 5463 | 71 |
@@ -58,7 +58,7 @@
 |  guanzi | 0.1.29 | 49 | 0 | 2937 | 12667 | 24 |
 |  daokedao-xinzhili | 2.7.0 | 76 | 0 | 6686 | 13206 | 0 |
 |  xunzi | 0.1.32 | 66 | 0 | 2381 | 13213 | 32 |
-|  daokedao-zuozhuan | 0.7.108 | 512 | 0 | 1698 | 13341 | 113 |
+|  daokedao-zuozhuan | 0.7.109 | 512 | 0 | 1698 | 13341 | 113 |
 |  lvshi | 0.1.31 | 53 | 0 | 2893 | 13565 | 26 |
 |  daokedao-daxue | 1.0.1 | 17 | 0 | 5718 | 16277 | 1 |
 |  runze-daokedao | 1.1.58 | 175 | 0 | 920 | 18980 | 27 |
@@ -319,15 +319,15 @@
 - _work/z6/baijiaxing/docs/lesson080.html — 2818 B
 - _work/z6/baijiaxing/docs/lesson083.html — 2819 B
 
-### daokedao-liji（2354 页 < 6000 B）
+### daokedao-liji（2282 页 < 6000 B）
 - _work/z6/daokedao-liji/docs/mulu.html — 1746 B
-- _work/z6/daokedao-liji/docs/k/lj1890.html — 2160 B
-- _work/z6/daokedao-liji/docs/k/lj1925.html — 2189 B
-- _work/z6/daokedao-liji/docs/k/lj1924.html — 2194 B
 - _work/z6/daokedao-liji/docs/intro.html — 2200 B
-- _work/z6/daokedao-liji/docs/k/lj1875.html — 2234 B
-- _work/z6/daokedao-liji/docs/k/lj1872.html — 2239 B
-- _work/z6/daokedao-liji/docs/k/lj1869.html — 2246 B
+- _work/z6/daokedao-liji/docs/k/lj1929.html — 2284 B
+- _work/z6/daokedao-liji/docs/k/lj1490.html — 2323 B
+- _work/z6/daokedao-liji/docs/k/lj1811.html — 2375 B
+- _work/z6/daokedao-liji/docs/k/lj2007.html — 2386 B
+- _work/z6/daokedao-liji/docs/k/lj1849.html — 2400 B
+- _work/z6/daokedao-liji/docs/k/lj1848.html — 2405 B
 
 ### dizigui（50 页 < 6000 B）
 - _work/z6/dizigui/docs/tongdu.html — 108 B
