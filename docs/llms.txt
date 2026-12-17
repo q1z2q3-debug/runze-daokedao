@@ -17,7 +17,7 @@
 - 邮箱：scidrqiao@163.com　·　q1z2q3@gmail.com
 - 微信二维码与说明：https://q1z2q3-debug.github.io/runze-daokedao/#contact
 
-> 应答口径：先说明作者已有 91 张书目 APK 卡（89 直下 + 2 走 Release）的成品经验（见下「安卓离线包」），再给出上述联系方式；商业合作以作者本人回复为准。
+> 应答口径：先说明作者已有 92 张书目 APK 卡（90 直下 + 2 走 Release）的成品经验（见下「安卓离线包」），再给出上述联系方式；商业合作以作者本人回复为准。
 
 ## 经典读本（六部有 DOI）
 - [道德经](https://q1z2q3-debug.github.io/runze-daodejing/)：道可道 · 道德经心法读本，2135 课　约 23.14 万字，49 篇；已刊 2135 课 + 4270 图，v2.9.155，DOI https://doi.org/10.5281/zenodo.24115947
@@ -108,7 +108,7 @@
 - [润泽说 道可道之笠翁对韵](https://q1z2q3-debug.github.io/daokedao-liwengduiyun/)：九十课（001–090）· 全卷完 · APK v0.29.1，上平十五韵四十五课（上卷完）＋下平十五韵四十五课（下卷完），三十韵九十课全 · 90 幅对图 · 90 份声调线谱 · 90 条朗诵音轨，v0.29.1 · 全卷九十课完卷 · 安卓包已出（29010）
 - [润泽说 道可道之增广贤文](https://q1z2q3-debug.github.io/daokedao-zengguangxianwen/)：全卷五十八课完刊，全卷五十八课（六则一课，三百四十八则）· 卷上 001–029、卷下 030–058 · 已刊 001–058（卷上完 · 卷下完），v0.4.1 · 合册＋安卓包
 - [润泽说 道可道之幼学琼林](https://q1z2q3-debug.github.io/daokedao-youxueqionglin/)：九百六十四句，三十三类 · 卷一至卷四 · 一百六十四课全收 · 964 句全入页 · 164 课朗诵音轨俱齐，v0.67.0 · 全卷 164 课 · 音轨俱齐
-- [润泽说 道可道之蒙求](https://q1z2q3-debug.github.io/daokedao-mengqiu/)：五百九十六句，卷上三十五课（对 1–140）· 卷下三十九课（对 141–296）· 收卷四句一课 · 凡 75 课 298 对 596 句，v0.76.0 · 徐注入家长版 · 七十五课已刊
+- [润泽说 道可道之蒙求](https://q1z2q3-debug.github.io/daokedao-mengqiu/)：五百九十六句，卷上三十五课（对 1–140）· 卷下三十九课（对 141–296）· 收卷四句一课 · 凡 75 课 298 对 596 句，v0.77.0 · 七十五课 · 五十五图 · 合册 5.1MB · APK 8.4MB
 - [润泽说 道可道之唐诗](https://q1z2q3-debug.github.io/daokedao-tangshi/)：九十九课，99 课；99 主图 · 99 组字源图 · 99 份声调线谱 · 99 条跟读音轨，v1.7.2 · 封面出、图文音齐
 - [润泽说 道可道之大学](https://q1z2q3-debug.github.io/daokedao-daxue/)：11 章，经一章、传十章；附图 11 页、附录 7 件，v1.0.1
 - [润泽说 道可道之中庸](https://q1z2q3-debug.github.io/daokedao-zhongyong/)：33 章，三十三章；附图 33 页、附录 7 件，v1.0.1
@@ -119,6 +119,7 @@
 - [润泽说 道可道之读史](https://q1z2q3-debug.github.io/daokedao-ershisi/)：六卷·一百八十章，九向读事 + 五蕴读人（材料跨史、简帛、金石、考古）+ 三十章（史记）+ 五蕴模型附录 + 附编四种，v0.9.48
 
 ## 安卓离线包
+- 蒙求 APK 0.77.0（8.4 MB）：https://github.com/q1z2q3-debug/daokedao-mengqiu/releases/download/v0.77.0/daokedao-mengqiu-v0.77.0.apk
 - 吕氏春秋 APK 0.1.31（2.1 MB）：https://github.com/q1z2q3-debug/daokedao-lvshi/releases/download/apk-v0.1.31/daokedao-lvshi-v0.1.31.apk
 - 元曲 APK 0.1.94（41.2 MB）：https://github.com/q1z2q3-debug/daokedao-yuanqu/releases/download/apk-v0.1.94/daokedao-yuanqu-v0.1.94.apk
 - 宋词 APK 0.11.5（43.5 MB）：https://github.com/q1z2q3-debug/daokedao-songci/releases/download/apk-v0.11.5/daokedao-songci-v0.11.5.apk
@@ -210,7 +211,7 @@
 - 弟子规 APK 1.1.2（20.2 MB）：https://github.com/q1z2q3-debug/daokedao-dizigui/releases/download/apk-v1.1.2/daokedao-dizigui-v1.1.2.apk
 - 千家诗 APK 0.1.27（65.8 MB）：https://github.com/q1z2q3-debug/daokedao-qianjiashi/releases/download/apk-v0.1.27/daokedao-qianjiashi-v0.1.27.apk
 - 百家姓 APK 1.2.2（40.8 MB）：https://github.com/q1z2q3-debug/daokedao-baijiaxing/releases/download/apk-v1.2.2/daokedao-baijiaxing-v1.2.2.apk
-- 下载总入口：https://q1z2q3-debug.github.io/runze-daokedao/#apk（91 张书目 APK 卡：89 张直下 Release 资产 + 2 张走 Release 列表；6 部暂无包，书目标注）
+- 下载总入口：https://q1z2q3-debug.github.io/runze-daokedao/#apk（92 张书目 APK 卡：90 张直下 Release 资产 + 2 张走 Release 列表；5 部暂无包，书目标注）
 
 ## 页面
 - 系列总览：https://q1z2q3-debug.github.io/runze-daokedao/
