@@ -40,8 +40,8 @@ SCAN_ROOTS = [Path(os.environ.get("DAOKEDAO_SCAN_ROOT", "/home/user/Doubao/chats
 THRESHOLD = 6000          # 读本课页
 ZI_THRESHOLD = 1500       # 字学「一页一字」条目页
 
-SKIP_NAMES = {"index.html", "404.html", "search.html", "sitemap.html", "tags.html"}
-SKIP_DIRS = {"assets", "static", "images", "img", "apk", "fonts", "vendor", "en", "english"}
+SKIP_NAMES = {"index.html", "404.html", "search.html", "sitemap.html", "tags.html", "mulu.html", "book.html"}
+SKIP_DIRS = {"assets", "static", "images", "img", "apk", "fonts", "vendor", "en", "english", "fig", "qa", "cite", "devto", "dl"}
 
 TAG_RE = re.compile(r"<script[\s\S]*?</script>|<style[\s\S]*?</style>|<[^>]+>")
 

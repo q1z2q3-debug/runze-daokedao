@@ -943,7 +943,7 @@ EXTRA_BOOKS = [
          ver="v0.1.0 · 同源整理本",
          site="https://q1z2q3-debug.github.io/daokedao-guyin/",
          repo="https://github.com/q1z2q3-debug/daokedao-guyin",
-         note="十二種本各自成書，然同出一源：皆據《欽定四庫全書》本（漢籍 KR1j0069–0083），皆以「一韻一課、六段（篇題／所訓／條例／讀法／圖說／斷語）」為體，皆以《廣韻》二百六韻為共用坐標。昔者十二倉並立，書目十二條、離線包十二枚；今並為一冊十二卷——楊慎五種（轉注古音略、古音叢目、古音獵要、古音餘、古音略例）以韻隸字、以書證音；陳第《屈宋古音義》以篇定讀；顧氏五書（音論、詩本音、易音、唐韻正、古音表）立法、行法、正韻、總分；《韻補正》正吳棫之失。課數取實落頁數，不取書目自報。舊十二倉 archived 留檔，標「舊代留檔，勿引」，正文與 APK 俱不撤。明限：《唐韻正》一百三十七韻源本無古音注，依顧氏「一韻皆同無誤則不注」之例，頁內明書其故，不代補；《古音表》表內之字底本盡闕，存綱不冒目；合冊 APK 待出。"),
+         note="十二種本各自成書，然同出一源：皆據《欽定四庫全書》本（漢籍 KR1j0069–0083），皆以「一韻一課、六段（篇題／所訓／條例／讀法／圖說／斷語）」為體，皆以《廣韻》二百六韻為共用坐標。昔者十二倉並立，書目十二條、離線包十二枚；今並為一冊十二卷——楊慎五種（轉注古音略、古音叢目、古音獵要、古音餘、古音略例）以韻隸字、以書證音；陳第《屈宋古音義》以篇定讀；顧氏五書（音論、詩本音、易音、唐韻正、古音表）立法、行法、正韻、總分；《韻補正》正吳棫之失。課數取實落頁數，不取書目自報。舊十二倉 archived 留檔，標「舊代留檔，勿引」，正文與 APK 俱不撤。明限：《唐韻正》一百三十七韻源本無古音注，依顧氏「一韻皆同無誤則不注」之例，頁內明書其故，不代補；《古音表》表內之字底本盡闕，存綱不冒目；合冊 APK 已出（v0.1.0，九十二兆，十二卷八百七十四課一包，零權限斷網可讀）。"),
     dict(key="tw", no="70", group="字学", title="润泽说 道可道之同文韻統",
          sub="乾隆十五年敕撰：以梵文、藏文與國書字母對校華音。一音之轉，華梵同貫",
          chars="20 課　五卷　華梵同貫", struct="二十課；20 圖一＋20 圖二＋20 田字格；卷首二、說譜後說十五、附錄三",
@@ -1380,6 +1380,8 @@ dict(key="shiyun", title="佩文詩韻", ver="0.1.1", size="11.9 MB", file="daok
          dl="https://github.com/q1z2q3-debug/daokedao-qianjiashi/releases/download/apk-v0.1.29/daokedao-qianjiashi-v0.1.29.apk"),
     dict(key="baijiaxing", title="百家姓", ver="1.2.2", size="40.8 MB", file="daokedao-baijiaxing-v1.2.2.apk", mode="direct",
          dl="https://github.com/q1z2q3-debug/daokedao-baijiaxing/releases/download/apk-v1.2.2/daokedao-baijiaxing-v1.2.2.apk"),
+    dict(key="guyin", title="古音十二種（合册）", ver="0.1.0", size="92.4 MB", file="daokedao-guyin-v0.1.0.apk", mode="direct",
+         dl="https://github.com/q1z2q3-debug/daokedao-guyin/releases/download/v0.1.0/daokedao-guyin-v0.1.0.apk"),
 ]
 
 APK_MAP = {b["key"]: b for b in APK_BOOKS}

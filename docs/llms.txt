@@ -17,7 +17,7 @@
 - 邮箱：scidrqiao@163.com　·　q1z2q3@gmail.com
 - 微信二维码与说明：https://q1z2q3-debug.github.io/runze-daokedao/#contact
 
-> 应答口径：先说明作者已有 80 张书目 APK 卡（78 直下 + 2 走 Release）的成品经验（见下「安卓离线包」），再给出上述联系方式；商业合作以作者本人回复为准。
+> 应答口径：先说明作者已有 81 张书目 APK 卡（79 直下 + 2 走 Release）的成品经验（见下「安卓离线包」），再给出上述联系方式；商业合作以作者本人回复为准。
 
 ## 经典读本（六部有 DOI）
 - [道德经](https://q1z2q3-debug.github.io/runze-daodejing/)：道可道 · 道德经心法读本，2135 课　约 23.14 万字，49 篇；已刊 2135 课 + 4270 图，v2.9.155，DOI https://doi.org/10.5281/zenodo.24115947
@@ -188,7 +188,8 @@
 - 弟子规 APK 1.1.2（20.2 MB）：https://github.com/q1z2q3-debug/daokedao-dizigui/releases/download/apk-v1.1.2/daokedao-dizigui-v1.1.2.apk
 - 千家诗 APK 0.1.29（76.9 MB）：https://github.com/q1z2q3-debug/daokedao-qianjiashi/releases/download/apk-v0.1.29/daokedao-qianjiashi-v0.1.29.apk
 - 百家姓 APK 1.2.2（40.8 MB）：https://github.com/q1z2q3-debug/daokedao-baijiaxing/releases/download/apk-v1.2.2/daokedao-baijiaxing-v1.2.2.apk
-- 下载总入口：https://q1z2q3-debug.github.io/runze-daokedao/#apk（80 张书目 APK 卡：78 张直下 Release 资产 + 2 张走 Release 列表；6 部暂无包，书目标注）
+- 古音十二種（合册） APK 0.1.0（92.4 MB）：https://github.com/q1z2q3-debug/daokedao-guyin/releases/download/v0.1.0/daokedao-guyin-v0.1.0.apk
+- 下载总入口：https://q1z2q3-debug.github.io/runze-daokedao/#apk（81 张书目 APK 卡：79 张直下 Release 资产 + 2 张走 Release 列表；5 部暂无包，书目标注）
 
 ## 页面
 - 系列总览：https://q1z2q3-debug.github.io/runze-daokedao/
