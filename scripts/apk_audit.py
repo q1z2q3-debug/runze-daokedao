@@ -60,6 +60,8 @@ BOOKS = [
     ('songci', 'daokedao-songci', '宋词'),
     ('dizigui', 'daokedao-dizigui', '弟子规'),
     ('baijiaxing', 'daokedao-baijiaxing', '道可道之百家姓'),
+    ('guanzi', 'daokedao-guanzi', '管子'),
+    ('lvshi', 'daokedao-lvshi', '吕氏春秋'),
 ]
 REMOTE = {'yijing': 'daokedao-yijing', 'xiaojing': 'daokedao-xiaojing'}
 
